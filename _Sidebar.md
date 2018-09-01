@@ -12,7 +12,7 @@
 [DIO_RJ45](https://github.com/sinara-hw/DIO_RJ45/wiki): LVDS on RJ45s  
 [_Zotino_](https://github.com/sinara-hw/Zotino/wiki): 32-channel DAC  
 [_Sampler_](https://github.com/sinara-hw/Sampler/wiki): 8-channel ADC  
-[_Grabber_](https://github.com/sinara-hw/Grabber/wiki): Camera Frame Grabber 
+[_Grabber_](https://github.com/sinara-hw/Grabber/wiki): Camera Framegrabber 
 [_Mirny_](https://github.com/sinara-hw/sinara/wiki/Mirny): microwave synthesiser  
 [_Urukul_](https://github.com/sinara-hw/Urukul/wiki): DDS  
 [_Clocker_](https://github.com/sinara-hw/Clocker/wiki/Clocker): Clock buffer  
