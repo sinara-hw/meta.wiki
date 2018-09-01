@@ -11,8 +11,8 @@ EEM peripherals are supplied with power and a digital interface (ARTIQ DRTIO) fr
 # EEM Carriers
 
 EEM Carriers provide [EEM Connectors](#eem-connectors) to supply EEM peripherals with power and digital IO. Presently, Sinara includes two EEM Carriers:
-- [Kasli Carrier](Kasli) can serve as a stand-alone ARTIQ Master that generates DRTIO signals
-- [VHDCI Carrier](VHDCICarrier) interfaces with Sayma or Metlino boards that generate DRTIO signals
+- [Kasli Carrier](https://github.com/sinara-hw/Kasli/wiki) can serve as a stand-alone ARTIQ Master that generates DRTIO signals
+- [VHDCI Carrier](https://github.com/sinara-hw/VHDCI_Carrier/wiki) interfaces with Sayma or Metlino boards that generate DRTIO signals
 
 # EEM Connectors
 
