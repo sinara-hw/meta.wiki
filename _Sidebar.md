@@ -15,7 +15,7 @@
 [_Grabber_](https://github.com/sinara-hw/Grabber/wiki): Camera Framegrabber 
 [_Mirny_](https://github.com/sinara-hw/sinara/wiki/Mirny): Microwave Synthesiser  
 [_Urukul_](https://github.com/sinara-hw/Urukul/wiki): DDS  
-[_Clocker_](https://github.com/sinara-hw/Clocker/wiki/Clocker): Clock buffer  
+[_Clocker_](https://github.com/sinara-hw/Clocker/wiki/Clocker): Clock Buffer  
 [_Stamper_](https://github.com/sinara-hw/sinara/wiki/Stamper): TDC  
 [_Thermostat_](https://github.com/sinara-hw/Thermostat/wiki): Temp Controller
 
