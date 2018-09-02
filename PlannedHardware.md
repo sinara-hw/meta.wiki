@@ -32,7 +32,7 @@ Depending on performance requirements, a simple TDC could be implemented using a
 
 # Blaster
 - 12 GSPS SAWG RTM card for direct microwave synthesis for sc qubits ([issue #183](https://github.com/m-labs/sinara/issues/183))
-- Details [here](Blaster)
+- Details [here](https://github.com/sinara-hw/sinara/wiki/Blaster)
 
 # Thermometer: Temperature Logger
 
@@ -71,10 +71,12 @@ Depending on performance requirements, a simple TDC could be implemented using a
 - Version of Oxford high-current stabilisation loop, but do loop filter with DSP.
 - Link to paper when published
 
-# Pylon: HV piezo driver
+# Zapper: HV piezo driver
+
+Discussion [here](https://github.com/sinara-hw/meta/issues/11).
 
 - Intended use-cases: ?
-- **Should this be an EEM to provide real-time control**? No. Let's make it ethernet and PoE. 4 outputs on 4HP.
+- Should this be an EEM to provide real-time control?
 - Based on https://github.com/JQIamo/hv-piezo-driver and https://arxiv.org/abs/1609.03607
 - 0-250V output in present design, higher voltages with minor modification.
 - < 100uV RMS (1 Hz - 100kHz)
