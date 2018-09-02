@@ -18,12 +18,12 @@
 | PCB_MCH_ mordovia | simple adapter-spacer that connects Metlino with Tongue 1 MCH | proto delivered | Mar 2018 | tests |
 | BaseMod (formerly Allaki) | AFE for Sayma RTM | Proto delivered and tested | Mar 2018 | characterisation|
 | PCB_mezzanine_ analog_template | AFE template/test board for Sayma RTM | testing [#216](https://github.com/m-labs/sinara/issues/216) | -- | no production foreseen |
-| [MixMod](https://github.com/m-labs/sinara/wiki/SaymaAFE#MixMod) | upconversion AFE for Sayma RTM | testing [#169](https://github.com/m-labs/sinara/issues/169) | on hold till' Mar 2018 | [planning](https://github.com/m-labs/sinara/wiki/SaymaAFE#MixMod) |
+| MixMod | upconversion AFE for Sayma RTM | testing [#169](https://github.com/m-labs/sinara/issues/169) | on hold till' Mar 2018 | [planning](https://github.com/sinara-hw/meta/wiki/SaymaAFE#mixmod) |
 | PCB_mezzanine_ clock | clock module for Sayma RTM | prototype tested by Oxford | on hold till' Mar 2018 | layout |
 | PCB_mezzanine_ clock_template | clock module template/test board for Sayma RTM | proto delivered | -- | no production foreseen |
 | PCB_RTM_ loopback | test module for Sayma AMC GTX characterisation | tested | -- | no production foreseen |
 | 8 CH PA | 8 channel power amplifier with Ethernet interface | 2 channel proto delivered | Mar 2018 |  8 CH proto delivery|
 | PCB_RTM_SATA | SATA breakout module for Sayma AMC | proto delivered | -- | no production foreseen |
-| [Grabber](Grabber) | 3U extension module for Kasli/VHDCI breakout to interface with digital cameras via Camera Link | Smoke tests done | Mar 2018 | production |
+| Grabber | 3U extension module for Kasli/VHDCI breakout to interface with digital cameras via Camera Link | Smoke tests done | Mar 2018 | production |
 | SATA-SFP | media converter | prototypes arrived, tested | Mar 2018 | production |
-| [Shuttler](https://github.com/m-labs/sinara/wiki/Shuttler) | 100-400 MSPS high precision DAC on AMC | not funded | -- | initial design |
+| Shuttler | 100-400 MSPS high precision DAC on AMC | not funded | -- | initial design |
