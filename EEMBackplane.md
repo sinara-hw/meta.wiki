@@ -1,12 +1,13 @@
-- Discussion of putting active electronics on EEM backplane is is [Issue 233](https://github.com/m-labs/sinara/issues/233)
+
 
 
 # Backplane
 
-Following is a summary of a proposed backplane. Note that presently there is no officially supported EEM backplane (only the EEM Connectors). 
+Note that presently there is no officially supported EEM backplane (only the EEM Connectors). It has been discussed several times though.  Following is a summary of a proposed backplane. 
 
  * [Backplane design discussion, issue #129](https://github.com/m-labs/sinara/issues/129)
  * [Second backplane discussion, issue #168](https://github.com/m-labs/sinara/issues/168)
+ * [Discussion of putting active electronics on EEM backplane, issue #233](https://github.com/m-labs/sinara/issues/233)
 
 The 96 position DIN 41612 connector from Kasli should be used to supply
 backplane-compatible EEMs or a breakout board for more EEM connectors.
