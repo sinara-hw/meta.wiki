@@ -38,6 +38,13 @@ The git commit corresponding to each release should be tagged with a name like *
 
 The repository is for "source files" only, so please don't add "output files", such as schematic PDFs, gerbers, drill, XY, BOM, renderings, .cce files, etc. into the repository. These files should only be uploaded as part of a release and are uploaded to the [releases](https://github.com/m-labs/sinara/releases) that are generated from the [tags](https://github.com/m-labs/sinara/tags). Design reviews etc are treated as "release candidate"/rc releases using the same system.
 
+# Issue Tracking
+
+Each board repository has its own issue tracker.  Meta issues such as those relating to inter-board design should be filed in the meta repository's issue tracker [here](https://github.com/sinara-hw/meta/issues).
+
+Note that the Sayma [issue tracker](https://github.com/sinara-hw/sinara/issues) and [project milestones](https://github.com/m-labs/sinara/milestones) are still located in the now mostly depreciated [Sinara repository](https://github.com/sinara-hw/sinara).
+
+
 # EEM Front Panels
 
 * Refer to the various standards.
