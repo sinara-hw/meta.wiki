@@ -20,7 +20,7 @@
 [Mirny](https://github.com/sinara-hw/Mirny/wiki): Microwave Synthesiser  
 [Urukul](https://github.com/sinara-hw/Urukul/wiki): DDS  
 [Clocker](https://github.com/sinara-hw/Clocker/wiki/Clocker): Clock Buffer  
-[Stamper](https://github.com/sinara-hw/sinara/wiki/Stamper): TDC  
+[Stamper](Stamper): TDC  
 [Thermostat](https://github.com/sinara-hw/Thermostat/wiki): Temp Controller
 
 ## MicroTCA Ecosystem
