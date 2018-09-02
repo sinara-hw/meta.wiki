@@ -104,7 +104,7 @@ You need to install FlashMagic and connect USB to Sayma, then:
 3. Select update file
 4. Enable verify after programming, then click start
 
-![](https://user-images.githubusercontent.com/11598020/38621736-c32fa116-3da1-11e8-9725-d01b5da09adb.png)
+![](images/38621736-c32fa116-3da1-11e8-9725-d01b5da09adb.png)
 
 ## MMC Terminal
 The fourth serial interface exposed by Sayma over USB is MMC Console. How to use it is discussed [here](https://github.com/sinara-hw/sinara/issues/358#issuecomment-380463815) and [here](https://github.com/sinara-hw/sinara/issues/521#issuecomment-371195293). The MMC terminal works in FlashMagic and Terminalbpp, both on Windows. 
