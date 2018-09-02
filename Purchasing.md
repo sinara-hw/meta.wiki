@@ -3,7 +3,7 @@ Anyone is free to build their own copies of Sinara hardware based on schematics 
 # Future production 
 
 Some hardware is still in the prototype stage. Production schedule varies with part number. 
-November 2018 poll: edit this [google doc](https://docs.google.com/spreadsheets/d/1fORz_zJ0GBtJGL3Tf0nKBD05n9a7QR2Da84x_u_lai8/edit?usp=sharing) to indicate your group's level of interest. 
+November 2017 poll: edit this [google doc](https://docs.google.com/spreadsheets/d/1fORz_zJ0GBtJGL3Tf0nKBD05n9a7QR2Da84x_u_lai8/edit?usp=sharing) to indicate your group's level of interest. 
 
 # R2 Quantities -- open for purchase
 
