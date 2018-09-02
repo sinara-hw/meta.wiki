@@ -4,7 +4,7 @@ The Wiki is the a main source of documentation for the Sinara ecosystem, explain
 
 ## Board-level pages
 
-There is a page for each EEM/AMC+RTM. These pages should begin with an overview, containing:
+There is a page for each EEM/AMC+RTM located in that board's repository and linked to from the [main Sinara wiki](https://github.com/sinara-hw/meta/wiki) in the meta repository. These pages should begin with an overview, containing:
 - Brief description of what the board does and how it is intended to be used
 - Photograph 
 - Link to detailed PDF documentation
