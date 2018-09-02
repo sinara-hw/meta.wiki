@@ -8,6 +8,8 @@ Depending on performance requirements, a simple TDC could be implemented using a
 
 # Locker
 
+Discussion [here](https://github.com/sinara-hw/meta/issues/16).
+
 - PDH lock
 - **Form factor**: 2 channels on a Eurocard?
 - 2 channel DDS for modulation + demodulation (allows digital phase shift)
@@ -17,6 +19,8 @@ Depending on performance requirements, a simple TDC could be implemented using a
 
 # Stabilizer
 
+Discussion [here](https://github.com/sinara-hw/meta/issues/16).
+
 - General purpose lock box
 - 2 or 4 channels on a Eurocard?
 - 16-bit ADC + DAC with simple filters for each channel. No PGIA etc (assume AFE is on a separate board)
@@ -24,6 +28,25 @@ Depending on performance requirements, a simple TDC could be implemented using a
 - ADC could potentially be the nice LTC 4 channel 5MSPS LVDS.
 - Cheap Artix FPGA for loop filter, communication over ethernet
 - Maybe have an option so that the input can either be an analog voltage or a digital signal (frequency). Ideally, set things up so that the input is routed both to a TTL-LVDS translator/comparator (for the digital path) and to the ADC. Otherwise, have a solder jumper to switch between the two paths.
+
+# Zapper: HV piezo driver
+
+Discussion [here](https://github.com/sinara-hw/meta/issues/11).
+
+- Intended use-cases: ?
+- Should this be an EEM to provide real-time control?
+- Based on https://github.com/JQIamo/hv-piezo-driver and https://arxiv.org/abs/1609.03607
+- 0-250V output in present design, higher voltages with minor modification.
+- < 100uV RMS (1 Hz - 100kHz)
+- All digital, no external analog input
+- Sensible output current limit to avoid excessive power dissipation (means this design will have limited BW when driving large signals into large capacitive loads). 
+
+Possible improvements:
+- Existing design has onboard MCU which handles frontpanel interactions (pushbutton rotary encoder; SPDT switch; LCD display). I2C exposed on backplane. Probably remove all of this and just provide an ethernet interface.
+- remove MCU and control DAC directly over SPI (AD5663R; 16bit) or swap for better DAC.
+- Add onboard fast DAC to drive analog modulation input
+- Add more channels (how many? what connectors to use?)
+
 
 # Ingester
 - Fast uTCA ADC
@@ -71,23 +94,7 @@ Depending on performance requirements, a simple TDC could be implemented using a
 - Version of Oxford high-current stabilisation loop, but do loop filter with DSP.
 - Link to paper when published
 
-# Zapper: HV piezo driver
 
-Discussion [here](https://github.com/sinara-hw/meta/issues/11).
-
-- Intended use-cases: ?
-- Should this be an EEM to provide real-time control?
-- Based on https://github.com/JQIamo/hv-piezo-driver and https://arxiv.org/abs/1609.03607
-- 0-250V output in present design, higher voltages with minor modification.
-- < 100uV RMS (1 Hz - 100kHz)
-- All digital, no external analog input
-- Sensible output current limit to avoid excessive power dissipation (means this design will have limited BW when driving large signals into large capacitive loads). 
-
-Possible improvements:
-- Existing design has onboard MCU which handles frontpanel interactions (pushbutton rotary encoder; SPDT switch; LCD display). I2C exposed on backplane. Probably remove all of this and just provide an ethernet interface.
-- remove MCU and control DAC directly over SPI (AD5663R; 16bit) or swap for better DAC.
-- Add onboard fast DAC to drive analog modulation input
-- Add more channels (how many? what connectors to use?)
 
 # Current controller
 
