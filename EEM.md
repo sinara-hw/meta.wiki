@@ -8,8 +8,8 @@ A potential v2 revision of the EEM connector has been discussed [here](https://g
 A backplane has also been [proposed](EEMBackplane) but has been shelved for the foreseeable future.
 
 # Small system example
-![EEM-DIO-crate](https://github.com/sinara-hw/sinara/wiki/images/EEM_crate_DIO.jpg)
-![EEM-DIO-crate](https://github.com/sinara-hw/sinara/wiki/images/EEM_crate_DIO_angle.jpg)
+![EEM-DIO-crate](/images/EEM_crate_DIO.jpg)
+![EEM-DIO-crate](/images/EEM_crate_DIO_angle.jpg)
 
 # EEM Carriers
 
