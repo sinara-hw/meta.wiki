@@ -46,7 +46,7 @@
 [SATA to SFP](https://github.com/sinara-hw/SATA_SFP/wiki)  
 [BNC to IDC](https://github.com/sinara-hw/BNC_IDC/wiki)  
 [HD68 to IDC](HD68-IDC)  
-[BP Adapter](BP-adapter-(DIN-41-612-to-4x-IDC---MMCX---power-jack))
+[BP Adapter](BP-adapter)
 
 ## Misc
 
