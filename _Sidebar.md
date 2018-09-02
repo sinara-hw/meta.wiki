@@ -1,17 +1,8 @@
 [Home](Home)  
-
-## MicroTCA Ecosystem
-
-[Overview](uTCA)
-
-[uTCA Chassis](uTCA_Chassis)  
-[Metlino](https://github.com/sinara-hw/Metlino/wiki): uTCA MCH  
-[Sayma](Sayma): SAWG  
-[Shuttler](Shuttler): DAC   
-[Baikal](Baikal): clock distribution module  
-[Clock generation mezzanines](ClockMezzanines)  
-[Sayma analogue front ends](SaymaAFE)  
-[Misc uTCA hardware](uTCAMisc)
+[Team](Team)  
+[Project status](Status)  
+[Purchasing hardware](Purchasing)
+[Style Guide](StyleGuide)
 
 ## Eurocard Extension Modules (EEMs)
 
@@ -32,23 +23,32 @@
 [Stamper](https://github.com/sinara-hw/sinara/wiki/Stamper): TDC  
 [Thermostat](https://github.com/sinara-hw/Thermostat/wiki): Temp Controller
 
-## Support hardware
+## MicroTCA Ecosystem
+
+[Overview](uTCA)
+
+[uTCA Chassis](uTCA_Chassis)  
+[Metlino](https://github.com/sinara-hw/Metlino/wiki): uTCA MCH  
+[Sayma](Sayma): SAWG  
+[Shuttler](Shuttler): DAC   
+[Baikal](Baikal): clock distribution module  
+[Clock generation mezzanines](ClockMezzanines)  
+[Sayma analogue front ends](SaymaAFE)  
+[Misc uTCA hardware](uTCAMisc)
+
+## Support Hardware
 
 [Booster](https://github.com/sinara-hw/Booster/wiki): RF Power Amplifier   
 [SFP](SFP): recommended components
 
-## Adapters and breakout
+## Adapters and Breakout
 
 [SATA to SFP](SATA-SFP)  
 [BNC to IDC](https://github.com/sinara-hw/BNC_IDC/wiki)  
 [HD68 to IDC](HD68-IDC)  
 [BP Adapter](BP-adapter-(DIN-41-612-to-4x-IDC---MMCX---power-jack))
 
-## Project Management
+## Misc
 
-[Team](Team)  
-[Project status](Status)  
-[Purchasing hardware](Purchasing)
-[Style Guide](StyleGuide)
 [Planned hardware](PlannedHardware)  
 [Other Quantum Control Systems](competition)
