@@ -22,9 +22,9 @@ Micro TCA chassis with 4 RTM modules inserted. One of them with 4 BaseMod AFE me
 
 # uTCA in Sinara
 
-[_Metlino_](Metlino) has been developed as an MCH optimised for use in Sinara. It can either be the ARTIQ master or a slave, connected to the master via DRTIO. 
+[_Metlino_](https://github.com/sinara-hw/Metlino/wiki) has been developed as an MCH optimised for use in Sinara. It can either be the ARTIQ master or a slave, connected to the master via DRTIO. 
 
-uTCA hardware interfaces with the extension modules either directly, using a [VHDCI carrier](VHDCICarrier), or indirectly, using a Kasli DRTIO slave. 
+uTCA hardware interfaces with the extension modules either directly, using a [VHDCI carrier](https://github.com/sinara-hw/VHDCI_Carrier/wiki), or indirectly, using a Kasli DRTIO slave. 
 
 To do:
 * Some images to illustrate what uTCA systems look like
