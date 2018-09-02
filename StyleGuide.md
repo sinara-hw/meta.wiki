@@ -44,7 +44,7 @@ The repository is for "source files" only, so please don't add "output files", s
 
 Each board repository has its own issue tracker.  Meta issues such as those relating to inter-board design should be filed in the meta repository's issue tracker [here](https://github.com/sinara-hw/meta/issues).
 
-Note that the Sayma [issue tracker](https://github.com/sinara-hw/sinara/issues) and [project milestones](https://github.com/m-labs/sinara/milestones) are still located in the now mostly depreciated [Sinara repository](https://github.com/sinara-hw/sinara).
+Note that the Sayma [issue tracker](https://github.com/sinara-hw/sinara/issues) and [project milestones](https://github.com/sinara-hw/sinara/milestones) are still located in the now mostly depreciated [Sinara repository](https://github.com/sinara-hw/sinara).
 
 
 # EEM Front Panels
