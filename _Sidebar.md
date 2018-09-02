@@ -32,6 +32,23 @@
 [Stamper](https://github.com/sinara-hw/sinara/wiki/Stamper): TDC  
 [Thermostat](https://github.com/sinara-hw/Thermostat/wiki): Temp Controller
 
+## Support hardware
+
+[Booster](https://github.com/sinara-hw/Booster/wiki): RF Power Amplifier   
+[SFP](SFP): recommended components
+
+## Adapters and breakout
+
+[SATA to SFP](SATA-SFP)  
+[BNC to IDC](https://github.com/sinara-hw/BNC_IDC/wiki)  
+[HD68 to IDC](HD68-IDC)  
+[BP Adapter](BP-adapter-(DIN-41-612-to-4x-IDC---MMCX---power-jack))
+
 ## Project Management
 
 [Team](Team)  
+[Project status](Status)  
+[Purchasing hardware](Purchasing)
+[Style Guide](StyleGuide)
+[Planned hardware](PlannedHardware)  
+[Other Quantum Control Systems](competition)
