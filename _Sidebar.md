@@ -17,7 +17,7 @@
 [Zotino](https://github.com/sinara-hw/Zotino/wiki): 32-channel DAC  
 [Sampler](https://github.com/sinara-hw/Sampler/wiki): 8-channel ADC  
 [Grabber](https://github.com/sinara-hw/Grabber/wiki): Camera Framegrabber 
-[Mirny](https://github.com/sinara-hw/sinara/wiki/Mirny): Microwave Synthesiser  
+[Mirny](https://github.com/sinara-hw/Mirny/wiki): Microwave Synthesiser  
 [Urukul](https://github.com/sinara-hw/Urukul/wiki): DDS  
 [Clocker](https://github.com/sinara-hw/Clocker/wiki/Clocker): Clock Buffer  
 [Stamper](https://github.com/sinara-hw/sinara/wiki/Stamper): TDC  
