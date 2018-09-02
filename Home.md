@@ -29,9 +29,9 @@ MicroTCA (uTCA) is Sinara's preferred form factor for high performance hardware 
 
 EEMs provide a lower cost, simpler platform than uTCA for hardware that requires real-time control, but not bandwidth or complexity of uTCA hardware.
 
-Extension modules connect to a carrier, such as [Kasli](Kasli) or the [VHDCI carrier](VHDCICarrier), which provides power and DRTIO. They are designed to be mounted either in stand-alone enclosures, or in a rack with a carrier, and connect to the carrier via ribbon cable. More details about the extension module standard can be found [here](EEM).
+Extension modules connect to a carrier, such as [Kasli](https://github.com/sinara-hw/Kasli/wiki) or the [VHDCI carrier](VHDCICarrier), which provides power and DRTIO. They are designed to be mounted either in stand-alone enclosures, or in a rack with a carrier, and connect to the carrier via ribbon cable. More details about the extension module standard can be found [here](EEM).
 
-uTCA hardware interfaces with the extension modules either directly, using a [VHDCI carrier](VHDCICarrier), or indirectly, using a [Kasli](Kasli) DRTIO slave.
+uTCA hardware interfaces with the extension modules either directly, using a [VHDCI carrier](https://github.com/sinara-hw/VHDCI_Carrier/wiki), or indirectly, using a [Kasli](Kasli) DRTIO slave.
 
 ![Example 1: Metlino as Artiq master](images/overview.png)
 
