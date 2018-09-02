@@ -50,4 +50,5 @@
 ## Misc
 
 [Planned hardware](PlannedHardware)  
+[Case Studies](CaseStudies)
 [Other Quantum Control Systems](competition)
