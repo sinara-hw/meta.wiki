@@ -21,17 +21,17 @@ _Currently, much of this hardware is at the prototyping stage._ Information abou
 
 # Overview
 
-Following the ARTIQ model, an experiment consists of a core device (master) -- typically either a [Metlino](Metlino) or [Kasli](Kasli) -- controlling multiple slave devices in real time using ARTIQ's [distributed real-time IO](https://github.com/m-labs/artiq/wiki/DRTIO) (DRTIO) protocol. DRTIO provides both gigabit communication links and time distribution over copper cable or optical fibres. It synchronises all device clocks, ensuring they have deterministic phase relationships, and enables nanosecond timing resolution for input and output events across all devices in the experiment. More detailed information about communication between devices and time distribution inside Sinara can be found [here](SinaraClocking).
+Following the ARTIQ model, an experiment consists of a core device (master) -- typically either a [Metlino](Metlino) or [Kasli](https://github.com/sinara-hw/Kasli/wiki) -- controlling multiple slave devices in real time using ARTIQ's [distributed real-time IO](https://github.com/m-labs/artiq/wiki/DRTIO) (DRTIO) protocol. DRTIO provides both gigabit communication links and time distribution over copper cable or optical fibres. It synchronises all device clocks, ensuring they have deterministic phase relationships, and enables nanosecond timing resolution for input and output events across all devices in the experiment. More detailed information about communication between devices and time distribution inside Sinara can be found [here](SinaraClocking).
 
 Sinara uses two main form factors for hardware requiring real-time control: microTCA (uTCA) and Eurocard Extension Modules (EEM). Non real-time hardware is typically connected to the host PC using ethernet.
 
-MicroTCA (uTCA) is Sinara's preferred form factor for high performance hardware with high-speed data converters requiring deterministic phase control, such as the [_Sayma_](Sayma) Smart Arbitrary Waveform Generator (SAWG). Information about uTCA hardware, including a list of parts needed to build a Sinara uTCA crate can be found [here](uTCA). 
+MicroTCA (uTCA) is Sinara's preferred form factor for high performance hardware with high-speed data converters requiring deterministic phase control, such as the [Sayma](Sayma) Smart Arbitrary Waveform Generator (SAWG). Information about uTCA hardware, including a list of parts needed to build a Sinara uTCA crate can be found [here](uTCA). 
 
 EEMs provide a lower cost, simpler platform than uTCA for hardware that requires real-time control, but not bandwidth or complexity of uTCA hardware.
 
-Extension modules connect to a carrier, such as [Kasli](https://github.com/sinara-hw/Kasli/wiki) or the [VHDCI carrier](VHDCICarrier), which provides power and DRTIO. They are designed to be mounted either in stand-alone enclosures, or in a rack with a carrier, and connect to the carrier via ribbon cable. More details about the extension module standard can be found [here](EEM).
+Extension modules connect to a carrier, such as [Kasli](https://github.com/sinara-hw/Kasli/wiki) or the [VHDCI carrier](https://github.com/sinara-hw/VHDCI_Carrier/wiki), which provides power and DRTIO. They are designed to be mounted either in stand-alone enclosures, or in a rack with a carrier, and connect to the carrier via ribbon cable. More details about the extension module standard can be found [here](EEM).
 
-uTCA hardware interfaces with the extension modules either directly, using a [VHDCI carrier](https://github.com/sinara-hw/VHDCI_Carrier/wiki), or indirectly, using a [Kasli](Kasli) DRTIO slave.
+uTCA hardware interfaces with the extension modules either directly, using a [VHDCI carrier](https://github.com/sinara-hw/VHDCI_Carrier/wiki), or indirectly, using a [Kasli](https://github.com/sinara-hw/Kasli/wiki) DRTIO slave.
 
 ![Example 1: Metlino as Artiq master](images/overview.png)
 
@@ -51,7 +51,7 @@ To do: add diagrams showing example hardware configurations to give prospective 
 An overview of uTCA in Sinara can be found [here](uTCA), for more detailed information on specific topics, see the links below.
 
 * [_uTCA Chassis_](uTCA_Chassis)
-* [_Metlino_](Metlino): uTCA MCH (rack master device)
+* [_Metlino_](https://github.com/sinara-hw/Metlino/wiki): uTCA MCH (rack master device)
 * [_Sayma_](Sayma): 8 channel 2.4GSPS Smart Arbitrary Waveform Generator
 * [_Baikal_](Baikal): rack clock distribution module
 * [Clock generation mezzanines](ClockMezzanines)
@@ -64,34 +64,34 @@ Information about the Eurocard Extension Module (EEM) standard can be found [her
 
 ### Carriers
 
-* [VHDCI carrier](VHDCICarrier)
-* [Kasli](Kasli)
+* [VHDCI carrier](https://github.com/sinara-hw/Kasli/wiki)
+* [Kasli](https://github.com/sinara-hw/VHDCI_Carrier/wiki)
 
 ### Extension modules
 
-* [DIO_BNC](DIO_BNC): digital IO on BNCs
-* [DIO_SMA](DIO_SMA): digital IO on SMAs
-* [DIO_RJ45](DIO_RJ45): LVDS on RJ45s
-* [_Zotino_](Zotino): 32-channel DAC
-* [_Sampler_](Sampler): 8-channel ADC
-* [_Grabber_](Grabber): Camera Link
-* [_Urukul_](Urukul): DDS
-* [_Mirny_](Mirny): microwave synthesiser
-* [_Clocker_](Clocker): clock buffer
-* [_Stamper_](Stamper): TDC
-* [_Thermostat_](Thermostat): Temperature Controller
+* [DIO_BNC](https://github.com/sinara-hw/DIO_BNC/wiki/DIO_BNC): Digital IO on BNCs  
+* [DIO_SMA](https://github.com/sinara-hw/DIO_SMA/wiki): Digital IO on SMAs  
+* [DIO_RJ45](https://github.com/sinara-hw/DIO_RJ45/wiki): LVDS IO on RJ45s  
+* [Zotino](https://github.com/sinara-hw/Zotino/wiki): 32-channel DAC  
+* [Sampler](https://github.com/sinara-hw/Sampler/wiki): 8-channel ADC  
+* [Grabber](https://github.com/sinara-hw/Grabber/wiki): Camera Framegrabber 
+* [Mirny](https://github.com/sinara-hw/Mirny/wiki): Microwave Synthesiser  
+* [Urukul](https://github.com/sinara-hw/Urukul/wiki): DDS  
+* [Clocker](https://github.com/sinara-hw/Clocker/wiki/Clocker): Clock Buffer   
+* [Thermostat](https://github.com/sinara-hw/Thermostat/wiki): Temp Controller
 
 ## Support hardware
 
 Other supporting hardware, not requiring real-time control from the ARTIQ master:
 
-* [Booster](Booster): RF Power Amplifier
+* [Booster](https://github.com/sinara-hw/Booster/wiki): RF Power Amplifier
 
 ## Adapters and breakout
 
-* [SATA to SFP](SATA-SFP)
-* [BNC to IDC](BNC-IDC)
+* [SATA to SFP](https://github.com/sinara-hw/SATA_SFP/wiki)
+* [BNC to IDC](https://github.com/sinara-hw/BNC_IDC/wiki)
 * [HD68 to IDC](HD68-IDC)
+* [BP Adapter](BP-adapter)
 
 ## Misc
 
@@ -99,8 +99,7 @@ A list of hardware projects that haven't yet become professionally-designed part
 
 # Project structure and development
 
-Development discussions take place on two forums: the GitHub issue tracker for well-defined actionable items; and the [ARTIQ mailing list](https://ssl.serverraum.org/lists/listinfo/artiq) for more vague questions, general brainstorming, new hardware proposals, discussions about funding, and so forth. Project milestones are listed [here](https://github.com/m-labs/sinara/milestones). 
-
+Development discussions take place on two forums: the GitHub issue trackers for well-defined actionable items; and the [ARTIQ mailing list](https://ssl.serverraum.org/lists/listinfo/artiq) for more vague questions, general brainstorming, new hardware proposals, discussions about funding, and so forth.
 
 Two main CAD tools are used for PCB design within Sinara: _Mentor Graphics Xpedition Enterprise_ and _Altium Designer_. Xpedition is preferred for more complex designs, such as the uTCA hardware. Altium is used for simpler designs, in particular those intended to be modifiable by the users (physicists). 
 
