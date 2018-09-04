@@ -11,7 +11,7 @@
 [Kasli Carrier](https://github.com/sinara-hw/Kasli/wiki): FPGA Carrier  
 [VHDCI Carrier](https://github.com/sinara-hw/VHDCI_Carrier/wiki)  
 
-[DIO_BNC](https://github.com/sinara-hw/DIO_BNC/wiki/DIO_BNC): Digital IO on BNCs  
+[DIO_BNC](https://github.com/sinara-hw/DIO_BNC/wiki): Digital IO on BNCs  
 [DIO_SMA](https://github.com/sinara-hw/DIO_SMA/wiki): Digital IO on SMAs  
 [DIO_RJ45](https://github.com/sinara-hw/DIO_RJ45/wiki): LVDS IO on RJ45s  
 [Zotino](https://github.com/sinara-hw/Zotino/wiki): 32-channel DAC  
