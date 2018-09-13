@@ -77,7 +77,7 @@ Information about the Eurocard Extension Module (EEM) standard can be found [her
 * [Grabber](https://github.com/sinara-hw/Grabber/wiki): Camera Framegrabber 
 * [Mirny](https://github.com/sinara-hw/Mirny/wiki): Microwave Synthesiser  
 * [Urukul](https://github.com/sinara-hw/Urukul/wiki): DDS  
-* [Clocker](https://github.com/sinara-hw/Clocker/wiki/Clocker): Clock Buffer   
+* [Clocker](https://github.com/sinara-hw/Clocker/wiki): Clock Buffer   
 * [Thermostat](https://github.com/sinara-hw/Thermostat/wiki): Temp Controller
 
 ## Support hardware
