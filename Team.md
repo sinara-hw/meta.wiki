@@ -11,7 +11,7 @@ email addresses: {rj,sb} at {m-labs.hk,quartiq.de}
 
 # UMD
 - <s>physicist, Jason Amini, amini ((at)) umd.edu, [jasonamini](/jasonamini)</s> has left UMD
-- physicist (LogiQ), Kristin Beck, beck ((at)) umd.edu, [k-beck](/k-beck)
+- <s>physicist (LogiQ), Kristin Beck, beck ((at)) umd.edu, [k-beck](/k-beck)</s> has left UMD
 - <s>physicist, Kai M. Hudek, khudek ((at)) umd.edu, [khudek](/khudek)</s> has left UMD
 - physicist (BaYb), Marty Lichtman, lichtman ((at)) umd.edu, [TheCakeIsAPi](/TheCakeIsAPi) 
 - physicist, Joe Britton, joe.britton.arl ((at)) gmail.com, [jbqubit](/jbqubit)
