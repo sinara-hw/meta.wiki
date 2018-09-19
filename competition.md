@@ -10,6 +10,8 @@ Software control infrastructure known to be in use on ion trap experiments:
 |LabRad   | UCSB                   | [github](https://github.com/labrad/) [AMOLabRAD](https://github.com/AMOLabRAD/AMOLabRAD/wiki/)  [LabRAD Tools](https://github.com/HaeffnerLab/Haeffner-Lab-LabRAD-Tools/)| Originally developed by the Martinis Lab at UCSB for superconducting experiments.  AMOLabRAD and LabRAD tools are part of an effort by Haeffner Lab at Berkeley to use LabRAD in ion trap setups. | 
 |TRiCS (Trapped Ion Control System) | Innsbruck | Mentioned briefly in [thesis1](https://quantumoptics.at/images/publications/dissertation/2017_guggemos_diss.pdf), [thesis2](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&uact=8&ved=0ahUKEwjYmIennp_bAhWwt1kKHf4hCKMQFggpMAA&url=https%3A%2F%2Fquantumoptics.at%2Fimages%2Fpublications%2Fdiploma%2Fdiplom_pauli.pdf&usg=AOvVaw3WNj7LnfLWwBLVv177FxWq) and [thesis3](http://www.diva-portal.org/smash/get/diva2:1203307/FULLTEXT01.pdf) | Developed by in-house programmer in Blatt lab at Innsbruck.  Also used by the Hennrich lab in Stockholm.|
 |LabView          | National Instruments               |  | Pretty much the current default option, with many ion trap groups using it.|
+|MasterControlProgram [MCP] | | | Kilian Singer, University Kassel, Germany|
+|Pulse Sequencer | MIT 2002-2010| [WBM](https://web.archive.org/web/20140105044601/http://pulse-programmer.org/) [WP](https://en.wikipedia.org/wiki/Pulse_programming) | designed by Paul Pham |
 
 Other software control infrastructure for (quantum) science:
 
