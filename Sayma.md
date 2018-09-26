@@ -97,14 +97,19 @@ mmc-firmware/build/out$ objcopy -I binary openMMC_full.bin -O ihex openMMC_full.
 ```
 
 ### Flashing MMC
-You need to install FlashMagic and connect USB to Sayma, then:
-
-1. Select proper CPU and interface
-2. Select all flash blocks for erase along with CodeRd Prot
-3. Select update file
-4. Enable verify after programming, then click start
-
-![](images/38621736-c32fa116-3da1-11e8-9725-d01b5da09adb.png)
+The following steps do not require any physical modifications to Sayma v1 PCB. 
+- Hardware: NXP LPCXpresso LPC-Link 2 Rev B, ribbon cable 
+- Software: LPCXpresso (obtained from NXP website)
+- Steps:
+    - connect NXP J7 header -- ribbon -- AMC
+    - connect USB to PC
+        - on Linux: dmesg shows LPC-LINK2… /dev/ttyACM0	
+    - select import Exiting Projects into Workspace
+    - select root directory of project
+    - select '''mmc-firmware''' which should already contain binary files
+    - select program Flash icon (grey on right side)
+    - select program Flash memory and file ```build/out/openMMC.axf```
+    - no need to specify base address
 
 ## MMC Terminal
 The fourth serial interface exposed by Sayma over USB is MMC Console. How to use it is discussed [here](https://github.com/sinara-hw/sinara/issues/358#issuecomment-380463815) and [here](https://github.com/sinara-hw/sinara/issues/521#issuecomment-371195293). The MMC terminal works in FlashMagic and Terminalbpp, both on Windows. 
