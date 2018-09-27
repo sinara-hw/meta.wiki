@@ -79,6 +79,28 @@ LEDs lie under SFPs (left to right).
 - LD5: user defined "SFP1"
 - LD19: user defined
 
+### RTM channels
+Mapping of SMA connectors to functionality for RTM. 
+```
+O      
+  O    sawg4
+O
+  O    sawg5
+O 
+  O    sawg6
+O 
+  O    sawg7
+O
+  O    sawg0
+O
+  O    sawg1
+O
+  O    sawg2
+O 
+  O    sawg3
+O      input for 100 MHz clock, 10 dBm
+```
+
 ### Debug Tools	
 
 Sayma_AMC and Sayma_RTM have several RF debug ports. Use low-profile 90-deg adapters for debugging in chassis. 	
