@@ -5,7 +5,7 @@ Sayma is a smart arbitrary waveform generator, providing 8 channels of 1.2 GSPS 
 
 |PCB | design files | schematics | manual |
 |----|--------------|------------|--------|
-|Sayma_AMC | [ARTIQ_EE/PCB_Sayma_AMC](https://github.com/m-labs/sinara/tree/master/ARTIQ_EE/PCB_Sayma_AMC) | [here](https://github.com/m-labs/sinara/blob/master/ARTIQ_EE/Sayma_AMC.pdf) | [link](https://github.com/m-labs/sinara/files/1770866/SaymaAMC.pdf) |
+|Sayma_AMC | [ARTIQ_EE/PCB_Sayma_AMC](https://github.com/sinara-hw/sinara/blob/master/ARTIQ_EE/SAYMA_AMC.pdf) | [here](https://github.com/m-labs/sinara/blob/master/ARTIQ_EE/Sayma_AMC.pdf) | [link](https://github.com/m-labs/sinara/files/1770866/SaymaAMC.pdf) |
 |Sayma_RTM | [ARTIQ_EE/PCB_Sayma_RTM](https://github.com/m-labs/sinara/tree/master/ARTIQ_EE/PCB_Sayma_RTM) | [here](https://github.com/m-labs/sinara/blob/master/ARTIQ_EE/Sayma_RTM.pdf) | [link](https://github.com/m-labs/sinara/files/1708297/SaymaRTM.pdf) |
 
 The PCBs are double width, mid height AMC module. 
