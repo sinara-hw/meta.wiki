@@ -121,14 +121,12 @@ mmc-firmware/build/out$ objcopy -I binary openMMC_full.bin -O ihex openMMC_full.
 ### Flashing MMC
 The following steps do not require any physical modifications to Sayma v1 PCB. 
 - Hardware: NXP LPCXpresso LPC-Link 2 Rev B, ribbon cable 
-- Software: LPCXpresso (obtained from NXP website)
+- Software: LPCXpresso (obtained from NXP website, Linux or Windows)
 - Steps:
     - connect NXP J7 header -- ribbon -- AMC
     - connect USB to PC
         - on Linux: dmesg shows LPC-LINK2… /dev/ttyACM0	
-    - select import Exiting Projects into Workspace
-    - select root directory of project
-    - select '''mmc-firmware''' which should already contain binary files
+    - create "New Project" for LPC1776. 
     - select program Flash icon (grey on right side)
     - select program Flash memory and file ```build/out/openMMC.axf```
     - no need to specify base address
