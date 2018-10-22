@@ -20,8 +20,6 @@ BaseMod is a base-band input/output mezzanine. Design files are [here](https://g
 
 NB: 12/2017 Allaki was [renamed](https://github.com/m-labs/sinara/issues/396) BaseMod.
 
-To do: add image
-
 ### Outputs
 
 BaseMod provides two independent RF outputs, featuring:
@@ -34,6 +32,8 @@ BaseMod provides two independent RF outputs, featuring:
 - **Fast, high-isolation RF switch**: HMC349LP4C; 67dB isolation at 1GHz; controllable in  with real-time control.
 - **Power detector**: AD8363ACPZ on switch "off" port for monitoring and power levelling.
 - **Optional isolation of output grounds**: to avoid ground loops, achieved by fitting capacitors and washers.
+
+MicrowaveOffice simulations of several output filters were [discussed](https://github.com/sinara-hw/sinara/issues/108) and the models are in [source](https://github.com/sinara-hw/sinara/tree/master/ARTIQ_ALTIUM/Sayma_AFEs/BaseMod/Docs).
 
 ### Inputs
 
