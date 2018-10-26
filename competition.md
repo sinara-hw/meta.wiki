@@ -40,5 +40,5 @@ Control system hardware (and related) for quantum information experiments.
 |Houke | Princeton | [arxiv](https://arxiv.org/pdf/1703.00942.pdf) | |
 |LabRAD hardware| UCSB| [DOI](https://arxiv.org/abs/1507.03122) | |
 |Easy Phi| | [link](http://easy-phi.unige.ch) | no activity on github since 2014 |
-|M-ACTION Hardware| ETH Zurich | [Vlad's Thesis](https://www.research-collection.ethz.ch/bitstream/handle/20.500.11850/295923/Thesis_VNegnevitsky.pdf)  [Mentioned in this thesis](https://quantumoptics.at/images/publications/diploma/MichaelMeth_Kontrolle_Laserimpulse_QIV.pdf) | Developed in the Home Lab at ETH Zurich.  Being adopted by Blatt lab at Innsbruck. |
+|M-ACTION Hardware| ETH Zurich | [Vlad's Thesis](https://www.research-collection.ethz.ch/bitstream/handle/20.500.11850/295923/Thesis_VNegnevitsky.pdf), [Mentioned in this thesis](https://quantumoptics.at/images/publications/diploma/MichaelMeth_Kontrolle_Laserimpulse_QIV.pdf) | Developed in the Home Lab at ETH Zurich.  Being adopted by Blatt lab at Innsbruck. |
 |AFCZ | Warsaw | [github](https://github.com/gkasprow/AFCZ/wiki) | FMC carrier based on Xilinx Zynq (ZU7EV or ZU11EG) |
