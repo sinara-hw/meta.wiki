@@ -27,3 +27,5 @@
 | Grabber | 3U extension module for Kasli/VHDCI breakout to interface with digital cameras via Camera Link | production | -- | -- |
 | SATA-SFP | media converter | production | - | - |
 | Shuttler | 100-400 MSPS high precision DAC on AMC | R&D in progress | -- | schematic review |
+| Thermostat | two channel precise TEC temperature controller | design review done | dec 2018 | proto delivery |
+| Banker | 128 channel 3.3V/5V digital IO with versatile IO extenders | design review done | dec 2018 | proto delivery
