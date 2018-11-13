@@ -17,7 +17,7 @@ Other software control infrastructure for (quantum) science:
 
 |Name              | Origin           | Link                             | Comment |
 |-----             |----              |-----                             | ------  |
-|Labber            |2015      |[labber.org](http://labber.org/) |
+|Labber            |2015      |[labber.org](http://labber.org/) | Relies on 3rd party vendor's support for deterministic [timing](http://labber.org/online-doc/html/Measurement.html#hardware-timing-and-synchronization). No support for closed-loop feedback or low-latency branching. 
 |QITKAT            | Oak Ridge | [DOI](http://spie.org/Publications/Journal/10.1117/1.OE.53.8.086103?SSO=1) | Software-defined quantum communication systems |
 |ZIO| | | A software framework for Linux device drivers aimed at supporting controls and data acquisition hardware. ZIO supports sub-nanosecond timestamps, block-oriented input and output and transport of meta-data with the data samples.| 
 | LabScript | | [labscriptsuite.org](http://labscriptsuite.org/) [DOI](https://aip.scitation.org/doi/10.1063/1.4817213) | |
