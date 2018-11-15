@@ -83,21 +83,21 @@ LEDs lie under SFPs (left to right).
 Mapping of SMA connectors to functionality for RTM. 
 ```
 O      
-  O    sawg4
-O
-  O    sawg5
-O 
-  O    sawg6
-O 
   O    sawg7
 O
-  O    sawg0
+  O    sawg6
+O 
+  O    sawg5
+O 
+  O    sawg4
 O
-  O    sawg1
+  O    sawg3
 O
   O    sawg2
+O
+  O    sawg1
 O 
-  O    sawg3
+  O    sawg0
 O      input for 100 MHz clock, 10 dBm
 ```
 
@@ -112,10 +112,8 @@ Sayma_AMC and Sayma_RTM have several RF debug ports. Use low-profile 90-deg adap
 
 ### Building OpenMMC Firmware For Sayma
 ```
-mmc-firmware/build$ cmake .. -DBOARD=sayma -DBOARD_RTM=sayma -DTARGET_CONTROLLER=LPC1776 -DCMAKE_BUILD_TYPE=Release -DBENCH_TEST=true
-mmc-firmware/build/out$ make clean
-mmc-firmware/build/out$ make full_binary
-mmc-firmware/build/out$ objcopy -I binary openMMC_full.bin -O ihex openMMC_full.hex
+mmc-firmware$ make
+mmc-firmware/build/out$ arm-none-eabi-objcopy -I binary -O ihex openMMC.bin openMMC.hex
 ```
 
 ### Flashing MMC
@@ -132,7 +130,7 @@ The following steps do not require any physical modifications to Sayma v1 PCB.
     - no need to specify base address
 
 ## MMC Terminal
-The fourth serial interface exposed by Sayma over USB is MMC Console. How to use it is discussed [here](https://github.com/sinara-hw/sinara/issues/358#issuecomment-380463815) and [here](https://github.com/sinara-hw/sinara/issues/521#issuecomment-371195293). The MMC terminal works in FlashMagic and Terminalbpp, both on Windows. 
+The fourth serial interface exposed by Sayma over USB is MMC Console. How to use it is discussed [here](https://github.com/sinara-hw/sinara/issues/358#issuecomment-380463815) and [here](https://github.com/sinara-hw/sinara/issues/521#issuecomment-371195293). Flash `openMMC.hex` file. The MMC terminal works in FlashMagic and Terminalbpp, both on Windows. 
 
 - 115200 8N1
 - no hardware handshaking (CTS, RTS disabled)
