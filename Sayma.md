@@ -133,7 +133,7 @@ The following steps do not require any physical modifications to Sayma v1 PCB.
 
 ![](https://user-images.githubusercontent.com/11598020/38621736-c32fa116-3da1-11e8-9725-d01b5da09adb.png)
 
-Flash `openMMC.hex` file generated with command above. Choose last COM port that shows up in Device Manager, when you connect USB to Sayma.
+Flash `openMMC.hex` file generated with command above. Choose last COM port that shows up in Device Manager, when you connect USB to Sayma. Close all other terminals, that have this COM port open.
 
 ## MMC Terminal
 The fourth serial interface exposed by Sayma over USB is MMC Console. How to use it is discussed [here](https://github.com/sinara-hw/sinara/issues/358#issuecomment-380463815) and [here](https://github.com/sinara-hw/sinara/issues/521#issuecomment-371195293). The MMC terminal works in FlashMagic and Terminalbpp, both on Windows. 
