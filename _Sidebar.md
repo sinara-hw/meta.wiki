@@ -22,7 +22,7 @@
 [Clocker](https://github.com/sinara-hw/Clocker/wiki): Clock Buffer   
 [Thermostat](https://github.com/sinara-hw/Thermostat/wiki): Temp Controller
 [Banker](https://github.com/sinara-hw/Banker/wiki): Versatile 128x IO
-[Stabilizer](https://github.com/sinara-hw/Stabilizer/wiki): CPU + 2x ADC + 2x DAC 
+[Stabilizer](https://github.com/sinara-hw/Stabilizer/wiki): Fast 2xADC+2xDAC 
 [Humpback](https://github.com/sinara-hw/Humpback/wiki): EEM carrier with SBC
 
 ## MicroTCA Ecosystem
