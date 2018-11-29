@@ -107,7 +107,7 @@ EEM PCBs are designed to mount either in a stand-alone enclosure, or in a 19" ra
 
 Standard open 3U DIN sub-racks/crates ("Baugruppenträger") [Fischer 10025291](https://www.reichelt.de/Baugruppentraeger/BGT-384-180/3/index.html?ACTION=3&GROUPID=7756&ARTICLE=33986&SEARCH=%252A&START=0&OFFSET=100&) work well. As do small cases like [PROMA 133061 10"](https://www.reichelt.de/Baugruppentraeger/GEH-SG-1-10/3/index.html?ACTION=3&GROUPID=7756&ARTICLE=50437&SEARCH=proma&START=0&OFFSET=100&) or [PROMA 133063 19"](https://www.reichelt.de/Baugruppentraeger/GEH-SG-1-19/3/index.html?ACTION=3&GROUPID=7756&ARTICLE=50439&SEARCH=proma&START=0&OFFSET=100&)
 
-Joe's system ([Issue 188](https://github.com/m-labs/sinara/issues/188)):
+System Recommended by @jbqubit ([Issue 188](https://github.com/m-labs/sinara/issues/188)):
 
 | Descriptor | Manufacturer | Cost | P/N | Qty |Extended |
 |------------|--------------|------|-----|-----|------|
@@ -115,6 +115,7 @@ Joe's system ([Issue 188](https://github.com/m-labs/sinara/issues/188)):
 | rack | Vector Electronics [0] | [$225/ea](http://www.vectorelect.com) | CCA72-84-01 | 1 | pre-assembled 3U rack |
 | card guides | Vector Electronics [0] | [$19/ea](http://www.gerberelec.com/) | CG3-160/12 | 4 | 160 mm card guide pkg of 12 |
 | 1U blanks | Rosewill | [$15/ea](https://www.amazon.com/Rosewill-Horizontal-Vented-Cabinet-RSA-1UPA003/dp/B06XCHJY7J) | RSA-1UPA003 | 2 | 1U 19 Inch Horizontal Metal Blank Panel with Vented slots |
+| 12 V supply| Digi-Key | $30/ea | AKM65US12 (1470-4452-ND)| 1 | AC-DC adapter |
 
 [0] may be ordered direct from Vector
 - 11115 Vanowen Street; North Hollywood, CA  91605
