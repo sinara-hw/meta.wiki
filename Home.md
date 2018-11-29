@@ -64,8 +64,8 @@ Information about the Eurocard Extension Module (EEM) standard can be found [her
 
 ### Carriers
 
-* [VHDCI carrier](https://github.com/sinara-hw/Kasli/wiki)
-* [Kasli](https://github.com/sinara-hw/VHDCI_Carrier/wiki)
+* [Kasli](https://github.com/sinara-hw/Kasli/wiki)
+* [VHDCI carrier](https://github.com/sinara-hw/VHDCI_Carrier/wiki)
 
 ### Extension modules
 
