@@ -43,3 +43,4 @@ Control system hardware (and related) for quantum information experiments.
 |Easy Phi| | [link](http://easy-phi.unige.ch) | no activity on github since 2014 |
 |M-ACTION Hardware| ETH Zurich | [Vlad's Thesis](https://www.research-collection.ethz.ch/bitstream/handle/20.500.11850/295923/Thesis_VNegnevitsky.pdf), [Mentioned in this thesis](https://quantumoptics.at/images/publications/diploma/MichaelMeth_Kontrolle_Laserimpulse_QIV.pdf) | Developed in the Home Lab at ETH Zurich.  Being adopted by Blatt lab at Innsbruck. |
 |AFCZ | Warsaw | [github](https://github.com/gkasprow/AFCZ/wiki) | FMC carrier based on Xilinx Zynq (ZU7EV or ZU11EG) |
+|Zurich Instruments||[Website](https://www.zhinst.com)|They [propose here](https://www.zhinst.com/applications/quantumnano/trapped-ion) that their SC qubit hardware can be used for ion trapping.  No known users.  Per channel cost of their AWGs is probably too high to run a lab full of AOMs off.|
