@@ -10,6 +10,8 @@ Sayma is a smart arbitrary waveform generator, providing 8 channels of 1.2 GSPS 
 
 The PCBs are double width, mid height AMC module. 
 
+The schematics and layout are made with Mentor Xpedition. There is a free viewer: [visECAD Viewer](https://www.mentor.com/pcb/downloads/visecad-viewer/). 
+
 ## Sayma AMC
 ![](images/Sayma_AMC_rev1.0_front.jpg)
 
