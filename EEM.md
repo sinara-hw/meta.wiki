@@ -5,7 +5,7 @@ Eurocard Extension Module (EEM) is a Sinara standard for low-cost, low-bandwidth
 EEM peripherals are supplied with power and a digital interface from an [EEM Carrier](#eem-carriers), such as [Kasli](https://github.com/sinara-hw/Kasli/wiki), via ribbon cables using the [EEM Connector](#eem-connectors) interface. 
 
 A potential v2 revision of the EEM connector has been discussed [here](https://github.com/m-labs/sinara/issues/323).  
-A backplane has also been [proposed](EEMBackplane) but has been shelved for the foreseeable future.
+A backplane has also been [proposed](EEMBackplane) and [CompactPCI Serial](https://en.wikipedia.org/wiki/CompactPCI_Serial) standard was chosen as the existing COTS platform. Existing EEM modules can be used with CPCIS backplane using [CompactPCI Serial 2 EEM Adapter](https://github.com/sinara-hw/CompactPCISerial_EEM_Adapter/wiki). Standard CPCIS backplane constraints to only 4HP modules, so 84HP full-width backplane is being specified. Discussion on the possible backplane options is [here](https://github.com/sinara-hw/CompactPCISerial_EEM_Adapter/issues/1)
 
 # Small system example
 ![EEM-DIO-crate](images/EEM_crate_DIO.jpg)
@@ -19,7 +19,7 @@ EEM Carriers provide [EEM Connectors](#eem-connectors) to supply EEM peripherals
 
 # EEM Connectors
 
-EEM connectors provide a standardised means of connecting EEM peripherals to a carrier, such as [Kasli](https://github.com/sinara-hw/Kasli/wiki), which provides power and real-time digital IO.
+EEM connectors provide a standardized means of connecting EEM peripherals to a carrier, such as [Kasli](https://github.com/sinara-hw/Kasli/wiki), which provides power and real-time digital IO.
 
 Connectors are 2x15 100mil pitch male pin-header (pinout below). Wiring between boards is typically done using ribbon cable (50mil wire pitch).
 
@@ -59,11 +59,11 @@ Connector pinout:
 | 29 | 12V | MP | 30 |
 
 LVDS is compatible with 1.8V, 2.5 and 3.3V bank supply.
-Metlino utilises 1.8V FPGA bank supply, while Kasli utilises 2.5V supply.
+Metlino utilizes 1.8V FPGA bank supply, while Kasli utilizes 2.5V supply.
 
 Each EEM peripheral has an EEPROM on its I2C bus for identification.
 
-Digikey has those 30 pin IDC ribbons as assemblies [M3DDA-3018J-ND](https://www.digikey.com/short/q8bhz2).
+Digikey has those 30 pins IDC ribbons as assemblies [M3DDA-3018J-ND](https://www.digikey.com/short/q8bhz2).
 The use of the strain relief is debatable. It increases assembly height beyond 4HP.
 
 ## EEM Connector Protocol
@@ -103,7 +103,7 @@ A board can draw up to 2A (limited by EEM connector and ribbon cable). The sum o
 
 # EEM Chassis/Enclosures
 
-EEM PCBs are designed to mount either in a stand-alone enclosure, or in a 19" rack.
+EEM PCBs are designed to mount either in a stand-alone enclosure or in a 19" rack.
 
 Standard open 3U DIN sub-racks/crates ("Baugruppenträger") [Fischer 10025291](https://www.reichelt.de/Baugruppentraeger/BGT-384-180/3/index.html?ACTION=3&GROUPID=7756&ARTICLE=33986&SEARCH=%252A&START=0&OFFSET=100&) work well. As do small cases like [PROMA 133061 10"](https://www.reichelt.de/Baugruppentraeger/GEH-SG-1-10/3/index.html?ACTION=3&GROUPID=7756&ARTICLE=50437&SEARCH=proma&START=0&OFFSET=100&) or [PROMA 133063 19"](https://www.reichelt.de/Baugruppentraeger/GEH-SG-1-19/3/index.html?ACTION=3&GROUPID=7756&ARTICLE=50439&SEARCH=proma&START=0&OFFSET=100&)
 
