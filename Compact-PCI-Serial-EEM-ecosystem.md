@@ -1,7 +1,7 @@
 There were several discussions about possible backplane specification. Compact PCI Serial (CPCIS) standard seems to fit the EEM ecosystem quite nicely.
 There are however several constraints:
-- The CPCIS defines slots as 4HP only, this means that 8HP EEM modules would waste precious slots or would have to be modified to support [MCX connectors](https://github.com/sinara-hw/Sampler/issues/13).
-- Another is I2C support. CPCIS defines common bus across the backplane, EEM assumes individual buses between modules and the carrier board.
+- The CPCIS specification defines slots as 4HP only, this means that 8HP EEM modules would waste precious slots or would have to be modified to support [MCX connectors](https://github.com/sinara-hw/Sampler/issues/13).
+- Another is I2C support. The CPCIS standard defines common I2C/SMBus across the backplane, EEM assumes individual buses between modules and the carrier board.
 - CPCIS defines boards as 160mm long but existing EEM modules are also 160mm long, so all of them would have to support CPCIS connectors which makes them incompatible with the existing EEM ecosystem. Dual-connector boards are possible but can be implemented only on the new product releases.
 - we have 8 LVDS and 16 LVDS (dual EEM) modules. Both modes need to be supported.
 
@@ -12,12 +12,17 @@ CERN also wants to develop custom CPCIS components that better match their need:
 - 84HP backplane compatible with CPCIS chassis, utilizing 8x 8HP CPCIS modules
 - Controllers based on Rad-Tolerant FPGAs and standard SoCs like Zynq.
 
-There goals seem to be nearly identical as ours. To overcom the constraints we propose following CPSIs ecosystem:
-- standard CPCIS chassis with backplane mounted on 220mm depth. The Power supply has dedicated backplane mounted on 160mm.
+Their goals seem to be nearly identical to ours. To overcome the constraints we propose following CPSIs ecosystem:
+- standard CPCIS chassis with backplane mounted on 220mm depth. The Power supply has a dedicated backplane mounted on 160mm.
+- P1 connector is used to route 8 LVDS signals + 4 of second channel LVDS signals. P6 is used to route the remaining 4  of second channel LVDS signals.
 - Existing EEM modules can be used in such 220mm chassis with [Adapter](https://github.com/sinara-hw/CompactPCISerial_EEM_Adapter/wiki).
-- I2C access will be ensured by using PCI_EN lines which are dedicated to every CPCIS slot. Each module has 220Ohm pulldown to GND on PCI_EN line. The same line is used to enable analog multiplexer that connects EEM I2C bus with backplane I2C bus. The controller will first probe status of the line with weak pullup. If low state is detected, it will overdrive the line with 3.3V signal and read the unique ID and board FRU content that describes module features like unique name.
-- to support both single EEM and dual EEM modules, the CPCIS Adapter modul will have 2 connectors. Lower, P1 for first 8 LVDS links and upper, P6 for next 6 LVDS links.
-- DRTIO clock can be distributed using dedicated backplane line foreseen for PCI clock distribution. Every adapter can convert it to sinle ended mode and route it to MMCX connector. The EEM modules that need that clock can source it either from Clocker module or from the adapter depending on required noise performance.
-- Existing 8HP modules can be used with CPCIS Adapter on the right most slot without wasting CPCIS slots. 
+- I2C access will be ensured by using PCI_EN lines which are dedicated to every CPCIS slot. Each module has 220Ohm pulldown to GND on PCI_EN line. The same line is used to enable analog multiplexer that connects EEM I2C bus with the backplane I2C bus. The controller will first probe the status of the line with a weak pull-up. If the low state is detected, it will overdrive the line with 3.3V signal and read the unique ID and board FRU content that describes module features like a unique name.
+- to support both single EEM and dual EEM modules, the CPCIS Adapter module will have 2 connectors. Lower, P1 for first 8 LVDS links and upper, P6 for next 6 LVDS links.
+- DRTIO clock can be distributed using a dedicated backplane line foreseen for the PCI clock distribution. Every adapter can convert it to the single-ended mode and route it to the MMCX connector. The EEM modules that need that clock can source it either from the Clocker module or from the adapter depending on required noise performance.
+- Existing 8HP modules can be used with CPCIS Adapter on the rightmost slot without wasting CPCIS slots. Any other position wastes one CPCIS slot. This can be mitigated within the Controller design.
+- Dual channel (16 LVDS) modules are supported in every slot, but not all slots have the full support of the controller. Existing Kasli controller would support only 4 dual channel slots.
+- The controller can be based on the existing Kasli v1.2 module with an attached dedicated adapter board that routes all 8 IDC connectors + backplane signals to the backplane connector. To support dual EEM in any slot, 32 LVDS lines routed originally to Kasli backplane can be distributed to 8 CPCI slots using LVDS bus switches. In this way, once the Controller detects the dual-channel module, it can assign a second communication channel. The new revision of Kasli controller will have 12 IDC connectors so the dedicated adapter would be needed. 
+- The ZynQ controller that is currently [being specified](https://github.com/sinara-hw/meta/issues/29) would follow the same IDC connector pinout to make use of identical CPCIS adapter as Kasli does.
+- The ZynQ controller developed by CERN can be used natively. It will provide the FMC connector and larger FPGA.
 
 
