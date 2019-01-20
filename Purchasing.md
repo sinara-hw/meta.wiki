@@ -3,6 +3,7 @@ Anyone is free to build their own copies of Sinara hardware based on schematics 
 # Production boards 
 You can now buy the following boards fully populated and tested.
 
+- Booster
 - VHDCI_carrier
 - BNC_DIO
 - SMA_DIO
@@ -18,5 +19,7 @@ You can now buy the following boards fully populated and tested.
 - HD68 to IDC adapter
 
 The primary commercial supplier of Sinara boards is [technosystem.pl](http://technosystem.pl/en/), who accepts PayPal or purchase orders. Email Wojciech Niedźwiedź (wniedzwiedz at technosystem.com.pl), copying in Grzegorz Kasprowicz (kasprowg  at  gmail.com) to get a quote. Lead time depends on board type, some are kept on stock, some are produced in batches on request. TechnoSystem has setup a [website](https://technosystemlabs.com/) for Sinara hardware sales.  
+
+The secondary commercial supplier of Sinara boards is [Creotech Instruments SA](http://creotech.pl/en/home/). So far only production batches (>10 boards) are accepted and the lead time is usually 8 weeks. Email Anna Kamińska (anna.kaminska at creotech.pl) copying in Grzegorz Kasprowicz (kasprowg  at  gmail.com) to get a quote.
 
 Buying bare boards requires assembly and willingness to understand, configure, and build ARTIQ (compile FPGA bitstreams, firmware, flash the boards, etc.). Those who want a pre-assembled chassis and more than community support should contact sales at [m-labs.hk](http://m-labs.hk) to get a quote. Payment by bank transfer, credit card, or bitcoin.
