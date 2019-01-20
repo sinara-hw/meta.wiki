@@ -45,6 +45,7 @@ To do: add diagrams showing example hardware configurations to give prospective 
 
 * [Greg's NACTI poster](talks/poster_NACTI.pdf)
 * [Paweł's master thesis proposal talk](talks/pawel_kasli_mgr2.pdf)
+* [Robert's poster](https://quartiq.de/talks/ARTIQ_Sinara.pdf)
 
 ## MicroTCA hardware
 
@@ -75,10 +76,14 @@ Information about the Eurocard Extension Module (EEM) standard can be found [her
 * [Zotino](https://github.com/sinara-hw/Zotino/wiki): 32-channel DAC  
 * [Sampler](https://github.com/sinara-hw/Sampler/wiki): 8-channel ADC  
 * [Grabber](https://github.com/sinara-hw/Grabber/wiki): Camera Framegrabber 
-* [Mirny](https://github.com/sinara-hw/Mirny/wiki): Microwave Synthesiser  
-* [Urukul](https://github.com/sinara-hw/Urukul/wiki): DDS  
+* [Mirny](https://github.com/sinara-hw/Mirny/wiki): Quad Microwave Synthesiser  
+* [Urukul](https://github.com/sinara-hw/Urukul/wiki): Quad DDS  
 * [Clocker](https://github.com/sinara-hw/Clocker/wiki): Clock Buffer   
 * [Thermostat](https://github.com/sinara-hw/Thermostat/wiki): Temp Controller
+* [Humpback](https://github.com/sinara-hw/Humpback/wiki): SBC baseboard with FPGA
+* [Stabilizer](https://github.com/sinara-hw/Stabilizer/wiki): Dual channel fast servo
+* [Banker](https://github.com/sinara-hw/Banker/wiki): FPGA-based 128x GPIO wihh adapters
+* [Fastino](https://github.com/sinara-hw/Fastino/wiki): Fast  32-channel DAC
 
 ## Support hardware
 
