@@ -82,6 +82,15 @@ For packages from overseas to USA please also include the following in the waybi
 - physicist, Chris Ballance, cjbe
 - electrical engineer, Weida Zhang, weida.zhang ((at)) eng.ox.ac.uk, WeiDaZhang
 
+## Shipping to Oxford
+```
+The Clarendon Lab
+Parks Road
+Oxford
+OX1 3PU
+UK
+```
+
 # Uni Hannover/PTB
 - Team leader, Christian Ospelkaus, chanlists
 
