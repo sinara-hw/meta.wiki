@@ -144,3 +144,16 @@ The fourth serial interface exposed by Sayma over USB is MMC Console. How to use
 - no hardware handshaking (CTS, RTS disabled)
 
 Note that this does not work under Linux without making a board modification. See [link](https://github.com/sinara-hw/sinara/issues/542). 
+
+## V1 Rework 
+
+Following are white-wire changes identified after boards shipped from WUT to physicists.
+
+- Slow start MOSFET for power. It’s located at the board edge, close to the AMC connector. [link](https://user-images.githubusercontent.com/4325054/48792964-e2bd4e80-ecf5-11e8-89fb-310052b136a4.jpg)
+
+- [second](https://github.com/sinara-hw/sinara/issues/600#issuecomment-440341704) 
+
+- [third](https://github.com/sinara-hw/sinara/issues/600#issuecomment-440342557), close to the RTM connector
+
+
+
