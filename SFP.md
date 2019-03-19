@@ -13,6 +13,8 @@ A table of tested SFP parts and the hardware they are known to work with.
 
 # Sayma v1 SFP parts
 
+**It is unclear how much of what's below was particular to quirks of the old Sayma v1 hardware.**
+
 The most basic use of SFP is to connect a core device to an Master PC via an Ethernet hub. The following parts are sufficient.
  
 - fiber: SM 9/125 OS2 single-mode simplex fiber patch cable with connectors LC/UPC-LC/UPC (not angle polished) (eg [sf.com p/n SM-LCU-LCU-SX-FS-2M-PVC](https://www.fs.com/products/40435.html))
