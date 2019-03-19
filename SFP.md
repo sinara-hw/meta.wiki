@@ -4,11 +4,11 @@ Sinara Core Devices (Kasli, Sayma, Metlino) use SFP modules for several purposes
 
 # Known good SFP parts
 
-A table of tested SFP parts and the hardware they are known to work with.
+Tested SFP parts and the hardware they are known to work with.
 
-| Type | Description | Sinara Hardware |
+| Type | Description | Sinara Hardware (Tester) |
 | --- | --- | --- |
-| 1000BASE-T SFP | Cisco SFP-GE-T Compatible ([fs.com p/n: 11773](https://www.fs.com/products/12626.html)) | Kasli v1.1 |
+| 1000BASE-T SFP | Cisco SFP-GE-T Compatible ([fs.com p/n: 11773](https://www.fs.com/products/12626.html)) | Kasli v1.1 (Oxford)|
 
 
 # Sayma v1 SFP parts
