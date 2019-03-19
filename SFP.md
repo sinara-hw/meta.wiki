@@ -2,7 +2,17 @@ Sinara Core Devices (Kasli, Sayma, Metlino) use SFP modules for several purposes
 - Connection from Core Device to ARTIQ Master via Ethernet switch.
 - Synchronization of Core Devices via ARTIQ DRTIO
 
-# Core Device to Ethernet Switch 
+# Known good SFP parts
+
+A table of tested SFP parts and the hardware they are known to work with.
+
+| Type | Description | Sinara Hardware |
+| --- | --- | --- |
+| 1000BASE-T SFP | Cisco SFP-GE-T Compatible ([fs.com p/n: 11773](https://www.fs.com/products/12626.html)) | Kasli v1.1 |
+
+
+# Sayma v1 SFP parts
+
 The most basic use of SFP is to connect a core device to an Master PC via an Ethernet hub. The following parts are sufficient.
  
 - fiber: SM 9/125 OS2 single-mode simplex fiber patch cable with connectors LC/UPC-LC/UPC (not angle polished) (eg [sf.com p/n SM-LCU-LCU-SX-FS-2M-PVC](https://www.fs.com/products/40435.html))
