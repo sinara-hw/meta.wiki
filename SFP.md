@@ -2,7 +2,7 @@ Sinara Core Devices (Kasli, Sayma, Metlino) use SFP modules for several purposes
 - Connection from Core Device to ARTIQ Master via Ethernet switch.
 - Synchronization of Core Devices via ARTIQ DRTIO
 
-# Known good SFP parts
+## Known good SFP parts
 
 Tested SFP parts and the hardware they are known to work with.
 
@@ -11,7 +11,7 @@ Tested SFP parts and the hardware they are known to work with.
 | 1000BASE-T SFP | Cisco SFP-GE-T Compatible ([fs.com p/n: 11773](https://www.fs.com/products/12626.html)) | Kasli v1.1 (Oxford)|
 
 
-# Sayma v1 SFP parts
+## Sayma v1 SFP parts
 
 **It is unclear how much of what's below was particular to quirks of the old Sayma v1 hardware.**
 
@@ -24,11 +24,11 @@ The most basic use of SFP is to connect a core device to an Master PC via an Eth
 
 Here, a single mode optical fiber is used for bi-directional communication using two-channel wavelength division multiplexing. The SFP modules at either end of the fiber differ based on the laser diode color and grating configuration. 
 
-## Other configurations
+### Other configurations
 A variety of other SFP components also work with Sayma hardware. 
 - 1000BASE-T twisted-pair copper GBIC: core device -- SFP-GB-GE-T --- RJ45 copper --- SFP-GB-GE-T --- switch (eg sf.com p/n 34976)
 - Direct attach cable (twinax), and SFP slot in upstream switch
 - Pair of 1000BASE-LX modules plus LC-LC duplex fiber and SFP slot in switch
 
-## Parts that do not work
+### Parts that do not work
 - SFP-GE-T 10/100/1000BASE-T SFP
