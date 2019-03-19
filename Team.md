@@ -65,6 +65,7 @@ For packages from overseas to USA please also include the following in the waybi
 - Procurement leader, Mariusz Mróz, Mariusz.Mroz ((at)) creotech.pl, mmroz88
 - FPGA specialist (gigabit stuff, verification), Adrian Byszuk, Adrian.Byszuk ((at)) creotech.pl, abyszuk
 - Testbench & MTCA specialist, Krzysztof Macias, Krzysztof.Macias ((at)) creotech.pl, km-cti
+- engineer, Mikołaj Sowiński
 
 # Warsaw Technosystem
 - shipping: use DHL, TNT, Fedex with tracking number 
