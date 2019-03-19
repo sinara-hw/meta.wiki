@@ -8,7 +8,7 @@ Tested SFP parts and the hardware they are known to work with.
 
 | Type | Description | Sinara Hardware (Tester) |
 | --- | --- | --- |
-| 1000BASE-T SFP | Cisco SFP-GE-T Compatible ([fs.com p/n: 11773](https://www.fs.com/products/12626.html)) | Kasli v1.1 (Oxford)|
+| SFP to Copper RJ45 (1000BASE-T) | Cisco SFP-GE-T Compatible ([fs.com p/n: 11773](https://www.fs.com/products/12626.html)) | Kasli v1.1 (Oxford)|
 
 
 ## Sayma v1 SFP parts
