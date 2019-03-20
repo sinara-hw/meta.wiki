@@ -8,7 +8,7 @@ Tested SFP parts and the hardware they are known to work with.
 
 | Type | Description | Sinara Hardware |
 | --- | --- | --- |
-| SFP to Copper RJ45 (1000BASE-T) | SFP-GB-GE-T ([fs.com p/n: 11773](https://www.fs.com/products/12626.html)) | Kasli v1.1|
+| SFP to Copper RJ45 (1000BASE-T) | SFP-GB-GE-T ([fs.com #11773](https://www.fs.com/products/12626.html)) | Kasli v1.1|
 
 
 ## Sayma v1 SFP parts
