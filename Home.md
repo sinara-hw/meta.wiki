@@ -49,19 +49,17 @@ To do: add diagrams showing example hardware configurations to give prospective 
 
 ## MicroTCA hardware
 
-An overview of uTCA in Sinara can be found [here](uTCA), for more detailed information on specific topics, see the links below.
+An overview of uTCA in Sinara can be found [here](uTCA), for more detailed information on specific topics, see the links below. The uTCA hardware is still in beta and not yet fullly supported by ARTIQ. See [this](https://github.com/sinara-hw/meta/wiki/Status) page for status. 
 
 * [_uTCA Chassis_](uTCA_Chassis)
 * [_Metlino_](https://github.com/sinara-hw/Metlino/wiki): uTCA MCH (rack master device)
 * [_Sayma_](Sayma): 8 channel 2.4GSPS Smart Arbitrary Waveform Generator
-* [_Baikal_](Baikal): rack clock distribution module
-* [Clock generation mezzanines](ClockMezzanines)
 * [Sayma analogue front-end mezzanines](SaymaAFE)
 * [uTCA misc](uTCAMisc): mainly adapters and test harnesses
 
 ## Kasli and extensions
 
-Information about the Eurocard Extension Module (EEM) standard can be found [here](EEM).
+Information about the Eurocard Extension Module (EEM) standard can be found [here](EEM). Not all PCBs in this section are fully debugged and supported by ARTIQ. See [this](https://github.com/sinara-hw/meta/wiki/Status) page for status. 
 
 ### Carriers
 
