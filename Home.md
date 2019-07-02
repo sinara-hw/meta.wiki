@@ -59,7 +59,10 @@ An overview of uTCA in Sinara can be found [here](uTCA), for more detailed infor
 
 ## Kasli and extensions
 
-Information about the Eurocard Extension Module (EEM) standard can be found [here](EEM). Not all PCBs in this section are fully debugged and supported by ARTIQ. See [this](https://github.com/sinara-hw/meta/wiki/Status) page for status. 
+* Information about the Eurocard Extension Module (EEM) standard can be found [here](EEM). 
+* Not all PCBs in this section are fully debugged and supported by ARTIQ. See [this](https://github.com/sinara-hw/meta/wiki/Status) page for status. 
+* Code for provisioning of Kasli hardware is [here](https://github.com/quartiq/kasli-i2c). 
+* Code for testing of Kasli-based crates is [here](https://github.com/m-labs/artiq/blob/master/artiq/examples/kasli/repository/kasli_tester.py).
 
 ### Carriers
 
@@ -67,6 +70,7 @@ Information about the Eurocard Extension Module (EEM) standard can be found [her
 * [VHDCI carrier](https://github.com/sinara-hw/VHDCI_Carrier/wiki)
 
 ### Extension modules
+* Code for provisioning of EEM hardware is [here](https://github.com/quartiq/kasli-i2c). 
 
 * [DIO_BNC](https://github.com/sinara-hw/DIO_BNC/wiki): Digital IO on BNCs  
 * [DIO_SMA](https://github.com/sinara-hw/DIO_SMA/wiki): Digital IO on SMAs  
