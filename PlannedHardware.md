@@ -85,25 +85,6 @@ Possible improvements:
 - Link to paper when published
 
 
-
 # Current controller
 
-Low-noise current controller for (low-power) laser diodes.
-
-* module or mezzanine?
-* linkage to Thermostat, Stabilizer, and Zapper?
-
-## A
-
-This is an iteration of the Libbrecht-Hall design, via Dallan Durfee (https://arxiv.org/abs/0805.0015).
-
-- Based on https://github.com/jqiamo/current-controller/tree/v2-updates (branch needs to be rolled back into master)
-- Current feed-forward from [piezo driver](#hv-piezo-driver)
-- Existing MOSFET supports 0-180mA; modifications might be necessary depending on diode voltage. Overlapping footprints for higher current MOSFETS (untested, but on the list of things to do).
-- ~ 10MHz analog modulation bandwidth summed onto output
-- cf https://arxiv.org/abs/1604.00374 (reduce noise when operating near current rail)
-- low-frequency 1/f noise from voltage reference temperature instability -> use different reference.
-
-## B
-
-* Using fewer discretes, e.g. like the devices from https://www.koheron.com/ (LT3045, LT3261, OPA567, LT6655)
+https://github.com/sinara-hw/meta/issues/37
