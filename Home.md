@@ -1,27 +1,28 @@
-Sinara is an open-source hardware ecosystem originally designed for use in quantum physics experiments running the [ARTIQ](https://m-labs.hk/artiq/) control software. It is licensed under CERN OHL v1.2.
+Sinara is an open-source (CERN OHL v1.2) hardware ecosystem designed by physicists for use in quantum science laboratories largely focused on work with trapped atomic ion qubits. Sinara is designed to work closely with the [ARTIQ](https://m-labs.hk/artiq/) control software. While Sinara and ARTIQ were founded by a particular niche in the experimental physics community, users and contributors from all disciplines are invited to use and contribute to the project. 
 
-Control electronics used in many trapped-ion and other quantum physics experiments suffers from a number of problems. In general, an ad-hoc solution is hastily put together in-house without enough consideration
-about good design, reproducibility, testing and documentation. This makes those systems unreliable, fragile, and difficult to use and maintain. It also duplicates work in different laboratories. In
-addition, the performance and features of the existing systems (e.g. regarding pulse shaping abilities) is becoming insufficient for some experiments.
 
-To alleviate those problems, Sinara aims to be:
+***
 
-- high-quality
-- simple to use and "turn-key"
-- reproducible and open
+
+Control electronics used in many atomic physics laboratories suffers from a number of problems. Control solutions developed in-house by physicists often optimize for lab-specific needs and the publish-or-perish reality of many PIs circumstances. The result is solutions that compromise on architectural design, reproducibility, testing and documentation which translates into systems that are fragile, difficulty to reproduce in other labs and hard to maintain. It also duplicates similar infrastructural work undertaken in other laboratories. Further, the performance and feature set of commercial off the shelf hardware-software solutions is poorly matched to many labs needs (e.g. RF pulse shaping, branching latency). 
+
+To alleviate those problems, Sinara _aims_ to be:
+
+- fully transparent design workflow 
+- open source hardware, firmware and unit tests
+- simple to use and "turn-key" (we're not quite "turn-key" yet) 
+- reproducible 
 - flexible and modular
-- well tested
+- well tested at the hardware level
 - well supported by the ARTIQ control software
-
-To see how Sinara can be used in your labs, take a look at our [case studies](CaseStudies) showing Sinara in Action.
 
 Sinara is currently developed by a [collaboration](team) including M-Labs, QUARTIQ, Warsaw University of Technology (WUT), US Army Research Laboratory (ARL), the University of Oxford, the University of Maryland and NIST. The majority of the hardware was designed by WUT. The work was funded by ARL, Duke University, the University of Oxford, and the University of Freiburg.
 
-_Currently, much of this hardware is at the prototyping stage._ Information about the status of the various hardware projects making up Sinara can be found [here](Status). Advice about purchasing Sinara hardware can be found [here](Purchasing).
+_Currently, much of this hardware is well tested, commercially available and deployed for routine use in many AMO labs._ Information about the status of the various hardware projects making up Sinara can be found [here](Status). Options for purchasing Sinara hardware can be found [here](Purchasing). 
 
 # Overview
 
-Following the ARTIQ model, an experiment consists of a core device (master) -- typically either a [Metlino](Metlino) or [Kasli](https://github.com/sinara-hw/Kasli/wiki) -- controlling multiple slave devices in real time using ARTIQ's [distributed real-time IO](https://github.com/m-labs/artiq/wiki/DRTIO) (DRTIO) protocol. DRTIO provides both gigabit communication links and time distribution over copper cable or optical fibres. It synchronises all device clocks, ensuring they have deterministic phase relationships, and enables nanosecond timing resolution for input and output events across all devices in the experiment. More detailed information about communication between devices and time distribution inside Sinara can be found [here](SinaraClocking).
+Following the ARTIQ model, a minimal laboratory setup consists of a core device (master) -- typically either a [Metlino](Metlino) or [Kasli](https://github.com/sinara-hw/Kasli/wiki) -- controlling multiple slave devices in real time using the ARTIQ [distributed real-time IO](https://github.com/m-labs/artiq/wiki/DRTIO) (DRTIO) protocol. DRTIO provides both gigabit communication links and time distribution over copper cable or optical fiber. It synchronizes all device clocks, ensuring they have deterministic phase relationships, and enables nanosecond timing resolution for input and output events across all devices in the experiment. More detailed information about communication between devices and time distribution inside Sinara can be found [here](SinaraClocking).
 
 Sinara uses two main form factors for hardware requiring real-time control: microTCA (uTCA) and Eurocard Extension Modules (EEM). Non real-time hardware is typically connected to the host PC using ethernet.
 
