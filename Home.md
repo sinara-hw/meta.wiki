@@ -36,12 +36,6 @@ uTCA hardware interfaces with the extension modules either directly, using a [VH
 
 ![Example 1: Metlino as Artiq master](images/overview.png)
 
-To do: add diagrams showing example hardware configurations to give prospective users an idea of how it all works.  e.g:
-
-1. Simple Kasli rack
-2. Simple uTCA rack
-3. More complex system with uTCA + Kasli. 
-
 ## Talks and Posters
 
 * [Greg's NACTI poster](talks/poster_NACTI.pdf)
@@ -82,7 +76,6 @@ An overview of uTCA in Sinara can be found [here](uTCA), for more detailed infor
 * [Mirny](https://github.com/sinara-hw/Mirny/wiki): Quad Microwave Synthesiser  
 * [Urukul](https://github.com/sinara-hw/Urukul/wiki): Quad DDS  
 * [Clocker](https://github.com/sinara-hw/Clocker/wiki): Clock Buffer   
-* [Thermostat](https://github.com/sinara-hw/Thermostat/wiki): Temp Controller
 * [Humpback](https://github.com/sinara-hw/Humpback/wiki): SBC baseboard with FPGA
 * [Stabilizer](https://github.com/sinara-hw/Stabilizer/wiki): Dual channel fast servo
 * [Banker](https://github.com/sinara-hw/Banker/wiki): FPGA-based 128x GPIO wihh adapters
@@ -93,6 +86,7 @@ An overview of uTCA in Sinara can be found [here](uTCA), for more detailed infor
 Other supporting hardware, not requiring real-time control from the ARTIQ master:
 
 * [Booster](https://github.com/sinara-hw/Booster/wiki): RF Power Amplifier
+* [Thermostat](https://github.com/sinara-hw/Thermostat/wiki): Temp Controller
 
 ## Adapters and breakout
 
