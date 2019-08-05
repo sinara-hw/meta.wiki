@@ -97,7 +97,7 @@ Other supporting hardware, not requiring real-time control from the ARTIQ master
 
 ## Misc
 
-A list of hardware projects that haven't yet become professionally-designed parts of Sinara can be found [here](PlannedHardware). These projects range from ideas waiting for further specification/funding to well-advanced physicist-designed projects that haven't been professionally developed/tested yet.
+A list of future hardware ideas can be found [here](PlannedHardware). 
 
 # Project structure and development
 
