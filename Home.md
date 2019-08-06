@@ -65,7 +65,6 @@ An overview of uTCA in Sinara can be found [here](uTCA), for more detailed infor
 * [VHDCI carrier](https://github.com/sinara-hw/VHDCI_Carrier/wiki)
 
 ### Extension modules
-* Code for provisioning of EEM hardware is [here](https://github.com/quartiq/kasli-i2c). 
 
 * [DIO_BNC](https://github.com/sinara-hw/DIO_BNC/wiki): Digital IO on BNCs  
 * [DIO_SMA](https://github.com/sinara-hw/DIO_SMA/wiki): Digital IO on SMAs  
@@ -92,8 +91,15 @@ Other supporting hardware, not requiring real-time control from the ARTIQ master
 
 * [SATA to SFP](https://github.com/sinara-hw/SATA_SFP/wiki)
 * [BNC to IDC](https://github.com/sinara-hw/BNC_IDC/wiki)
-* [HD68 to IDC](HD68-IDC)
-* [BP Adapter](BP-adapter)
+* [SMA to IDC](https://github.com/sinara-hw/SMA_IDC_Adapter)
+* [HD68 to IDC](https://github.com/sinara-hw/IDC_HD68_Adapter/wiki)
+* [VHDCI to EDGE Buffered](https://github.com/sinara-hw/Banker_VHDCI_2_EDGE_Buffered)
+* [VHDCI to EDGE](https://github.com/sinara-hw/Banker_VHDCI_2_EDGE)
+* [BNC to EDGE](https://github.com/sinara-hw/Banker_EDGE_2_BNC)
+* [DSUB9 to EDGE](https://github.com/sinara-hw/Banker_EDGE_2_DSUB)
+* [SMA to EDGE](https://github.com/sinara-hw/Banker_EDGE_2_SMA)
+* Screw terminal to EDGE
+* BP Adapter
 
 ## Misc
 
