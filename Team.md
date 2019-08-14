@@ -7,14 +7,13 @@ email addresses: {rj,sb} at {m-labs.hk,quartiq.de}
 
 # [NIST Boulder](/nist-ionstorage)
 - physicist, Daniel Slichter, dhs ((at)) nist.gov, [dhslichter](/dhslichter)
-- physicist, David Allcock, [dtcallcock](/dtcallcock)
 
 # UMD
 - <s>physicist, Jason Amini, amini ((at)) umd.edu, [jasonamini](/jasonamini)</s> has left UMD
 - <s>physicist (LogiQ), Kristin Beck, beck ((at)) umd.edu, [k-beck](/k-beck)</s> has left UMD
 - <s>physicist, Kai M. Hudek, khudek ((at)) umd.edu, [khudek](/khudek)</s> has left UMD
-- physicist (BaYb), Marty Lichtman, lichtman ((at)) umd.edu, [TheCakeIsAPi](/TheCakeIsAPi) 
-- physicist, Joe Britton, joe.britton.arl ((at)) gmail.com, [jbqubit](/jbqubit)
+- <s>physicist (BaYb), Marty Lichtman, lichtman ((at)) umd.edu, [TheCakeIsAPi](/TheCakeIsAPi)  </s> has left UMD
+- physicist, Joe Britton, britton@umd.edu ((at)) gmail.com, [jbqubit](/jbqubit)
 
 ## shipping to UMD
 - shipping: UPS or FedEx (do not use DHL, the United States Postal Service or other carriers)
@@ -54,7 +53,7 @@ For packages from overseas to USA please also include the following in the waybi
 <s>- FPGA lead is Wojciech Zabolotny, wzab01 ((at)) gmail.com, wzab </s>
 - project graduate student is Michał Gąska, michalgaska2 ((at)) gmail.com, [michallgaska](/michallgaska) 
 - documentation and schematic review, Filip Świtakowski, switakowski.filip ((at)) gmail.com, [filipswit](/filipswit)
-- Kasli schematic+layout, Pawel Kulik, P.P.Kulik((at))stud.elka.pw.edu.pl , [marmeladapk](/marmeladapk) 
+
 - RF PA , Tomasz Filipek, tfilipek((at))mion.elka.pw.edu.pl , [thomasRF](/thomasRF) 
 - embedded programming, Jakub Jarosinski
 - Schematics & PCB design, Tomasz Przywózki
@@ -66,6 +65,7 @@ For packages from overseas to USA please also include the following in the waybi
 - FPGA specialist (gigabit stuff, verification), Adrian Byszuk, Adrian.Byszuk ((at)) creotech.pl, abyszuk
 - Testbench & MTCA specialist, Krzysztof Macias, Krzysztof.Macias ((at)) creotech.pl, km-cti
 - engineer, Mikołaj Sowiński
+- Paweł Kulik, pawel.kulik ((at)) creotech.pl , [marmeladapk](/marmeladapk) 
 
 # Warsaw Technosystem
 - shipping: use DHL, TNT, Fedex with tracking number 
@@ -97,7 +97,6 @@ UK
 
 # Duke
 - PI, Ken Brown, ken.brown ((at)) duke.edu
-- graduate student, Omid Khosravani, omid.khosravani  ((at)) duke.edu, [trxw](/trxw)
 
 # [Oregon](/OregonIons)
-- PI, David Allcock, dallcock ((at)) uoregon.edu, [dtcallcock](/dtcallcock)
+- PI, David Allcock, dallcock ((at)) uoregon.edu, [dtcallcock](/dtcallcock), [web](https://ions.uoregon.edu)
