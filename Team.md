@@ -59,13 +59,15 @@ For packages from overseas to USA please also include the following in the waybi
 - Schematics & PCB design, Tomasz Przywózki
 
 # Warsaw Creotech
-- Team leader, Marcin Kiepiela, Marcin.Kiepiela ((at)) creotech.pl, mkiepiela
-- FPGA specialist, Marek Gumiński, Marek.Guminski ((at)) creotech.pl, mguminski
-- Procurement leader, Mariusz Mróz, Mariusz.Mroz ((at)) creotech.pl, mmroz88
-- FPGA specialist (gigabit stuff, verification), Adrian Byszuk, Adrian.Byszuk ((at)) creotech.pl, abyszuk
-- Testbench & MTCA specialist, Krzysztof Macias, Krzysztof.Macias ((at)) creotech.pl, km-cti
+Let XX =  @creotech.pl
+- Team leader, Marcin Kiepiela, Marcin.Kiepiela@XX, mkiepiela
+- FPGA specialist, Marek Gumiński, Marek.Guminski@XX, mguminski
+- Procurement leader, Mariusz Mróz, Mariusz.Mroz@XX, mmroz88
+- FPGA specialist (gigabit stuff, verification), Adrian Byszuk, Adrian.Byszuk@XX, abyszuk
+- Testbench & MTCA specialist, Krzysztof Macias, Krzysztof.Macias@XX, km-cti
 - engineer, Mikołaj Sowiński
-- Paweł Kulik, pawel.kulik ((at)) creotech.pl , [marmeladapk](/marmeladapk) 
+- Paweł Kulik, pawel.kulik@XX, [marmeladapk](/marmeladapk) 
+- Anna Kaminska, anna.kaminska@XX, [akaminska](/akaminska)
 
 # Warsaw Technosystem
 - shipping: use DHL, TNT, Fedex with tracking number 
