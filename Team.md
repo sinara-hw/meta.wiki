@@ -9,11 +9,10 @@ email addresses: {rj,sb} at {m-labs.hk,quartiq.de}
 - physicist, Daniel Slichter, dhs ((at)) nist.gov, [dhslichter](/dhslichter)
 
 # UMD
-- <s>physicist, Jason Amini, amini ((at)) umd.edu, [jasonamini](/jasonamini)</s> has left UMD
-- <s>physicist (LogiQ), Kristin Beck, beck ((at)) umd.edu, [k-beck](/k-beck)</s> has left UMD
-- <s>physicist, Kai M. Hudek, khudek ((at)) umd.edu, [khudek](/khudek)</s> has left UMD
-- <s>physicist (BaYb), Marty Lichtman, lichtman ((at)) umd.edu, [TheCakeIsAPi](/TheCakeIsAPi)  </s> has left UMD
-- physicist, Joe Britton, britton@umd.edu ((at)) gmail.com, [jbqubit](/jbqubit)
+XX = umd.edu
+- <s>physicist (BaYb), Marty Lichtman, lichtman@XX, [TheCakeIsAPi](/TheCakeIsAPi)  </s> has left UMD
+- physicist, Joe Britton, britton@XX, [jbqubit](/jbqubit)
+- physicist, Alessandro Restelli, arestell@XX, [restelli](/restelli)
 
 ## shipping to UMD
 - shipping: UPS or FedEx (do not use DHL, the United States Postal Service or other carriers)
@@ -59,7 +58,7 @@ For packages from overseas to USA please also include the following in the waybi
 - Schematics & PCB design, Tomasz Przywózki
 
 # Warsaw Creotech
-Let XX =  @creotech.pl
+XX = creotech.pl
 - Team leader, Marcin Kiepiela, Marcin.Kiepiela@XX, mkiepiela
 - FPGA specialist, Marek Gumiński, Marek.Guminski@XX, mguminski
 - Procurement leader, Mariusz Mróz, Mariusz.Mroz@XX, mmroz88
