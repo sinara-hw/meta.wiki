@@ -1,4 +1,4 @@
-This page contains hardware projects that haven't yet become professionally-designed parts of Sinara yet. These projects range from ideas waiting for further specification/funding to well-advanced physicist-designed projects that haven't been professionally developed/tested yet.
+This page contains hardware projects that are being discussed and considered to become part of Sinara. These projects range from ideas waiting for further specification and funding to well-advanced physicist-designed projects that haven't been professionally developed/tested yet.
 
 # Stamper
 
@@ -85,6 +85,10 @@ Possible improvements:
 - Link to paper when published
 
 
-# Current controller
+# Driver: Laser diode current controller
 
 https://github.com/sinara-hw/meta/issues/37
+
+# Fastino: 32 channel, 2 MS/s, 16 bit DAC
+
+https://github.com/sinara-hw/Fastino/issues/1
