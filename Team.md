@@ -13,6 +13,7 @@ XX = umd.edu
 - <s>physicist (BaYb), Marty Lichtman, lichtman@XX, [TheCakeIsAPi](/TheCakeIsAPi)  </s> has left UMD
 - physicist, Joe Britton, britton@XX, [jbqubit](/jbqubit)
 - physicist, Alessandro Restelli, arestell@XX, [restelli](/restelli)
+- Drew Risinger, drisingr ((at)) terpmail.umd.edu [drewrisinger](/drewrisinger)
 
 ## shipping to UMD
 - shipping: UPS or FedEx (do not use DHL, the United States Postal Service or other carriers)
