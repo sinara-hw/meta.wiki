@@ -51,15 +51,12 @@ For packages from overseas to USA please also include the following in the waybi
 - analog/RF lead is Samer BouHabib, samerbouhabib ((at)) gmail.com, [sbouhabib](/sbouhabib) 
 <s>- FPGA lead is Wojciech Zabolotny, wzab01 ((at)) gmail.com, wzab </s>
 - project graduate student is Michał Gąska, michalgaska2 ((at)) gmail.com, [michallgaska](/michallgaska) 
-- documentation and schematic review, Filip Świtakowski, switakowski.filip ((at)) gmail.com, [filipswit](/filipswit)
-
-- RF PA , Tomasz Filipek, tfilipek((at))mion.elka.pw.edu.pl , [thomasRF](/thomasRF) 
 - embedded programming, Jakub Jarosinski
 - Schematics & PCB design, Tomasz Przywózki
+- Paweł Kulik, [marmeladapk](/marmeladapk) 
 
 # Warsaw Creotech
 XX = creotech.pl
-- Team leader, Marcin Kiepiela, Marcin.Kiepiela@XX, mkiepiela
 - FPGA specialist, Marek Gumiński, Marek.Guminski@XX, mguminski
 - Procurement leader, Mariusz Mróz, Mariusz.Mroz@XX, mmroz88
 - FPGA specialist (gigabit stuff, verification), Adrian Byszuk, Adrian.Byszuk@XX, abyszuk
