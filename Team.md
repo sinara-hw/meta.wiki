@@ -1,22 +1,24 @@
-# [M-Labs](/m-labs), [QUARTIQ](/quartiq)
+## [M-Labs](/m-labs), [QUARTIQ](/quartiq)
 
 - Robert Jordens, [jordens](/jordens)
 - Sebastien Bourdeauducq, [sbourdeauducq](/sbourdeauducq)
 email addresses: {rj,sb} at {m-labs.hk,quartiq.de}
 - Alexander Shafir, ashafir ((at)) gmail.com, [a-shafir](/a-shafir)
 
-# [NIST Boulder](/nist-ionstorage)
+## [NIST Boulder](/nist-ionstorage)
 - physicist, Daniel Slichter, dhs ((at)) nist.gov, [dhslichter](/dhslichter)
 
-# UMD
-XX = umd.edu
-- <s>physicist (BaYb), Marty Lichtman, lichtman@XX, [TheCakeIsAPi](/TheCakeIsAPi)  </s> has left UMD
-- physicist, Joe Britton, britton@XX, [jbqubit](/jbqubit)
-- physicist, Alessandro Restelli, arestell@XX, [restelli](/restelli)
-- Drew Risinger, drisingr ((at)) terpmail.umd.edu [drewrisinger](/drewrisinger)
+## UMD
 
-## shipping to UMD
-- shipping: UPS or FedEx (do not use DHL, the United States Postal Service or other carriers)
+- Joe Britton, physicist, britton@XX, [jbqubit](/jbqubit)
+- Alessandro Restelli, physicist, arestell@XX, [restelli](/restelli)
+- Drew Risinger, drisingr ((at)) terpmail.umd.edu [drewrisinger](/drewrisinger)
+- <s>Marty Lichtman, physicist (BaYb), lichtman@XX, [TheCakeIsAPi](/TheCakeIsAPi)  </s> has left UMD
+
+XX = umd.edu
+
+### Shipping to UMD
+Ship via UPS or FedEx (do not use DHL, the United States Postal Service or other carriers) to
 ```
 PSC Receiving 
 University of Maryland  
@@ -24,11 +26,11 @@ University of Maryland
 College Park, MD 20742  
 (301) 405-5986
 ```
-If billing the University include an envelope inside box with the following.
+If billing the University include an envelope inside box with the following:
 - Invoice
 - [GAD X-9](http://www.umaryland.edu/financialservices/forms/)
 
-For packages from overseas to USA please also include the following in the waybill. 
+For packages from overseas to USA please also include the following in the waybill:
 - Federal Tax Identification Number (TIN) for University of Maryland College Park: 52-6002033
 - For each item in box list the following. 
     - part number
@@ -38,7 +40,7 @@ For packages from overseas to USA please also include the following in the waybi
     - description of end us of part
     - comment on potential hazards of part 
 
-### Sayma_AMC example
+#### Sayma_AMC example
 - part number: Sayma_AMCv1.0
 - serial number: 392477_08
 - manufacturer: Technosystems, Warsaw, Poland
@@ -47,25 +49,26 @@ For packages from overseas to USA please also include the following in the waybi
 - hazards: none
 
 
-# Warsaw WUT
-- team lead is Grzegorz Kasprowicz, kasprowg ((at)) gmail.com,  [gkasprow](/gkasprow)
-- analog/RF lead is Samer BouHabib, samerbouhabib ((at)) gmail.com, [sbouhabib](/sbouhabib) 
-- <s>FPGA lead is Wojciech Zabolotny, wzab01 ((at)) gmail.com, wzab </s>
-- project graduate student is Michał Gąska, michalgaska2 ((at)) gmail.com, [michallgaska](/michallgaska) 
-- embedded programming, Jakub Jarosinski
-- Schematics & PCB design, Tomasz Przywózki
+## Warsaw WUT
+- Grzegorz Kasprowicz, team lead, kasprowg ((at)) gmail.com,  [gkasprow](/gkasprow)
+- Samer BouHabib, analog/RF lead, samerbouhabib ((at)) gmail.com, [sbouhabib](/sbouhabib) 
+- Michał Gąska, project graduate student, michalgaska2 ((at)) gmail.com, [michallgaska](/michallgaska) 
+- Jakub Jarosinski, embedded programming
+- Tomasz Przywózki, schematics & PCB design
 - Paweł Kulik, [marmeladapk](/marmeladapk) 
+- <s>Wojciech Zabolotny, FPGA lead, wzab01 ((at)) gmail.com, wzab </s>
 
-# Warsaw Creotech
-XX = creotech.pl
-- FPGA specialist, Marek Gumiński, Marek.Guminski@XX, mguminski
-- Procurement leader, Mariusz Mróz, Mariusz.Mroz@XX, mmroz88
-- Testbench & MTCA specialist, Krzysztof Macias, Krzysztof.Macias@XX, km-cti
-- engineer, Mikołaj Sowiński
+## Warsaw Creotech
+- Marek Gumiński, FPGA specialist, Marek.Guminski@XX, mguminski
+- Mariusz Mróz, Procurement leader, Mariusz.Mroz@XX, mmroz88
+- Krzysztof Macias, Testbench & MTCA specialist, Krzysztof.Macias@XX, km-cti
+- Mikołaj Sowiński, engineer
 - Paweł Kulik, pawel.kulik@XX, [marmeladapk](/marmeladapk) 
 - Anna Kaminska, anna.kaminska@XX, [akaminska](/akaminska)
 
-# Warsaw Technosystem
+XX = creotech.pl
+
+## Warsaw Technosystem
 - shipping: use DHL, TNT, Fedex with tracking number 
     ```
     TechnoSystem Labs 
@@ -73,28 +76,29 @@ XX = creotech.pl
     Okulickiego 7/9
     05-500 Piaseczno, Polska
     ```
-- business manager, Agata Zmorczyńska,  azmorczynska ((at)) technosystem.com.pl
-- engineer, Wojciech Niedźwiedź, wniedzwiedz ((at)) technosystem.com.pl
+- Agata Zmorczyńska, business manager, azmorczynska ((at)) technosystem.com.pl
+- Wojciech Niedźwiedź, engineer, wniedzwiedz ((at)) technosystem.com.pl
 
-# Oxford
-- physicist, Tom Harty, hartytp
-- physicist, Chris Ballance, cjbe
-- electrical engineer, Weida Zhang, weida.zhang ((at)) eng.ox.ac.uk, WeiDaZhang
+## Oxford
+- Tom Harty, physicist, hartytp
+- Chris Ballance, physicist, cjbe
+- Weida Zhang, electrical engineer, weida.zhang ((at)) eng.ox.ac.uk, WeiDaZhang
+- David Nadlinger, physicist, [dnadlinger](/dnadlinger)
 
-## Shipping to Oxford
+### Shipping to Oxford
 ```
-The Clarendon Lab
+Clarendon Laboratory, Stores (rear)
 Parks Road
 Oxford
 OX1 3PU
 UK
 ```
 
-# Uni Hannover/PTB
-- Team leader, Christian Ospelkaus, chanlists
+## Uni Hannover/PTB
+- Christian Ospelkaus, team leader, chanlists
 
-# Duke
-- PI, Ken Brown, ken.brown ((at)) duke.edu
+## Duke
+- Ken Brown, PI, ken.brown ((at)) duke.edu
 
-# [Oregon](/OregonIons)
-- PI, David Allcock, dallcock ((at)) uoregon.edu, [dtcallcock](/dtcallcock), [web](https://ions.uoregon.edu)
+## [Oregon](/OregonIons)
+- David Allcock, PI, dallcock ((at)) uoregon.edu, [dtcallcock](/dtcallcock), [web](https://ions.uoregon.edu)
