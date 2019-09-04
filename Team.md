@@ -3,8 +3,7 @@
 - Robert Jordens, [jordens](/jordens)
 - Sebastien Bourdeauducq, [sbourdeauducq](/sbourdeauducq)
 
-> email addresses: {rj,sb} at {m-labs.hk,quartiq.de}
-
+  email addresses: {rj,sb} at {m-labs.hk,quartiq.de}
 - Alexander Shafir, ashafir ((at)) gmail.com, [a-shafir](/a-shafir)
 
 ## [NIST Boulder](/nist-ionstorage)
@@ -71,15 +70,17 @@ For packages from overseas to USA please also include the following in the waybi
 XX = creotech.pl
 
 ## Warsaw Technosystem
-- shipping: use DHL, TNT, Fedex with tracking number 
-    ```
-    TechnoSystem Labs 
-    Wojciech Niedźwiedź
-    Okulickiego 7/9
-    05-500 Piaseczno, Polska
-    ```
 - Agata Zmorczyńska, business manager, azmorczynska ((at)) technosystem.com.pl
 - Wojciech Niedźwiedź, engineer, wniedzwiedz ((at)) technosystem.com.pl
+
+### Shipping to Technosystem
+Use DHL, TNT, Fedex with tracking number, to:
+```
+TechnoSystem Labs 
+Wojciech Niedźwiedź
+Okulickiego 7/9
+05-500 Piaseczno, Polska
+```
 
 ## [Oxford](/oxfordiontrapgroup)
 - Tom Harty, physicist, hartytp
