@@ -2,18 +2,20 @@
 
 - Robert Jordens, [jordens](/jordens)
 - Sebastien Bourdeauducq, [sbourdeauducq](/sbourdeauducq)
-email addresses: {rj,sb} at {m-labs.hk,quartiq.de}
+
+> email addresses: {rj,sb} at {m-labs.hk,quartiq.de}
+
 - Alexander Shafir, ashafir ((at)) gmail.com, [a-shafir](/a-shafir)
 
 ## [NIST Boulder](/nist-ionstorage)
-- physicist, Daniel Slichter, dhs ((at)) nist.gov, [dhslichter](/dhslichter)
+- Daniel Slichter, physicist, dhs ((at)) nist.gov, [dhslichter](/dhslichter)
 
 ## UMD
 
 - Joe Britton, physicist, britton@XX, [jbqubit](/jbqubit)
 - Alessandro Restelli, physicist, arestell@XX, [restelli](/restelli)
 - Drew Risinger, drisingr ((at)) terpmail.umd.edu [drewrisinger](/drewrisinger)
-- <s>Marty Lichtman, physicist (BaYb), lichtman@XX, [TheCakeIsAPi](/TheCakeIsAPi)  </s> has left UMD
+- <s>Marty Lichtman, physicist (BaYb), lichtman@XX, [TheCakeIsAPi](/TheCakeIsAPi)</s> has left UMD
 
 XX = umd.edu
 
@@ -41,12 +43,12 @@ For packages from overseas to USA please also include the following in the waybi
     - comment on potential hazards of part 
 
 #### Sayma_AMC example
-- part number: Sayma_AMCv1.0
-- serial number: 392477_08
-- manufacturer: Technosystems, Warsaw, Poland
-- description: Printed circuit boards (PCB) for digital electronics. 
-- purpose: The PCBs are designed to control laboratory equipment such as diode lasers. The package does not contain lasers. 
-- hazards: none
+> - part number: Sayma_AMCv1.0
+> - serial number: 392477_08
+> - manufacturer: Technosystems, Warsaw, Poland
+> - description: Printed circuit boards (PCB) for digital electronics. 
+> - purpose: The PCBs are designed to control laboratory equipment such as diode lasers. The package does not contain lasers. 
+> - hazards: none
 
 
 ## Warsaw WUT
@@ -79,7 +81,7 @@ XX = creotech.pl
 - Agata Zmorczyńska, business manager, azmorczynska ((at)) technosystem.com.pl
 - Wojciech Niedźwiedź, engineer, wniedzwiedz ((at)) technosystem.com.pl
 
-## Oxford
+## [Oxford](/oxfordiontrapgroup)
 - Tom Harty, physicist, hartytp
 - Chris Ballance, physicist, cjbe
 - Weida Zhang, electrical engineer, weida.zhang ((at)) eng.ox.ac.uk, WeiDaZhang
