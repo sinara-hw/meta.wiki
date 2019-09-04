@@ -49,7 +49,7 @@ For packages from overseas to USA please also include the following in the waybi
 # Warsaw WUT
 - team lead is Grzegorz Kasprowicz, kasprowg ((at)) gmail.com,  [gkasprow](/gkasprow)
 - analog/RF lead is Samer BouHabib, samerbouhabib ((at)) gmail.com, [sbouhabib](/sbouhabib) 
-<s>- FPGA lead is Wojciech Zabolotny, wzab01 ((at)) gmail.com, wzab </s>
+- <s>FPGA lead is Wojciech Zabolotny, wzab01 ((at)) gmail.com, wzab </s>
 - project graduate student is Michał Gąska, michalgaska2 ((at)) gmail.com, [michallgaska](/michallgaska) 
 - embedded programming, Jakub Jarosinski
 - Schematics & PCB design, Tomasz Przywózki
@@ -59,7 +59,6 @@ For packages from overseas to USA please also include the following in the waybi
 XX = creotech.pl
 - FPGA specialist, Marek Gumiński, Marek.Guminski@XX, mguminski
 - Procurement leader, Mariusz Mróz, Mariusz.Mroz@XX, mmroz88
-- FPGA specialist (gigabit stuff, verification), Adrian Byszuk, Adrian.Byszuk@XX, abyszuk
 - Testbench & MTCA specialist, Krzysztof Macias, Krzysztof.Macias@XX, km-cti
 - engineer, Mikołaj Sowiński
 - Paweł Kulik, pawel.kulik@XX, [marmeladapk](/marmeladapk) 
