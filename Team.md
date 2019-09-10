@@ -105,3 +105,6 @@ UK
 
 ## [Oregon](/OregonIons)
 - David Allcock, PI, dallcock ((at)) uoregon.edu, [dtcallcock](/dtcallcock), [web](https://ions.uoregon.edu)
+
+## ColdQuanta, UK
+- Tim Ballance, physicist, timothy.ballance ((at)) coldquanta.co.uk, [tballance](/tballance)
