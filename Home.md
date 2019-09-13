@@ -77,7 +77,7 @@ An overview of uTCA in Sinara can be found [here](uTCA), for more detailed infor
 * [Clocker](https://github.com/sinara-hw/Clocker/wiki): Clock Buffer   
 * [Humpback](https://github.com/sinara-hw/Humpback/wiki): SBC baseboard with FPGA
 * [Stabilizer](https://github.com/sinara-hw/Stabilizer/wiki): Dual channel fast servo
-* [Banker](https://github.com/sinara-hw/Banker/wiki): FPGA-based 128x GPIO wihh adapters
+* [Banker](https://github.com/sinara-hw/Banker/wiki): FPGA-based 128x GPIO with adapters
 * [Fastino](https://github.com/sinara-hw/Fastino/wiki): Fast  32-channel DAC
 
 ## Support hardware
@@ -99,7 +99,8 @@ Other supporting hardware, not requiring real-time control from the ARTIQ master
 * [DSUB9 to EDGE](https://github.com/sinara-hw/Banker_EDGE_2_DSUB)
 * [SMA to EDGE](https://github.com/sinara-hw/Banker_EDGE_2_SMA)
 * Screw terminal to EDGE
-* BP Adapter
+* [CPCIS to EEM adapter](https://github.com/sinara-hw/CompactPCISerial_EEM_Adapter/wiki)
+* [Kasli Backplane to EEM adapter](https://github.com/sinara-hw/Kasli-backplane-adapter/wiki)
 
 ## Misc
 
