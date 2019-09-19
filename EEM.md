@@ -104,6 +104,10 @@ A board can draw up to 2A (limited by EEM connector and ribbon cable). The sum o
 
 [Sanken HWB](https://www.digikey.de/short/q85vrz) are some "enclosed" chassis-mount modules that have extremely low ripple for an SMPS and high efficiency.
 
+# EEM Signal Integrity (SI)
+
+Basic SI testing for Kasli with [long EEM cables](https://github.com/sinara-hw/Kasli/issues/14). 
+
 # EEM Chassis/Enclosures
 
 EEM PCBs are designed to mount either in a stand-alone enclosure or in a 19" rack.
