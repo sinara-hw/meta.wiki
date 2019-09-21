@@ -38,8 +38,9 @@
 | 36 | [RSOC-AMC](https://github.com/sinara-hw/RFSOC-AMC/wiki) | AMC module with octal 4GS/s ADC + 6GS/s DAC | R&D | Nov 2019 | schematic review | 
 | 37 | [Clocker](https://github.com/sinara-hw/Clocker/wiki) | Low noise clock distribution module | production | - | - |
 | 38 | Kasli CPCIS adapter | Compact PCI Serial 220mm adapter for Kasli | R&D in progress | Oct 2019 | schematic and PCB review |
-| 39 | [Pounder](https://github.com/sinara-hw/Pounder/wiki) |  PDH lock signal generator | R&D in progress | Nov 2019 | schematic review |
+| 39 | [Stabilizer-Pounder](https://github.com/sinara-hw/Pounder/wiki) |  PDH lock signal generator | SCH review | Sep 2019 | proto production |
 | 40 | [Zapper](https://github.com/sinara-hw/Zapper/wiki) |  high-voltage PZT driver | R&D in progress | Dec 2019 | schematic review |
 | 41 | [SMA_IDC_Adapter](https://github.com/sinara-hw/SMA_IDC_Adapter/wiki) |  4HP SMA adapter for Zotino & Banker | tests | Sep 2019 | - |
 | 42 | [BNC_IDC](https://github.com/sinara-hw/BNC_IDC/wiki) | 8HP Adapter for routing analog potentials / digital signals from Zotino/Banker IDC headers to BNC | production | - |
-| 43 | [DIO_MCX_16](https://github.com/sinara-hw/DIO_MCX/wiki) | 16 channel 4HP fast DIO | R&D finished | Oct 2019 | tests |
+| 43 | [DIO_MCX_16](https://github.com/sinara-hw/DIO_MCX/wiki) | 16 channel 4HP fast DIO | R&D finished | Oct 2019 | tests   |
+| 44 | [Stabilizer Piezo Driver](https://github.com/sinara-hw/Stabilizer_Piezo_Driver/wiki) | 2 channel HV piezo driver | R&D in progress | Oct 2019 | tests   |
