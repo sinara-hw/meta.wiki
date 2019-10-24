@@ -15,15 +15,17 @@
 [DIO_SMA](https://github.com/sinara-hw/DIO_SMA/wiki): Digital IO on SMAs  
 [DIO_RJ45](https://github.com/sinara-hw/DIO_RJ45/wiki): LVDS IO on RJ45s  
 [Zotino](https://github.com/sinara-hw/Zotino/wiki): 32-channel DAC  
+[Fastino](https://github.com/sinara-hw/Fastino/wiki): 32-channel DAC  
 [Sampler](https://github.com/sinara-hw/Sampler/wiki): 8-channel ADC  
-[Grabber](https://github.com/sinara-hw/Grabber/wiki): Camera Framegrabber 
+[Grabber](https://github.com/sinara-hw/Grabber/wiki): Camera frame grabber  
 [Mirny](https://github.com/sinara-hw/Mirny/wiki): Microwave Synthesiser  
 [Urukul](https://github.com/sinara-hw/Urukul/wiki): DDS  
+[Phaser](https://github.com/sinara-hw/Phaser/wiki): 2-channel AWG  
 [Clocker](https://github.com/sinara-hw/Clocker/wiki): Clock Buffer   
-[Thermostat](https://github.com/sinara-hw/Thermostat/wiki): Temp Controller
-[Banker](https://github.com/sinara-hw/Banker/wiki): Versatile 128x IO
-[Stabilizer](https://github.com/sinara-hw/Stabilizer/wiki): Fast 2xADC+2xDAC 
-[Humpback](https://github.com/sinara-hw/Humpback/wiki): EEM carrier with SBC
+[Thermostat](https://github.com/sinara-hw/Thermostat/wiki): Temp Controller  
+[Banker](https://github.com/sinara-hw/Banker/wiki): Versatile 128x IO  
+[Stabilizer](https://github.com/sinara-hw/Stabilizer/wiki): Fast 2xADC+2xDAC  
+[Humpback](https://github.com/sinara-hw/Humpback/wiki): EEM carrier with SBC  
 
 ## MicroTCA Ecosystem
 
@@ -31,8 +33,8 @@
 
 [uTCA Chassis](uTCA_Chassis)  
 [Metlino](https://github.com/sinara-hw/Metlino/wiki): uTCA MCH  
-[Sayma](Sayma): SAWG  
-[Shuttler](Shuttler): DAC   
+[Sayma](Sayma): 8-channel smart AWG  
+[Shuttler](Shuttler): fast DAC   
 [Baikal](Baikal): clock distribution module  
 [Clock generation mezzanines](ClockMezzanines)  
 [Sayma analogue front ends](SaymaAFE)  
@@ -40,15 +42,22 @@
 
 ## Support Hardware
 
-[Booster](https://github.com/sinara-hw/Booster/wiki): RF Power Amplifier   
+[Booster](https://github.com/sinara-hw/Booster/wiki): 8-channel RF Power Amplifier   
 [SFP](SFP): recommended components
 
 ## Adapters and Breakout
 
 [SATA to SFP](https://github.com/sinara-hw/SATA_SFP/wiki)  
-[BNC to IDC](https://github.com/sinara-hw/BNC_IDC/wiki)  
-[HD68 to IDC](HD68-IDC)  
-[BP Adapter](BP-adapter)
+[IDC-BNC](https://github.com/sinara-hw/BNC_IDC/wiki)  
+[IDC-SMA](https://github.com/sinara-hw/SMA_IDC_Adapter/wiki)  
+[HD68 to IDC](https://github.com/sinara-hw/IDC_HD68_Adapter/wiki) ([old](HD68-IDC))  
+[BP Adapter](https://github.com/sinara-hw/Kasli-backplane-adapter/wiki) ([old](BP-adapter))  
+
+[EDGE-SMA](https://github.com/sinara-hw/Banker/wiki)  
+[EDGE-BNC](https://github.com/sinara-hw/Banker/wiki)  
+[EDGE-SUBD9](https://github.com/sinara-hw/Banker/wiki)  
+[EDGE-VHDCI](https://github.com/sinara-hw/Banker/wiki)  
+[EDGE-VHDCI-buf](https://github.com/sinara-hw/Banker/wiki)  
 
 ## Misc
 
