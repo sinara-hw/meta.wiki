@@ -23,24 +23,26 @@
 | 21 | PCB_mezzanine_ clock | clock module for Sayma RTM | prototype tested by Oxford | -- | discontinued |
 | 22 | PCB_mezzanine_ clock_template | clock module template/test board for Sayma RTM | proto delivered | -- | no production foreseen |
 | 23 | PCB_RTM_ loopback | test module for Sayma AMC GTX characterisation | tested | -- | no production foreseen |
-| 24 | [CompactPCISerial _EEM_Adapter ](https://github.com/sinara-hw/CompactPCISerial_EEM_Adapter/wiki) | Compact PCI Serial to EEM adapter. Enables utilisation of existing EEM ecosystem in standard CPCIS chassis | PCB designed | Sep 2019 | Tests |
+| 24 | [CompactPCISerial _EEM_Adapter ](https://github.com/sinara-hw/CompactPCISerial_EEM_Adapter/wiki) | Compact PCI Serial to EEM adapter. Enables utilisation of existing EEM ecosystem in standard CPCIS chassis | PCB designed | Dec 2019 | Tests |
 | 25 | PCB_RTM_SATA | SATA breakout module for Sayma AMC | proto delivered | -- | no production foreseen |
 | 26 | [Grabber](https://github.com/sinara-hw/Grabber/wiki)| 3U module with Camera Link | production | -- | -- |
 | 27 | [SATA-SFP](https://github.com/sinara-hw/SATA_SFP/wiki) | media converter | production | - | - |
 | 28 | [Shuttler](https://github.com/sinara-hw/Shuttler/wiki)| AMC with 24x 100-400 MSPS high precision DAC | R&D in progress | Oct 2019 | PCB review |
 | 29 | [Thermostat](https://github.com/sinara-hw/Thermostat/wiki) | two channel precise TEC temperature controller |  prototypes tested | Sep 2019 | v1.1 proto tests  |
 | 30 | [Banker](https://github.com/sinara-hw/Banker/wiki) | 3U module with 128 channel 3.3V/5V digital IO with versatile IO extenders |  proto tested | Oct 2019 | v1.1 proto tests |
-| 31 | [Stabilizer](https://github.com/sinara-hw/Stabilizer/wiki) | 3U  module, 2-channel microcontroller servo with EEM and Ethernet based on STM32 CPU |  proto tested | Sep 2019 | v1.1 proto tests  |
-| 32 | [Fastino](https://github.com/sinara-hw/Fastino/wiki) | 3U module with 32-channel, 16bit, 3MS/s per channel DAC card | R&D in progress | Sep 2019 | schematic review |
-| 33 | [Mirny](https://github.com/sinara-hw/mirny/wiki) | 3U module: 4-channel microwave synthesizer | proto delivered | Oct 2019 | more tests |
-| 34 | [Humpback](https://github.com/sinara-hw/Humpback/wiki) | 3U module: General purpose STM32/ESP32/OrangePi/Beaglebone baseboard with FPGA |  proto tested | Oct 2019 | v1.1 proto tests  |
+| 31 | [Stabilizer](https://github.com/sinara-hw/Stabilizer/wiki) | 3U  module, 2-channel microcontroller servo with EEM and Ethernet based on STM32 CPU |  v1.1 production | Nov 2019 | v1.1  tests  |
+| 32 | [Fastino](https://github.com/sinara-hw/Fastino/wiki) | 3U module with 32-channel, 16bit, 3MS/s per channel DAC card | Proto production | Nov 2019 | Tests |
+| 33 | [Mirny](https://github.com/sinara-hw/mirny/wiki) | 3U module: 4-channel microwave synthesizer | proto delivered | Dec 2019 | more tests |
+| 34 | [Humpback](https://github.com/sinara-hw/Humpback/wiki) | 3U module: General purpose STM32/ESP32/OrangePi/Beaglebone baseboard with FPGA |  proto tested | -- | -- |
 | 35 | [IDC_HD68_Adapter](https://github.com/sinara-hw/IDC_HD68_Adapter/wiki) | IDC to HD68 adaper for Zotino |  production | - | - | - |
-| 36 | [RSOC-AMC](https://github.com/sinara-hw/RFSOC-AMC/wiki) | AMC module with octal 4GS/s ADC + 6GS/s DAC | R&D | Nov 2019 | schematic review | 
+| 36 | [RSOC-AMC](https://github.com/sinara-hw/RFSOC-AMC/wiki) | AMC module with octal 4GS/s ADC + 6GS/s DAC | R&D | Dec 2019 | schematic review | 
 | 37 | [Clocker](https://github.com/sinara-hw/Clocker/wiki) | Low noise clock distribution module | production | - | - |
 | 38 | Kasli CPCIS adapter | Compact PCI Serial 220mm adapter for Kasli | R&D in progress | Oct 2019 | schematic and PCB review |
-| 39 | [Stabilizer-Pounder](https://github.com/sinara-hw/Pounder/wiki) |  PDH lock signal generator | SCH review | Sep 2019 | proto production |
+| 39 | [Stabilizer-Pounder](https://github.com/sinara-hw/Pounder/wiki) |  PDH lock signal generator | SCH review | Nov 2019 | proto production |
 | 40 | [Zapper](https://github.com/sinara-hw/Zapper/wiki) |  high-voltage PZT driver | R&D in progress | Dec 2019 | schematic review |
 | 41 | [SMA_IDC_Adapter](https://github.com/sinara-hw/SMA_IDC_Adapter/wiki) |  4HP SMA adapter for Zotino & Banker | tests | Sep 2019 | - |
 | 42 | [BNC_IDC](https://github.com/sinara-hw/BNC_IDC/wiki) | 8HP Adapter for routing analog potentials / digital signals from Zotino/Banker IDC headers to BNC | production | - |
-| 43 | [DIO_MCX_16](https://github.com/sinara-hw/DIO_MCX/wiki) | 16 channel 4HP fast DIO | R&D finished | Oct 2019 | tests   |
-| 44 | [Stabilizer Piezo Driver](https://github.com/sinara-hw/Stabilizer_Piezo_Driver/wiki) | 2 channel HV piezo driver | R&D in progress | Oct 2019 | tests   |
+| 43 | [DIO_MCX_16](https://github.com/sinara-hw/DIO_MCX/wiki) | 16 channel 4HP fast DIO | R&D finished | Dec 2019 | tests   |
+| 44 | [Stabilizer Piezo Driver](https://github.com/sinara-hw/Stabilizer_Piezo_Driver/wiki) | 2 channel HV piezo driver | R&D in progress | Dec 2019 | tests   |
+| 45 | [Phaser](https://github.com/sinara-hw/Phaser/wiki) | 2 channel 1GSPS AWG/DDS + 2 channel 5MSPS ADC  | R&D in progress | Dec 2019 | tests   |
+
