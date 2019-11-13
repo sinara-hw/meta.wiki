@@ -19,12 +19,13 @@
 [Sampler](https://github.com/sinara-hw/Sampler/wiki): 8-channel ADC  
 [Grabber](https://github.com/sinara-hw/Grabber/wiki): Camera frame grabber  
 [Mirny](https://github.com/sinara-hw/Mirny/wiki): Microwave Synthesiser  
-[Urukul](https://github.com/sinara-hw/Urukul/wiki): DDS  
+[Urukul](https://github.com/sinara-hw/Urukul/wiki): 4-channel DDS  
 [Phaser](https://github.com/sinara-hw/Phaser/wiki): 2-channel AWG  
 [Clocker](https://github.com/sinara-hw/Clocker/wiki): Clock Buffer   
 [Thermostat](https://github.com/sinara-hw/Thermostat/wiki): Temp Controller  
 [Banker](https://github.com/sinara-hw/Banker/wiki): Versatile 128x IO  
 [Stabilizer](https://github.com/sinara-hw/Stabilizer/wiki): Fast 2xADC+2xDAC  
+  [Pounder](https://github.com/sinara-hw/Pounder/wiki):PDH lock module for Stabilizer 
 [Humpback](https://github.com/sinara-hw/Humpback/wiki): EEM carrier with SBC  
 
 ## MicroTCA Ecosystem
