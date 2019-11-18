@@ -13,6 +13,7 @@ Software control infrastructure known to be in use on ion trap experiments:
 |Pulse Sequencer | MIT 2002-2010 | [WBM](https://web.archive.org/web/20140105044601/http://pulse-programmer.org/) [WP](https://en.wikipedia.org/wiki/Pulse_programming) | Designed by Paul Pham. No active development |
 | The Cicero Word Generator| MIT Ketterle lab -2012 | [arXiv](https://arxiv.org/abs/1208.2607) [github](https://github.com/akeshet/Cicero-Word-Generator) | designed to use National Instruments output cards (6713 and 6534); uses shared clock for synchronization; "100 ns time resolution"; Cicero is GUI; component that interfaces with hardware is called Atticus; no support for closed-loop feedback or low-latency branching; last github commit 6 years ago, no commits to forks |
 |LabView          | National Instruments               |  | Pretty much the current default option, with many ion trap groups using it.|
+| QCoDeS|Delft|[github](https://github.com/QCoDeS/Qcodes)| | 
 
 Other software control infrastructure for (quantum) science:
 
