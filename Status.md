@@ -28,21 +28,24 @@
 | 26 | [Grabber](https://github.com/sinara-hw/Grabber/wiki)| 3U module with Camera Link | production | -- | -- |
 | 27 | [SATA-SFP](https://github.com/sinara-hw/SATA_SFP/wiki) | media converter | production | - | - |
 | 28 | [Shuttler](https://github.com/sinara-hw/Shuttler/wiki)| AMC with 24x 100-400 MSPS high precision DAC | R&D in progress | Dec 2019 | PCB review |
-| 29 | [Thermostat](https://github.com/sinara-hw/Thermostat/wiki) | two channel precise TEC temperature controller |  prototypes tested | Dec 2019 | v1.1 proto tests  |
+| 29 | [Thermostat](https://github.com/sinara-hw/Thermostat/wiki) | two channel precise TEC temperature controller |  v2 in production | Dec 2019 | v2 proto tests  |
 | 30 | [Banker](https://github.com/sinara-hw/Banker/wiki) | 3U module with 128 channel 3.3V/5V digital IO with versatile IO extenders |  proto tested | Oct 2019 | v1.1 proto tests |
-| 31 | [Stabilizer](https://github.com/sinara-hw/Stabilizer/wiki) | 3U  module, 2-channel microcontroller servo with EEM and Ethernet based on STM32 CPU |  v1.1 production | Nov 2019 | v1.1  tests  |
-| 32 | [Fastino](https://github.com/sinara-hw/Fastino/wiki) | 3U module with 32-channel, 16bit, 3MS/s per channel DAC card | Proto production | Nov 2019 | Tests |
+| 31 | [Stabilizer](https://github.com/sinara-hw/Stabilizer/wiki) | 3U  module, 2-channel microcontroller servo with EEM and Ethernet based on STM32 CPU |  v1.1 in production | Dec 2019 | v1.1  tests  |
+| 32 | [Fastino](https://github.com/sinara-hw/Fastino/wiki) | 3U module with 32-channel, 16bit, 3MS/s per channel DAC card | v1.0 produced | Dec 2019 | Tests |
 | 33 | [Mirny](https://github.com/sinara-hw/mirny/wiki) | 3U module: 4-channel microwave synthesizer | proto delivered | Dec 2019 | more tests |
 | 34 | [Humpback](https://github.com/sinara-hw/Humpback/wiki) | 3U module: General purpose STM32/ESP32/OrangePi/Beaglebone baseboard with FPGA |  proto tested | -- | -- |
 | 35 | [IDC_HD68_Adapter](https://github.com/sinara-hw/IDC_HD68_Adapter/wiki) | IDC to HD68 adaper for Zotino |  production | - | - | - |
 | 36 | [RSOC-AMC](https://github.com/sinara-hw/RFSOC-AMC/wiki) | AMC module with octal 4GS/s ADC + 6GS/s DAC | R&D | Dec 2019 | schematic review | 
 | 37 | [Clocker](https://github.com/sinara-hw/Clocker/wiki) | Low noise clock distribution module | production | - | - |
 | 38 | Kasli CPCIS adapter | Compact PCI Serial 220mm adapter for Kasli | R&D in progress | Oct 2019 | schematic and PCB review |
-| 39 | [Stabilizer-Pounder](https://github.com/sinara-hw/Pounder/wiki) |  PDH lock signal generator | SCH review | Dec 2019 | proto production |
+| 39 | [Stabilizer-Pounder](https://github.com/sinara-hw/Pounder/wiki) |  PDH lock signal generator | PCB review | Dec 2019 | proto production |
 | 40 | [Zapper](https://github.com/sinara-hw/Zapper/wiki) |  high-voltage PZT driver | R&D in progress | Dec 2019 | schematic review |
-| 41 | [SMA_IDC_Adapter](https://github.com/sinara-hw/SMA_IDC_Adapter/wiki) |  4HP SMA adapter for Zotino & Banker | tests | Sep 2019 | - |
+| 41 | [SMA_IDC_Adapter](https://github.com/sinara-hw/SMA_IDC_Adapter/wiki) |  4HP SMA adapter for Zotino & Banker | tests | Dec 2019 |  |
 | 42 | [BNC_IDC](https://github.com/sinara-hw/BNC_IDC/wiki) | 8HP Adapter for routing analog potentials / digital signals from Zotino/Banker IDC headers to BNC | production | - |
 | 43 | [DIO_MCX_16](https://github.com/sinara-hw/DIO_MCX/wiki) | 16 channel 4HP fast DIO | R&D finished | Dec 2019 | tests   |
-| 44 | [Stabilizer Piezo Driver](https://github.com/sinara-hw/Stabilizer_Piezo_Driver/wiki) | 2 channel HV piezo driver | R&D in progress | Nov 2019 | review   |
-| 45 | [Phaser](https://github.com/sinara-hw/Phaser/wiki) | 2 channel 1GSPS AWG/DDS + 2 channel 5MSPS ADC  | R&D in progress | Nov 2019 | review |
+| 44 | [Stabilizer Piezo Driver](https://github.com/sinara-hw/Stabilizer_Piezo_Driver/wiki) | 2 channel HV piezo driver | R&D in progress | Dec 2019 | review   |
+| 45 | [Phaser](https://github.com/sinara-hw/Phaser/wiki) | 2 channel 1GSPS AWG/DDS + 2 channel 5MSPS ADC  | PCB routing | Dec 2019 | v1  production |
+| 46 | [Kasli-SOC](https://github.com/sinara-hw/Kasli-SOC/wiki) | ZynQ 7 version of Kasli controller | schematics | Jan 2020 | design review |
+| 47 | [Fast servo](https://github.com/sinara-hw/Fast_Servo/wiki) | Low latency + FPGA ADC/DAC servo | schematics | Jan 2020 | design review
+
 
