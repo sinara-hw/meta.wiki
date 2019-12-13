@@ -42,9 +42,9 @@
 | 40 | [Zapper](https://github.com/sinara-hw/Zapper/wiki) |  high-voltage PZT driver | R&D in progress | Dec 2019 | schematic review |
 | 41 | [SMA_IDC_Adapter](https://github.com/sinara-hw/SMA_IDC_Adapter/wiki) |  4HP SMA adapter for Zotino & Banker | tests | Dec 2019 |  |
 | 42 | [BNC_IDC](https://github.com/sinara-hw/BNC_IDC/wiki) | 8HP Adapter for routing analog potentials / digital signals from Zotino/Banker IDC headers to BNC | production | - |
-| 43 | [DIO_MCX_16](https://github.com/sinara-hw/DIO_MCX/wiki) | 16 channel 4HP fast DIO | R&D finished | Dec 2019 | tests   |
+| 43 | [DIO_MCX_16](https://github.com/sinara-hw/DIO_MCX/wiki) | 16 channel 4HP fast DIO | proto production | Dec 2019 | tests   |
 | 44 | [Stabilizer Piezo Driver](https://github.com/sinara-hw/Stabilizer_Piezo_Driver/wiki) | 2 channel HV piezo driver | R&D in progress | Dec 2019 | review   |
-| 45 | [Phaser](https://github.com/sinara-hw/Phaser/wiki) | 2 channel 1GSPS AWG/DDS + 2 channel 5MSPS ADC  | PCB routing | Dec 2019 | v1  production |
+| 45 | [Phaser](https://github.com/sinara-hw/Phaser/wiki) | 2 channel 1GSPS AWG/DDS + 2 channel 5MSPS ADC  | PCB review | Dec 2019 | v1  production |
 | 46 | [Kasli-SOC](https://github.com/sinara-hw/Kasli-SOC/wiki) | ZynQ 7 version of Kasli controller | schematics | Jan 2020 | design review |
 | 47 | [Fast servo](https://github.com/sinara-hw/Fast_Servo/wiki) | Low latency + FPGA ADC/DAC servo | schematics | Jan 2020 | design review
 
