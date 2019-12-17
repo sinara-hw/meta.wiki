@@ -44,7 +44,7 @@
 | 42 | [BNC_IDC](https://github.com/sinara-hw/BNC_IDC/wiki) | 8HP Adapter for routing analog potentials / digital signals from Zotino/Banker IDC headers to BNC | production | - |
 | 43 | [DIO_MCX_16](https://github.com/sinara-hw/DIO_MCX/wiki) | 16 channel 4HP fast DIO | proto production | Dec 2019 | tests   |
 | 44 | [Stabilizer Piezo Driver](https://github.com/sinara-hw/Stabilizer_Piezo_Driver/wiki) | 2 channel HV piezo driver | R&D in progress | Jan 2020 | schematic review   |
-| 45 | [Phaser](https://github.com/sinara-hw/Phaser/wiki) | 2 channel 1GSPS AWG/DDS + 2 channel 5MSPS ADC  | PCB review | Dec 2019 | v1  production |
+| 45 | [Phaser](https://github.com/sinara-hw/Phaser/wiki) | 2 channel 1GSPS AWG/DDS + 2 channel 5MSPS ADC  | Proto production | Jan 2020 | tests |
 | 46 | [Fast servo](https://github.com/sinara-hw/Fast_Servo/wiki) | Low latency + FPGA ADC/DAC servo | schematics | Jan 2020 | design review |
 | 47 | [Banker_EDGE _2_DSUB](https://github.com/sinara-hw/Banker_EDGE_2_DSUB) | Banker DSUB extension for DIN rail | tested | - | ready for production  |
 | 48 | [Banker_EDGE _2_BNC](https://github.com/sinara-hw/Banker_EDGE_2_BNC) | Banker 8xBNC extension for DIN rail | tested | - | ready for production  |
