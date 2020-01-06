@@ -57,6 +57,8 @@ For packages from overseas to USA please also include the following in the waybi
 - Jakub Jarosinski, embedded programming
 - Tomasz Przywózki, schematics & PCB design
 - Paweł Kulik, [marmeladapk](/marmeladapk) 
+- Mikołaj Sowiński, engineer
+- Piotr Zdunek, engineer  [zdun8](/zdun8) 
 - <s>Wojciech Zabolotny, FPGA lead, wzab01 ((at)) gmail.com, wzab </s>
 
 ## Warsaw Creotech
