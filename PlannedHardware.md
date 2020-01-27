@@ -1,27 +1,17 @@
-This page contains hardware projects that are being discussed and considered to become part of Sinara. These projects range from ideas waiting for further specification and funding to well-advanced physicist-designed projects that haven't been professionally developed/tested yet.
+This page contains hardware projects that are being discussed and considered to become part of Sinara. These projects range from ideas waiting for further specification and funding to well-advanced physicist-designed projects that haven't been professionally developed/tested yet.  
+
+This page may not be totally up to date so you should also check the [Meta Issues](https://github.com/sinara-hw/RFSOC-AMC/wiki) for latest hardware development discussions and to pitch your own ideas.
 
 # Stamper
 
-Provisional name for a TDC EEM. Specification TBD...
+Provisional name for a TDC EEM. 
 
-Depending on performance requirements, a simple TDC could be implemented using a dedicated chipset e.g. [TDC-GPX2](http://ams.com/eng/Products/Precision-Time-Measurement/Time-to-Digital-Converters/TDC-GPX2).  Several such chips could fit on an EEM and talk over SPI to Kasli/Metlino.  This would be for relatively low throughput rates of events.  
-
-# Locker
-
-Discussion [here](https://github.com/sinara-hw/meta/issues/16).
-
-- PDH lock
-- **Form factor**: 2 channels on a Eurocard?
-- 2 channel DDS for modulation + demodulation (allows digital phase shift)
-- RF out path: filter, digital step attenuator, pre-amp (copy from Urukul/BaseMod)
-- Input path: mixer, active low pass filter/output buffer. Design for low latency, so this can be used for locks up to a few MHz (utilize max bandwidth of diode laser)
-- Cheap FPGA + ethernet to program DDS etc
-
+Discussion [here](https://github.com/sinara-hw/meta/issues/9).
 
 
 # Zapper: HV piezo driver
 
-Discussion [here](https://github.com/sinara-hw/meta/issues/11).
+Discussion [here](https://github.com/sinara-hw/zapper/issues/1).
 
 - Intended use-cases: ?
 - Should this be an EEM to provide real-time control?
@@ -46,6 +36,7 @@ Possible improvements:
 # Blaster
 - 12 GSPS SAWG RTM card for direct microwave synthesis for sc qubits ([issue #183](https://github.com/m-labs/sinara/issues/183))
 - Details [here](https://github.com/sinara-hw/sinara/wiki/Blaster)
+- Development of [RFSOC-AMC](https://github.com/sinara-hw/RFSOC-AMC/wiki) has overlap. Details [here](https://github.com/sinara-hw/RFSOC-AMC/issues/1)
 
 # Thermometer: Temperature Logger
 
@@ -70,25 +61,16 @@ Possible improvements:
 - Nice GUI
 - Detect lasers starting to go multi-mode?
 
-# Coil current stabilisation loop
-
-- Non-real time
-- Eurocard size
-- Controlled via ethernet: RJ45 jack on front panel; microprocessor (same rust/smoltcp stack as IonPack?); simple, SCPI-like text-based interface
-- Same power connector/power supply as Kasli (connector on front panel)
-- Same EEPROM as EEMs for serial number, etc
-- External sensor (e.g. [LEM IT-400S ULTRASTAB](http://www.lem.com/docs/products/it_400-s_ultrastab.pdf)) used to measure current flowing through a coil (typically 50A-400A)
-- Feedback loop controls current in small bypass transistor to remove drift/noise in the coil current 
-- Complex loop-filter implemented in DSP to give maximum loop bandwidth: 2 zero-frequency poles to remove low-frequency noise; notch filter to remove flux-gate noise; compensation for power supply output impedance/coil inductance.
-- Bypass transistor also used for feed-forwards to modulate coil current 50Hz/60Hz and harmonics to cancel ambient magnetic field noise in lab
-- Version of Oxford high-current stabilisation loop, but do loop filter with DSP.
-- Link to paper when published
-
 
 # Driver: Laser diode current controller
 
 https://github.com/sinara-hw/meta/issues/37
 
-# Fastino: 32 channel, 2 MS/s, 16 bit DAC
 
-https://github.com/sinara-hw/Fastino/issues/1
+# Simple RF Amplifier
+
+- Details [here](https://github.com/sinara-hw/meta/issues/50)
+
+# Aux Power Supply
+
+- Details [here](https://github.com/sinara-hw/meta/issues/48)
