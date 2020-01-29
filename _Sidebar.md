@@ -13,6 +13,7 @@
 
 [DIO_BNC](https://github.com/sinara-hw/DIO_BNC/wiki): Digital IO on BNCs  
 [DIO_SMA](https://github.com/sinara-hw/DIO_SMA/wiki): Digital IO on SMAs  
+[DIO_MCX](https://github.com/sinara-hw/DIO_MCX/wiki): Digital IO on MCXs  
 [DIO_RJ45](https://github.com/sinara-hw/DIO_RJ45/wiki): LVDS IO on RJ45s  
 [Zotino](https://github.com/sinara-hw/Zotino/wiki): 32-channel DAC  
 [Fastino](https://github.com/sinara-hw/Fastino/wiki): 32-channel DAC  
