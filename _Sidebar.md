@@ -45,7 +45,7 @@
 
 ## Support Hardware
 
-[Booster](https://github.com/sinara-hw/Booster/wiki): 8-channel RF Power Amplifier   
+[Booster](https://github.com/sinara-hw/Booster/wiki): 8ch RF Power Amplifier   
 [SFP](SFP): recommended components
 
 ## Adapters and Breakout
