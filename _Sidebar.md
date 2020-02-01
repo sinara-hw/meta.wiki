@@ -8,7 +8,8 @@
 
 [Overview](EEM)
 
-[Kasli Carrier](https://github.com/sinara-hw/Kasli/wiki): FPGA Carrier  
+[Kasli Carrier](https://github.com/sinara-hw/Kasli/wiki): FPGA EEM Controller  
+[Kasli-SOC](https://github.com/sinara-hw/Kasli-SOC/wiki): FPGA+SoC EEM Controller  
 [VHDCI Carrier](https://github.com/sinara-hw/VHDCI_Carrier/wiki)  
 
 [DIO_BNC](https://github.com/sinara-hw/DIO_BNC/wiki): Digital IO on BNCs  
