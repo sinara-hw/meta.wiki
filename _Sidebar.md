@@ -8,7 +8,7 @@
 
 [Overview](EEM)
 
-[Kasli Carrier](https://github.com/sinara-hw/Kasli/wiki): FPGA EEM Controller  
+[Kasli](https://github.com/sinara-hw/Kasli/wiki): FPGA EEM Controller  
 [Kasli-SOC](https://github.com/sinara-hw/Kasli-SOC/wiki): SoC EEM Controller  
 [VHDCI Carrier](https://github.com/sinara-hw/VHDCI_Carrier/wiki):  VHDCI to EEM 
 
