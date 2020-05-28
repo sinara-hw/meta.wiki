@@ -27,7 +27,7 @@
 [Clocker](https://github.com/sinara-hw/Clocker/wiki): Clock Buffer   
 [Thermostat](https://github.com/sinara-hw/Thermostat/wiki): Temp Controller  
 [Banker](https://github.com/sinara-hw/Banker/wiki): Versatile 128x IO  
-[Stabilizer](https://github.com/sinara-hw/Stabilizer/wiki): Fast 2xADC+2xDAC  
+[Stabilizer](https://github.com/sinara-hw/Stabilizer/wiki): 2xADC+2xDAC Servo  
 [Pounder](https://github.com/sinara-hw/Pounder/wiki): Stabilizer PDH lock  
 [Zapper](https://github.com/sinara-hw/Zapper/wiki): Piezo Driver 
 
