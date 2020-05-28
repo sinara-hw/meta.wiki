@@ -8,26 +8,6 @@ Provisional name for a TDC EEM.
 
 Discussion [here](https://github.com/sinara-hw/meta/issues/9).
 
-
-# Zapper: HV piezo driver
-
-Discussion [here](https://github.com/sinara-hw/zapper/issues/1).
-
-- Intended use-cases: ?
-- Should this be an EEM to provide real-time control?
-- Based on https://github.com/JQIamo/hv-piezo-driver and https://arxiv.org/abs/1609.03607
-- 0-250V output in present design, higher voltages with minor modification.
-- < 100uV RMS (1 Hz - 100kHz)
-- All digital, no external analog input
-- Sensible output current limit to avoid excessive power dissipation (means this design will have limited BW when driving large signals into large capacitive loads). 
-
-Possible improvements:
-- Existing design has onboard MCU which handles frontpanel interactions (pushbutton rotary encoder; SPDT switch; LCD display). I2C exposed on backplane. Probably remove all of this and just provide an ethernet interface.
-- remove MCU and control DAC directly over SPI (AD5663R; 16bit) or swap for better DAC.
-- Add onboard fast DAC to drive analog modulation input
-- Add more channels (how many? what connectors to use?)
-
-
 # Ingester
 - Fast uTCA ADC
 - >=100MSPS. 1GSPS?
