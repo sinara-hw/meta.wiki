@@ -64,7 +64,7 @@ For packages from overseas to USA please also include the following in the waybi
 ## Warsaw Creotech
 - Marek Gumiński, FPGA specialist, Marek.Guminski@XX, [mguminski](/mguminski)
 - Mariusz Mróz, Procurement leader, Mariusz.Mroz@XX, [mmroz88](/mmroz88)
-- Krzysztof Macias, Testbench & MTCA specialist, Krzysztof.Macias@XX, km-cti
+- Krzysztof Macias, Testbench & MTCA specialist, Krzysztof.Macias@XX, [km-cti](/km-cti)
 - Mikołaj Sowiński, engineer
 - Paweł Kulik, pawel.kulik@XX, [marmeladapk](/marmeladapk) 
 - Anna Kaminska, anna.kaminska@XX, [akaminska](/akaminska)
@@ -87,7 +87,7 @@ Okulickiego 7/9
 ## [Oxford](/oxfordiontrapgroup)
 - Tom Harty, physicist, [hartytp](/hartytp)
 - Chris Ballance, physicist, [cjbe](/cjbe)
-- Weida Zhang, electrical engineer, weida.zhang ((at)) eng.ox.ac.uk, WeiDaZhang
+- Weida Zhang, electrical engineer, weida.zhang ((at)) eng.ox.ac.uk, [WeiDaZhang](/WeiDaZhang)
 - David Nadlinger, physicist, [dnadlinger](/dnadlinger)
 
 ### Shipping to Oxford
