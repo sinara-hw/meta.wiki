@@ -20,7 +20,7 @@
 [Zotino](https://github.com/sinara-hw/Zotino/wiki): 32-channel DAC  
 [Fastino](https://github.com/sinara-hw/Fastino/wiki): 32-channel DAC  
 [Sampler](https://github.com/sinara-hw/Sampler/wiki): 8-channel ADC  
-[Grabber](https://github.com/sinara-hw/Grabber/wiki): Camera Frame Grabber  
+[Grabber](https://github.com/sinara-hw/Grabber/wiki): Camera frame grabber  
 [Mirny](https://github.com/sinara-hw/Mirny/wiki): Microwave Synthesiser  
 [Urukul](https://github.com/sinara-hw/Urukul/wiki): 4-channel DDS  
 [Phaser](https://github.com/sinara-hw/Phaser/wiki): 2-channel AWG  
