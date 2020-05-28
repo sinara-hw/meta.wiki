@@ -62,8 +62,8 @@ For packages from overseas to USA please also include the following in the waybi
 - <s>Wojciech Zabolotny, FPGA lead, wzab01 ((at)) gmail.com, wzab </s>
 
 ## Warsaw Creotech
-- Marek Gumiński, FPGA specialist, Marek.Guminski@XX, mguminski
-- Mariusz Mróz, Procurement leader, Mariusz.Mroz@XX, mmroz88
+- Marek Gumiński, FPGA specialist, Marek.Guminski@XX, [mguminski](/mguminski)
+- Mariusz Mróz, Procurement leader, Mariusz.Mroz@XX, [mmroz88](/mmroz88)
 - Krzysztof Macias, Testbench & MTCA specialist, Krzysztof.Macias@XX, km-cti
 - Mikołaj Sowiński, engineer
 - Paweł Kulik, pawel.kulik@XX, [marmeladapk](/marmeladapk) 
@@ -85,8 +85,8 @@ Okulickiego 7/9
 ```
 
 ## [Oxford](/oxfordiontrapgroup)
-- Tom Harty, physicist, hartytp
-- Chris Ballance, physicist, cjbe
+- Tom Harty, physicist, [hartytp](/hartytp)
+- Chris Ballance, physicist, [cjbe](/cjbe)
 - Weida Zhang, electrical engineer, weida.zhang ((at)) eng.ox.ac.uk, WeiDaZhang
 - David Nadlinger, physicist, [dnadlinger](/dnadlinger)
 
@@ -100,13 +100,13 @@ UK
 ```
 
 ## Uni Hannover/PTB
-- Christian Ospelkaus, team leader, chanlists
+- Christian Ospelkaus, team leader, [chanlists](/chanlists)
 
 ## Duke
 - Ken Brown, PI, ken.brown ((at)) duke.edu
 
 ## [Oregon](/OregonIons)
-- David Allcock, PI, dallcock ((at)) uoregon.edu, [dtcallcock](/dtcallcock), [web](https://ions.uoregon.edu)
+- David Allcock, PI, dallcock ((at)) uoregon.edu, [dtcallcock](/dtcallcock)
 
 ## ColdQuanta, UK
 - Tim Ballance, physicist, timothy.ballance ((at)) coldquanta.co.uk, [tballance](/tballance)
