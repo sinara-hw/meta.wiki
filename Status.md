@@ -27,7 +27,7 @@
 | 25 | PCB_RTM_SATA | SATA breakout module for Sayma AMC | proto delivered | -- | no production foreseen |
 | 26 | [Grabber](https://github.com/sinara-hw/Grabber/wiki)| 3U module with Camera Link | production | -- | -- |
 | 27 | [SATA-SFP](https://github.com/sinara-hw/SATA_SFP/wiki) | media converter | production | - | - |
-| 28 | [Shuttler](https://github.com/sinara-hw/Shuttler/wiki)| AMC with 24x 100-400 MSPS high precision DAC | R&D in progress | Feb 2020 | PCB review |
+| 28 | [Shuttler](https://github.com/sinara-hw/Shuttler/wiki)| FMC card with 16x 125 MSPS 14-bit DAC | R&D in progress | Jun 2020 | PCB review |
 | 29 | [Thermostat](https://github.com/sinara-hw/Thermostat/wiki) | two channel precise TEC temperature controller |  v2 in production | Jan 2020 | v2 proto tests  |
 | 30 | [Banker](https://github.com/sinara-hw/Banker/wiki) | 3U module with 128 channel 3.3V/5V digital IO with versatile IO extenders |  proto tested | Feb 2020 | v1.1 proto tests |
 | 31 | [Stabilizer](https://github.com/sinara-hw/Stabilizer/wiki) | 3U  module, 2-channel microcontroller servo with EEM and Ethernet based on STM32 CPU |  v1.1 delivered | Jan 2020 | v1.1  tests  |
