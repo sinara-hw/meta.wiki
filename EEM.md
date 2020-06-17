@@ -1,10 +1,10 @@
-# Eurocard Extension Modules (v1.0)
+# Eurocard Extension Modules
 
 Eurocard Extension Module (EEM) is a Sinara standard for low-cost, low-bandwidth peripherals that are controlled by ARTIQ RTIO.
 
 EEM peripherals are supplied with power and a digital interface from an [EEM Carrier](#eem-carriers), such as [Kasli](https://github.com/sinara-hw/Kasli/wiki), via ribbon cables using the [EEM Connector](#eem-connectors) interface. 
 
-A potential v2 revision of the EEM connector has been discussed [here](https://github.com/m-labs/sinara/issues/323).  
+
 A backplane has also been [proposed](EEMBackplane) and [CompactPCI Serial](https://en.wikipedia.org/wiki/CompactPCI_Serial) standard was chosen as the existing COTS platform. Existing EEM modules can be used with CPCIS backplane using [CompactPCI Serial 2 EEM Adapter](https://github.com/sinara-hw/CompactPCISerial_EEM_Adapter/wiki). Standard CPCIS backplane constraints to only 4HP modules, so 84HP full-width backplane is being specified. Discussion on the possible backplane options is [here](https://github.com/sinara-hw/CompactPCISerial_EEM_Adapter/issues/1).
 
 Initial specification of the CPCIS ecosystem is described [here](https://github.com/sinara-hw/meta/wiki/Compact-PCI-Serial-EEM-ecosystem)
@@ -69,6 +69,10 @@ Each EEM peripheral has an EEPROM on its I2C bus for identification.
 Digikey has those 30 pins IDC ribbons as assemblies [M3DDA-3018J-ND](https://www.digikey.com/short/q8bhz2).
 The use of the strain relief is debatable. It increases assembly height beyond 4HP.
 
+Basic SI testing for Kasli with [long EEM cables](https://github.com/sinara-hw/Kasli/issues/14). 
+
+A potential v2 revision of the EEM connector has been discussed [here](https://github.com/m-labs/sinara/issues/323).  
+
 ## EEM Connector Protocol
 
 Multiple digital IO protocols are supported for the LVDS lines on each EEM Connector.
@@ -91,7 +95,7 @@ EEM peripheral PCBs are
 
 - 100 mm tall
 - up to 160 mm long
-- card pitch is 12 HP ("wide") or 4 HP ("narrow").
+- card pitch is 8 HP ("wide") or 4 HP ("narrow").
 
 # Thermal/Power
 
@@ -104,9 +108,6 @@ A board can draw up to 2A (limited by EEM connector and ribbon cable). The sum o
 
 [Sanken HWB](https://www.digikey.de/short/q85vrz) are some "enclosed" chassis-mount modules that have extremely low ripple for an SMPS and high efficiency.
 
-# EEM Signal Integrity (SI)
-
-Basic SI testing for Kasli with [long EEM cables](https://github.com/sinara-hw/Kasli/issues/14). 
 
 # EEM Chassis/Enclosures
 
@@ -120,11 +121,6 @@ System Recommended by @jbqubit ([Issue 188](https://github.com/m-labs/sinara/iss
 |------------|--------------|------|-----|-----|------|
 | fan tray [1]| Tripp Lite | [$130/ea](https://www.amazon.com/Enclosure-Cabinet-Cooling-High-Performance-SRFAN1U/dp/B016A4CP3E) | SRFAN1U | 1 | Rack Enclosure Server Cabinet 1U Cooling Fan Tray 3 120V |
 | rack | Vector Electronics [0] | [$225/ea](http://www.vectorelect.com) | CCA72-84-01 | 1 | pre-assembled 3U rack |
-| card guides | Vector Electronics [0] | [$19/ea](http://www.gerberelec.com/) | CG3-160/12 | 4 | 160 mm card guide pkg of 12 |
+| card guides | [Vector Electronics](www.vectorelect.com) | [$19/ea](http://www.gerberelec.com/) | CG3-160/12 | 4 | 160 mm card guide pkg of 12 |
 | 1U blanks | Rosewill | [$15/ea](https://www.amazon.com/Rosewill-Horizontal-Vented-Cabinet-RSA-1UPA003/dp/B06XCHJY7J) | RSA-1UPA003 | 2 | 1U 19 Inch Horizontal Metal Blank Panel with Vented slots |
 | 12 V supply| Digi-Key | $30/ea | AKM65US12 (1470-4452-ND)| 1 | AC-DC adapter |
-
-[0] may be ordered direct from Vector
-- 11115 Vanowen Street; North Hollywood, CA  91605
-- www.vectorelect.com
-- 800-423-5659
