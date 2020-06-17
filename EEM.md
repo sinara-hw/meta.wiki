@@ -4,12 +4,6 @@ Eurocard Extension Module (EEM) is a Sinara standard for low-cost, low-bandwidth
 
 EEM peripherals are supplied with power and a digital interface from an [EEM Carrier](#eem-carriers), such as [Kasli](https://github.com/sinara-hw/Kasli/wiki), via ribbon cables using the [EEM Connector](#eem-connectors) interface. 
 
-
-A backplane has also been [proposed](EEMBackplane) and [CompactPCI Serial](https://en.wikipedia.org/wiki/CompactPCI_Serial) standard was chosen as the existing COTS platform. Existing EEM modules can be used with CPCIS backplane using [CompactPCI Serial 2 EEM Adapter](https://github.com/sinara-hw/CompactPCISerial_EEM_Adapter/wiki). Standard CPCIS backplane constraints to only 4HP modules, so 84HP full-width backplane is being specified. Discussion on the possible backplane options is [here](https://github.com/sinara-hw/CompactPCISerial_EEM_Adapter/issues/1).
-
-Initial specification of the CPCIS ecosystem is described [here](https://github.com/sinara-hw/meta/wiki/Compact-PCI-Serial-EEM-ecosystem)
-
-
 # Small system example
 ![EEM-DIO-crate](images/EEM_crate_DIO.jpg)
 ![EEM-DIO-crate](images/EEM_crate_DIO_angle.jpg)
@@ -88,6 +82,13 @@ See [ARTIQ #823](https://github.com/m-labs/artiq/issues/823) for the bitstream a
 
 The old idea of having a restricted set of protocols that could be chosen at
 runtime (see [issue #164](https://github.com/m-labs/sinara/issues/164) for discussion) has been abandoned.
+
+
+# CompactPCI Serial Backplane
+
+A backplane has also been [proposed](EEMBackplane) and [CompactPCI Serial](https://en.wikipedia.org/wiki/CompactPCI_Serial) standard was chosen as the existing COTS platform. Existing EEM modules can be used with CPCIS backplane using [CompactPCI Serial 2 EEM Adapter](https://github.com/sinara-hw/CompactPCISerial_EEM_Adapter/wiki). Standard CPCIS backplane constraints to only 4HP modules, so 84HP full-width backplane is being specified. Discussion on the possible backplane options is [here](https://github.com/sinara-hw/CompactPCISerial_EEM_Adapter/issues/1).
+
+Initial specification of the CPCIS ecosystem is described [here](https://github.com/sinara-hw/meta/wiki/Compact-PCI-Serial-EEM-ecosystem)
 
 # EEM Mechanical
 
