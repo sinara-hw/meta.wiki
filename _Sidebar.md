@@ -10,8 +10,8 @@
 
 [Kasli](https://github.com/sinara-hw/Kasli/wiki): FPGA Controller  
 [Kasli-SOC](https://github.com/sinara-hw/Kasli-SOC/wiki): SoC FPGA Controller  
-[VHDCI Carrier](https://github.com/sinara-hw/VHDCI_Carrier/wiki):  VHDCI to EEM 
-[Humpback](https://github.com/sinara-hw/Humpback/wiki): SBC Carrier 
+[VHDCI Carrier](https://github.com/sinara-hw/VHDCI_Carrier/wiki):  VHDCI to EEM  
+[Humpback](https://github.com/sinara-hw/Humpback/wiki): SBC Carrier  
 
 [DIO_BNC](https://github.com/sinara-hw/DIO_BNC/wiki): Digital IO on BNCs  
 [DIO_SMA](https://github.com/sinara-hw/DIO_SMA/wiki): Digital IO on SMAs  
@@ -29,7 +29,7 @@
 [Banker](https://github.com/sinara-hw/Banker/wiki): Versatile 128x IO  
 [Stabilizer](https://github.com/sinara-hw/Stabilizer/wiki): 2xADC+2xDAC Servo  
 [Pounder](https://github.com/sinara-hw/Pounder/wiki): Stabilizer PDH lock  
-[Zapper](https://github.com/sinara-hw/Zapper/wiki): Piezo Driver 
+[Zapper](https://github.com/sinara-hw/Zapper/wiki): Piezo Driver  
 
 ## MicroTCA Ecosystem
 
@@ -55,7 +55,7 @@
 [IDC-BNC](https://github.com/sinara-hw/BNC_IDC/wiki)  
 [IDC-SMA](https://github.com/sinara-hw/SMA_IDC_Adapter/wiki)  
 [HD68 to IDC](https://github.com/sinara-hw/IDC_HD68_Adapter/wiki) ([old](HD68-IDC))  
-[BP Adapter](https://github.com/sinara-hw/Kasli-backplane-adapter/wiki) ([old](BP-adapter))  
+[Kasli BP Adapter](https://github.com/sinara-hw/Kasli-backplane-adapter/wiki)
 
 [EDGE-SMA](https://github.com/sinara-hw/Banker/wiki)  
 [EDGE-BNC](https://github.com/sinara-hw/Banker/wiki)  
