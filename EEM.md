@@ -84,11 +84,6 @@ The old idea of having a restricted set of protocols that could be chosen at
 runtime (see [issue #164](https://github.com/m-labs/sinara/issues/164) for discussion) has been abandoned.
 
 
-# CompactPCI Serial Backplane
-
-A backplane has also been [proposed](EEMBackplane) and [CompactPCI Serial](https://en.wikipedia.org/wiki/CompactPCI_Serial) standard was chosen as the existing COTS platform. Existing EEM modules can be used with CPCIS backplane using [CompactPCI Serial 2 EEM Adapter](https://github.com/sinara-hw/CompactPCISerial_EEM_Adapter/wiki). Standard CPCIS backplane constraints to only 4HP modules, so 84HP full-width backplane is being specified. Discussion on the possible backplane options is [here](https://github.com/sinara-hw/CompactPCISerial_EEM_Adapter/issues/1).
-
-Initial specification of the CPCIS ecosystem is described [here](https://github.com/sinara-hw/meta/wiki/Compact-PCI-Serial-EEM-ecosystem)
 
 # EEM Mechanical
 
@@ -125,3 +120,10 @@ System Recommended by @jbqubit ([Issue 188](https://github.com/m-labs/sinara/iss
 | card guides | Vector Electronics | [$19/ea](http://www.vectorelect.com) | CG3-160/12 | 4 | 160 mm card guide pkg of 12 |
 | 1U blanks | Rosewill | [$15/ea](https://www.amazon.com/Rosewill-Horizontal-Vented-Cabinet-RSA-1UPA003/dp/B06XCHJY7J) | RSA-1UPA003 | 2 | 1U 19 Inch Horizontal Metal Blank Panel with Vented slots |
 | 12 V supply| Digi-Key | $30/ea | AKM65US12 (1470-4452-ND)| 1 | AC-DC adapter |
+
+
+# CompactPCI Serial Backplane
+
+A backplane has also been [proposed](EEMBackplane) and [CompactPCI Serial](https://en.wikipedia.org/wiki/CompactPCI_Serial) standard was chosen as the existing COTS platform. Existing EEM modules can be used with CPCIS backplane using [CompactPCI Serial 2 EEM Adapter](https://github.com/sinara-hw/CompactPCISerial_EEM_Adapter/wiki). Standard CPCIS backplane constraints to only 4HP modules, so 84HP full-width backplane is being specified. Discussion on the possible backplane options is [here](https://github.com/sinara-hw/CompactPCISerial_EEM_Adapter/issues/1).
+
+Initial specification of the CPCIS ecosystem is described [here](https://github.com/sinara-hw/meta/wiki/Compact-PCI-Serial-EEM-ecosystem).
