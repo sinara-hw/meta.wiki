@@ -9,20 +9,21 @@ CERN plans to implement a slightly modified CPCIS chassis for their [Distributed
 The 24579-416 backplane has additional space that can be used for the installation of DIO modules or adapters using ribbon cables with IDC connectors.
 CERN also wants to develop custom CPCIS components that better match their need:
 - radiation hard 100W power supply, compatible with CPCIS specification
-- 84HP backplane compatible with CPCIS chassis, utilizing 8x 8HP CPCIS modules
+- 84HP backplane compatible with CPCIS chassis, utilizing 8x 6HP or 8x 4HP CPCIS modules. Two standard 8HP PSUs are used.
+- Open source backplane and chassis were already developed: [CPCIS backplane and chassis](https://ohwr.org/project/diot-crate-hw/wikis/home)
 - Controllers based on Rad-Tolerant FPGAs and standard SoCs like Zynq.
 
 Their goals seem to be nearly identical to ours. To overcome the constraints we propose following CPSIs ecosystem:
 - standard CPCIS chassis with backplane mounted on 220mm depth. The Power supply has a dedicated backplane mounted on 160mm.
-- P1 connector is used to route 8 LVDS signals + 4 of second channel LVDS signals. P6 is used to route the remaining 4  of second channel LVDS signals.
+- P1 connector is used to route 8 LVDS signals + 4 of second channel LVDS signals. P6 is used to route the remaining 4  of second channel LVDS signals. CERN needs to transfer MGT signals as well. 
 - Existing EEM modules can be used in such 220mm chassis with [Adapter](https://github.com/sinara-hw/CompactPCISerial_EEM_Adapter/wiki).
-- I2C access will be ensured by using PCI_EN lines which are dedicated to every CPCIS slot. Each module has 220Ohm pulldown to GND on PCI_EN line. The same line is used to enable analog multiplexer that connects EEM I2C bus with the backplane I2C bus. The controller will first probe the status of the line with a weak pull-up. If the low state is detected, it will overdrive the line with 3.3V signal and read the unique ID and board FRU content that describes module features like a unique name.
-- to support both single EEM and dual EEM modules, the CPCIS Adapter module will have 2 connectors. Lower, P1 for first 8 LVDS links and upper, P6 for next 6 LVDS links.
-- DRTIO clock can be distributed using a dedicated backplane line foreseen for the PCI clock distribution. Every adapter can convert it to the single-ended mode and route it to the MMCX connector. The EEM modules that need that clock can source it either from the Clocker module or from the adapter depending on required noise performance.
+- I2C access will be ensured by using PCI_EN lines which are dedicated to every CPCIS slot. Each module has 220Ohm pulldown to GND on PCI_EN line. The same line is used to enable analog multiplexer that connects EEM I2C bus with the backplane I2C bus. The controller will first probe the status of the line with a weak pull-up. If the low state is detected, it will overdrive the line with 3.3V signal and read the unique ID and board FRU content that describes module features like a unique name. The same signal is used to enter the debug mode. Each module equipped with FPGA will connect their JTAG pins to dedicated IO lines. The Controller then becomes the JTAG controller.
+- to support both single EEM and dual EEM modules, the CPCIS Adapter module will have 2 connectors. Lower, P1 for first 8 + 2 LVDS links and upper, P6 for next 6 LVDS links.
+- DRTIO clock can be distributed using a dedicated backplane line foreseen for the PCI clock distribution. Every adapter can convert it to the single-ended mode and route it to the MMCX connector. The EEM modules that need that clock can source it either from the Clocker module or from the adapter depending on required noise performance. Some modules already have dedicated clock connector (Samtes hermaphroditic connector)
 - Existing 8HP modules can be used with CPCIS Adapter on the rightmost slot without wasting CPCIS slots. Any other position wastes one CPCIS slot. This can be mitigated within the Controller design.
-- Dual channel (16 LVDS) modules are supported in every slot, but not all slots have the full support of the controller. Existing Kasli controller would support only 4 dual channel slots.
+- Dual channel (16 LVDS) modules are supported in every slot, but not all slots have the full support of the controller. Existing Kasli controller would support only 4 dual channel slots. The [ZU7 System board](https://ohwr.org/project/diot-sb-zu/wikis/home) supports dual channel configuration for all slots.
 - The controller can be based on the existing Kasli v1.2 module with an attached dedicated adapter board that routes all 8 IDC connectors + backplane signals to the backplane connector. To support dual EEM in any slot, 32 LVDS lines routed originally to Kasli backplane can be distributed to 8 CPCI slots using LVDS bus switches. In this way, once the Controller detects the dual-channel module, it can assign a second communication channel. The new revision of Kasli controller will have 12 IDC connectors so the dedicated adapter would be needed. 
 - The ZynQ controller that is currently [being specified](https://github.com/sinara-hw/meta/issues/29) would follow the same IDC connector pinout to make use of identical CPCIS adapter as Kasli does.
-- The ZynQ controller developed by CERN can be used natively. It will provide the FMC connector and larger FPGA.
+- The ZynQ controller developed by CERN can be used natively. It will provide the FMC connector and larger SoC.
 
 
