@@ -123,7 +123,7 @@ System Recommended by @jbqubit ([Issue 188](https://github.com/m-labs/sinara/iss
 
 # CompactPCI Serial Backplane
 
-A backplane has also been [proposed](EEMBackplane) and [CompactPCI Serial](https://en.wikipedia.org/wiki/CompactPCI_Serial) standard was chosen as the existing COTS platform. 
+The [CompactPCI Serial](https://en.wikipedia.org/wiki/CompactPCI_Serial) standard has been chosen as backplane for EEM based on an existing COTS platform. 
 
 Initial specification of the CPCIS ecosystem is described [here](https://github.com/sinara-hw/meta/wiki/Compact-PCI-Serial-EEM-ecosystem) with further discussion [here](https://github.com/sinara-hw/CompactPCISerial_EEM_Adapter/issues/1).  Existing EEM modules can be used with CPCIS backplane using [CompactPCI Serial 2 EEM Adapter](https://github.com/sinara-hw/CompactPCISerial_EEM_Adapter/wiki). Standard CPCIS backplane constraints to only 4HP modules, so 84HP full-width backplane is being specified.
 
