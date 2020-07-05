@@ -96,7 +96,7 @@ EEM peripheral PCBs are
 
 A 10x16 cm board, standing upright can safely dissipate about 5 W through natural convection. Boards dissipating significantly more will likely need forced air flow.
 
-A board can draw up to 2A (limited by EEM connector and ribbon cable). The sum of all boards can draw up to 5A (limited by the barrel connector).
+A board can draw up to 2A from its EEM connector via ribbon cable, and 5A from a barrel connector.
 
 [Mean Well GSM90B12-P1M
 ](https://www.digikey.de/short/q85v94) are some decent power supplies. They are floating (IEC 320-C8 cord with the narrow Euro plug, doubly insulated Class II devices), "medical", and on the lower side in terms of ripple.
@@ -114,9 +114,9 @@ System Recommended by @jbqubit ([Issue 188](https://github.com/m-labs/sinara/iss
 
 | Descriptor | Manufacturer | Cost | P/N | Qty |Extended |
 |------------|--------------|------|-----|-----|------|
-| fan tray [1]| Tripp Lite | [$130/ea](https://www.amazon.com/Enclosure-Cabinet-Cooling-High-Performance-SRFAN1U/dp/B016A4CP3E) | SRFAN1U | 1 | Rack Enclosure Server Cabinet 1U Cooling Fan Tray 3 120V |
-| rack | Vector Electronics | [$225/ea](http://www.vectorelect.com) | CCA72-84-01 | 1 | pre-assembled 3U rack |
-| card guides | Vector Electronics | [$19/ea](http://www.vectorelect.com) | CG3-160/12 | 4 | 160 mm card guide pkg of 12 |
+| Fan tray| Tripp Lite | [$130/ea](https://www.amazon.com/Enclosure-Cabinet-Cooling-High-Performance-SRFAN1U/dp/B016A4CP3E) | SRFAN1U | 1 | Rack Enclosure Server Cabinet 1U Cooling Fan Tray 3 120V |
+| Rack | Vector Electronics | [$225/ea](http://www.vectorelect.com) | CCA72-84-01 | 1 | pre-assembled 3U rack |
+| Card guides | Vector Electronics | [$19/ea](http://www.vectorelect.com) | CG3-160/12 | 4 | 160 mm card guide pkg of 12 |
 | 1U blanks | Rosewill | [$15/ea](https://www.amazon.com/Rosewill-Horizontal-Vented-Cabinet-RSA-1UPA003/dp/B06XCHJY7J) | RSA-1UPA003 | 2 | 1U 19 Inch Horizontal Metal Blank Panel with Vented slots |
 | 12 V supply| Digi-Key | $30/ea | AKM65US12 (1470-4452-ND)| 1 | AC-DC adapter |
 
