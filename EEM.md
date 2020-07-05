@@ -2,7 +2,7 @@
 
 Eurocard Extension Module (EEM) is a Sinara standard for low-cost, low-bandwidth peripherals that are controlled by ARTIQ RTIO.
 
-EEM peripherals are supplied with power and a digital interface from an [EEM Carrier](#eem-carriers), such as [Kasli](https://github.com/sinara-hw/Kasli/wiki), via ribbon cables using the [EEM Connector](#eem-connectors) interface. 
+EEM peripherals are supplied with power and a digital interface from an [EEM Carrier](#eem-carriers), such as [Kasli](https://github.com/sinara-hw/Kasli/wiki), via ribbon cables using the [EEM Connector](#eem-connectors) interface. A [CompactPCI backplane](https://github.com/sinara-hw/meta/wiki/EEM#compactpci-serial-backplane) is being developed as an alternative to the ribbon cables.
 
 # Small system example
 ![EEM-DIO-crate](images/EEM_crate_DIO_angle.jpg)
