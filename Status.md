@@ -51,6 +51,8 @@
 | 47 | [Banker_EDGE _2_SMA](https://github.com/sinara-hw/Banker_EDGE_2_SMA) | Banker 8xSMA extension for DIN rail | tested | - | ready for production  |
 | 48 | [Banker _VHDCI_2_EDGE](https://github.com/sinara-hw/Banker_VHDCI_2_EDGE) | Banker VHDCI to DIN extension baseboard | tested | - | ready for production  |
 | 49 | [Banker _VHDCI_2_EDGE_Buffered](https://github.com/sinara-hw/Banker_VHDCI_2_EDGE_Buffered) | Banker VHDCI to DIN buffered extension baseboard | tested | - | ready for production  |
-| 50 | [Driver](https://github.com/sinara-hw/Driver/wiki) | Low noise current source for laser diodes | funded | Feb 2020 | schematic review |
+| 50 | [Driver](https://github.com/sinara-hw/Driver/wiki) | Low noise current source for laser diodes | funded | Feb 2021 | schematic review |
+| 51 | [Line trigger](https://github.com/sinara-hw/Line_trigger/wiki) | Low jitter line trigger box | funded | Oct 2020 | schematic review |
+
 
 
