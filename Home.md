@@ -41,6 +41,7 @@ uTCA hardware interfaces with the extension modules either directly, using a [VH
 * [Greg's NACTI poster](talks/poster_NACTI.pdf)
 * [Paweł's master thesis proposal talk](talks/pawel_kasli_mgr2.pdf)
 * [Robert's poster](https://quartiq.de/talks/ARTIQ_Sinara.pdf)
+* [IEEE International Conference on Quantum Computing and Engineering (QCE20) Poster](https://github.com/sinara-hw/meta/files/5368750/ARTIQ_Sinara_final_small.pdf)
 
 ## MicroTCA hardware
 
