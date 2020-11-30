@@ -69,6 +69,14 @@ For packages from overseas to USA please also include the following in the waybi
 - Paweł Kulik, pawel.kulik@XX, [marmeladapk](/marmeladapk) 
 - Anna Kaminska, anna.kaminska@XX, [akaminska](/akaminska)
 
+### Shipping to Creotech
+```
+CREOTECH Instruments S.A. Gen. L. 
+Okulickiego 7/9
+05-500 Piaseczno
+Poland
+```
+
 XX = creotech.pl
 
 ## Warsaw Technosystem
