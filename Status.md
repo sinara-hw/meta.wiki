@@ -57,3 +57,5 @@
 | 53 | [Photodiode Amplifier](https://github.com/sinara-hw/Photodiode_amplifier/wiki) | general purpose photodiode amplifier for AI-ARTIQ | RnD | Mar 2021 | review |
 | 54 | [HV AMP 8CH](https://github.com/sinara-hw/HV_AMP_8CH/wiki) | +/-200V 1MHz 8 channel amplifier | RnD | Feb 2021 | review |
 | 55 | [DIO MCX 16 Isolated](https://github.com/sinara-hw/DIO_MCX_Isolated) | 16 channel fast DIO witn individually isolated MCX IOs | PCB review | Feb 2021 | tests |
+| 56 | [AUX PSU ](https://github.com/sinara-hw/AUX_PSU/wiki) | 3-channel programmable low noise supply | PCB review | Jan 2021 | tests |
+| 57 | [Shuttler Remote AFE](https://github.com/sinara-hw/Shuttler/issues/14) | 16-channel low noise AFE for shuttler | RnD | Feb 2021 | tests |
