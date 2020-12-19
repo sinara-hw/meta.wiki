@@ -59,3 +59,4 @@
 | 55 | [DIO MCX 16 Isolated](https://github.com/sinara-hw/DIO_MCX_Isolated) | 16 channel fast DIO witn individually isolated MCX IOs | PCB review | Feb 2021 | tests |
 | 56 | [AUX PSU ](https://github.com/sinara-hw/AUX_PSU/wiki) | 3-channel programmable low noise supply | PCB review | Jan 2021 | tests |
 | 57 | [Shuttler Remote AFE](https://github.com/sinara-hw/Shuttler/issues/14) | 16-channel low noise AFE for shuttler | RnD | Feb 2021 | tests |
+| 58 | [AC power module](https://github.com/sinara-hw/EEM_PWR_MOD_AC/wiki) | 400W EEM power module | proto production | Jan 2021 | tests |
