@@ -1,4 +1,4 @@
-Anyone is free to build their own copies of Sinara hardware based on schematics and layouts in the repository. We are working with commercial partners to manufacture and stock the hardware for convenience.
+Anyone is free to build their own copies of Sinara hardware based on schematics and layouts in the repository. We work with commercial partners to manufacture and stock the hardware for convenience.
 
 # Production boards 
 
