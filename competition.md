@@ -32,8 +32,8 @@ Control system hardware (and related) for quantum information experiments.
 |-----                  |-----                                      |  ----       |
 | Sinara            | [github](https://github.com/sinara-hw) | open source hardware for ARTIQ| 
 |Quantum Labber (now Keysight)          |[website](https://www.keysight.com/us/en/products/software/application-sw/labber-software.html) | |
-| quTAU | | [qutau](http://www.qutools.com/quTAU/) | 8 channel, 81 ps TDC | 
-|StelarIP| | 4dsp.com | tool for combining gateware IP developed by 4dsp.com |
+| quTAU | [qutau](http://www.qutools.com/quTAU/) | 8 channel, 81 ps TDC | 
+|StelarIP| 4dsp.com | tool for combining gateware IP developed by 4dsp.com |
 |Swabian Instruments | [swabianinstruments.com](http://swabianinstruments.com)|Mainly aimed at photonics|
 |Raytheon BBN (now IBM)| [arXiv paper](https://arxiv.org/abs/1704.08314) | | 
 | LiquidLab | [liquidinstruments.com](https://liquidinstruments.com)|Similar hardware to Stabilizer/Fast_Servo|
@@ -41,6 +41,6 @@ Control system hardware (and related) for quantum information experiments.
 |LabRAD hardware| [DOI](https://arxiv.org/abs/1507.03122) | |
 |Easy Phi| [link](http://easy-phi.unige.ch) | no activity on github since 2014 |
 |M-ACTION Hardware (ETH Zurich Ion Group)  | [Vlad's Thesis](https://www.research-collection.ethz.ch/bitstream/handle/20.500.11850/295923/Thesis_VNegnevitsky.pdf), [Mentioned in this thesis](https://quantumoptics.at/images/publications/diploma/MichaelMeth_Kontrolle_Laserimpulse_QIV.pdf) | Developed in the Home Lab at ETH Zurich.  Being adopted by Blatt lab at Innsbruck. |
-|Zurich Instruments||[Website](https://www.zhinst.com)|They [propose here](https://www.zhinst.com/applications/quantumnano/trapped-ion) that their SC qubit hardware can be used for ion trapping.  No known users.  Per channel cost of their AWGs is probably too high to run a lab full of AOMs off.|
+|Zurich Instruments|[Website](https://www.zhinst.com)|They [propose here](https://www.zhinst.com/applications/quantumnano/trapped-ion) that their SC qubit hardware can be used for ion trapping.  No known users.  Per channel cost of their AWGs is probably too high to run a lab full of AOMs off.|
 |CIQTEK| |[website](https://www.ciqtek.com/en/products/5)|Chinese company producing quantum control hardware|
-|Quantum Machines| |[website](https://www.quantum-machines.co)|Israeli company producing quantum control hardware|
+|Quantum Machines| [website](https://www.quantum-machines.co)|Israeli company producing quantum control hardware|
