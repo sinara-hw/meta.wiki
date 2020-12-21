@@ -30,7 +30,7 @@
 [Stabilizer](https://github.com/sinara-hw/Stabilizer/wiki): 2xADC+2xDAC Servo  
 [Pounder](https://github.com/sinara-hw/Pounder/wiki): Stabilizer PDH Lock  
 [Zapper](https://github.com/sinara-hw/Zapper/wiki): Piezo Driver  
-[HV_AMP_8CH](https://github.com/sinara-hw/HV_AMP_8CH): High Voltage Amp
+[HV_AMP_8CH](https://github.com/sinara-hw/HV_AMP_8CH/wiki): High Voltage Amp
 
 ## MicroTCA Ecosystem
 
