@@ -8,8 +8,8 @@
 
 [Overview](EEM)
 
-[Kasli](https://github.com/sinara-hw/Kasli/wiki): FPGA Controller  
-[Kasli-SOC](https://github.com/sinara-hw/Kasli-SOC/wiki): SoC FPGA Controller  
+[Kasli](https://github.com/sinara-hw/Kasli/wiki): FPGA Carrier  
+[Kasli-SOC](https://github.com/sinara-hw/Kasli-SOC/wiki): SoC FPGA Carrier  
 [VHDCI Carrier](https://github.com/sinara-hw/VHDCI_Carrier/wiki):  VHDCI to EEM  
 [Humpback](https://github.com/sinara-hw/Humpback/wiki): SBC Carrier  
 
@@ -20,7 +20,7 @@
 [Zotino](https://github.com/sinara-hw/Zotino/wiki): 32-channel DAC  
 [Fastino](https://github.com/sinara-hw/Fastino/wiki): 32-channel DAC  
 [Sampler](https://github.com/sinara-hw/Sampler/wiki): 8-channel ADC  
-[Grabber](https://github.com/sinara-hw/Grabber/wiki): Camera frame grabber  
+[Grabber](https://github.com/sinara-hw/Grabber/wiki): Camera Frame Grabber  
 [Mirny](https://github.com/sinara-hw/Mirny/wiki): Microwave Synthesiser  
 [Urukul](https://github.com/sinara-hw/Urukul/wiki): 4-channel DDS  
 [Phaser](https://github.com/sinara-hw/Phaser/wiki): 2-channel AWG  
@@ -28,8 +28,9 @@
 [Thermostat](https://github.com/sinara-hw/Thermostat/wiki): Temp Controller  
 [Banker](https://github.com/sinara-hw/Banker/wiki): Versatile 128x IO  
 [Stabilizer](https://github.com/sinara-hw/Stabilizer/wiki): 2xADC+2xDAC Servo  
-[Pounder](https://github.com/sinara-hw/Pounder/wiki): Stabilizer PDH lock  
+[Pounder](https://github.com/sinara-hw/Pounder/wiki): Stabilizer PDH Lock  
 [Zapper](https://github.com/sinara-hw/Zapper/wiki): Piezo Driver  
+[HV_AMP_8CH](https://github.com/sinara-hw/HV_AMP_8CH): High Voltage Amp
 
 ## MicroTCA Ecosystem
 
