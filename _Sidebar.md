@@ -17,13 +17,13 @@
 [DIO_SMA](https://github.com/sinara-hw/DIO_SMA/wiki): Digital IO on SMAs  
 [DIO_MCX](https://github.com/sinara-hw/DIO_MCX/wiki): Digital IO on MCXs  
 [DIO_RJ45](https://github.com/sinara-hw/DIO_RJ45/wiki): LVDS IO on RJ45s  
-[Zotino](https://github.com/sinara-hw/Zotino/wiki): 32-channel DAC  
-[Fastino](https://github.com/sinara-hw/Fastino/wiki): 32-channel DAC  
-[Sampler](https://github.com/sinara-hw/Sampler/wiki): 8-channel ADC  
+[Zotino](https://github.com/sinara-hw/Zotino/wiki): 32-ch DAC  
+[Fastino](https://github.com/sinara-hw/Fastino/wiki): 32-ch DAC  
+[Sampler](https://github.com/sinara-hw/Sampler/wiki): 8-ch ADC  
 [Grabber](https://github.com/sinara-hw/Grabber/wiki): Camera Frame Grabber  
 [Mirny](https://github.com/sinara-hw/Mirny/wiki): Microwave Synthesiser  
-[Urukul](https://github.com/sinara-hw/Urukul/wiki): 4-channel DDS  
-[Phaser](https://github.com/sinara-hw/Phaser/wiki): 2-channel AWG  
+[Urukul](https://github.com/sinara-hw/Urukul/wiki): 4-ch DDS  
+[Phaser](https://github.com/sinara-hw/Phaser/wiki): 2-ch AWG  
 [Clocker](https://github.com/sinara-hw/Clocker/wiki): Clock Buffer   
 [Thermostat](https://github.com/sinara-hw/Thermostat/wiki): Temp Controller  
 [Banker](https://github.com/sinara-hw/Banker/wiki): Versatile 128x IO  
@@ -31,6 +31,9 @@
 [Pounder](https://github.com/sinara-hw/Pounder/wiki): Stabilizer PDH Lock  
 [Zapper](https://github.com/sinara-hw/Zapper/wiki): Piezo Driver  
 [HV_AMP_8CH](https://github.com/sinara-hw/HV_AMP_8CH/wiki): High Voltage Amp
+[AUX_PSU](https://github.com/sinara-hw/AUX_PSU/wiki): 3-ch PSU
+
+[EEM_PWR_MOD_AC](https://github.com/sinara-hw/EEM_PWR_MOD_AC/wiki): Mains PSU
 
 ## MicroTCA Ecosystem
 
