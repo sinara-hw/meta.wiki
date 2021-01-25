@@ -81,8 +81,8 @@ XX = creotech.pl
 
 ## Warsaw Technosystem
 
-- Paweł Kozakiewicz, sales manager, pkozakiewicz ((at)) technosystem.com.pl
-- Wojciech Niedźwiedź, engineer, wniedzwiedz ((at)) technosystem.com.pl
+- Wojciech Niedźwiedź, CEO, wniedzwiedz ((at)) technosystem.com.pl
+- Paweł Kozakiewicz, sales manager, [pkozakiewicz](/pkozakiewicz), pkozakiewicz ((at)) technosystem.com.pl
 - Marcin Kiepiela, engineer [maciejprzybysz](/maciejprzybysz), mkiepiela ((at)) technosystem.com.pl
 - Maciej Przybysz, engineer [mkiepiela](/mkiepiela), mprzybysz ((at)) technosystem.com.pl
 - Mikołaj Sowiński, engineer [kaolpr](/kaolpr) msowinski ((at)) technosystem.com.pl
@@ -91,9 +91,9 @@ XX = creotech.pl
 Use DHL, TNT, Fedex with tracking number, to:
 ```
 TechnoSystem Labs 
-Wojciech Niedźwiedź
-Okulickiego 7/9
-05-500 Piaseczno, Polska
+Słoneczna 125
+05-506 Kolonia Lesznowola
+Poland
 ```
 
 ## [Oxford](/oxfordiontrapgroup)
