@@ -57,7 +57,7 @@ For packages from overseas to USA please also include the following in the waybi
 - Jakub Jarosinski, embedded programming
 - Tomasz Przywózki, schematics & PCB design
 - Paweł Kulik, [marmeladapk](/marmeladapk) 
-- Mikołaj Sowiński, engineer
+- Mikołaj Sowiński, engineer [kaolpr](/kaolpr) 
 - Piotr Zdunek, engineer  [zdun8](/zdun8) 
 - <s>Wojciech Zabolotny, FPGA lead, wzab01 ((at)) gmail.com, wzab </s>
 
@@ -65,7 +65,7 @@ For packages from overseas to USA please also include the following in the waybi
 - Marek Gumiński, FPGA specialist, Marek.Guminski@XX, [mguminski](/mguminski)
 - Mariusz Mróz, Procurement leader, Mariusz.Mroz@XX, [mmroz88](/mmroz88)
 - Krzysztof Macias, Testbench & MTCA specialist, Krzysztof.Macias@XX, [km-cti](/km-cti)
-- Mikołaj Sowiński, engineer
+- ~~Mikołaj Sowiński, engineer~~
 - Paweł Kulik, pawel.kulik@XX, [marmeladapk](/marmeladapk) 
 - Anna Kaminska, anna.kaminska@XX, [akaminska](/akaminska)
 
@@ -80,8 +80,12 @@ Poland
 XX = creotech.pl
 
 ## Warsaw Technosystem
-- Agata Zmorczyńska, business manager, azmorczynska ((at)) technosystem.com.pl
+
+- Paweł Kozakiewicz, sales manager, pkozakiewicz ((at)) technosystem.com.pl
 - Wojciech Niedźwiedź, engineer, wniedzwiedz ((at)) technosystem.com.pl
+- Marcin Kiepiela, engineer [maciejprzybysz](/maciejprzybysz), mkiepiela ((at)) technosystem.com.pl
+- Maciej Przybysz, engineer [mkiepiela](/mkiepiela), mprzybysz ((at)) technosystem.com.pl
+- Mikołaj Sowiński, engineer [kaolpr](/kaolpr) msowinski ((at)) technosystem.com.pl
 
 ### Shipping to Technosystem
 Use DHL, TNT, Fedex with tracking number, to:
