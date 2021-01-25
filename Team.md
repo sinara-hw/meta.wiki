@@ -83,8 +83,8 @@ XX = creotech.pl
 
 - Wojciech Niedźwiedź, CEO, wniedzwiedz ((at)) technosystem.com.pl
 - Paweł Kozakiewicz, sales manager, [pkozakiewicz](/pkozakiewicz), pkozakiewicz ((at)) technosystem.com.pl
-- Marcin Kiepiela, engineer [maciejprzybysz](/maciejprzybysz), mkiepiela ((at)) technosystem.com.pl
-- Maciej Przybysz, engineer [mkiepiela](/mkiepiela), mprzybysz ((at)) technosystem.com.pl
+- Marcin Kiepiela, engineer [mkiepiela](/mkiepiela), mkiepiela ((at)) technosystem.com.pl
+- Maciej Przybysz, engineer [maciejprzybysz](/maciejprzybysz), mprzybysz ((at)) technosystem.com.pl
 - Mikołaj Sowiński, engineer [kaolpr](/kaolpr) msowinski ((at)) technosystem.com.pl
 
 ### Shipping to Technosystem
