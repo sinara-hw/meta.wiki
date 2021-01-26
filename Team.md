@@ -4,7 +4,6 @@
 - Sebastien Bourdeauducq, [sbourdeauducq](/sbourdeauducq)
 
   email addresses: {rj,sb} at {m-labs.hk,quartiq.de}
-- Alexander Shafir, ashafir ((at)) gmail.com, [a-shafir](/a-shafir)
 
 ## [NIST Boulder](/nist-ionstorage)
 - Daniel Slichter, physicist, dhs ((at)) nist.gov, [dhslichter](/dhslichter)
