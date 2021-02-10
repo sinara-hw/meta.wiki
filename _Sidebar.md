@@ -50,8 +50,8 @@
 
 ## Support Hardware
 
-[Booster](https://github.com/sinara-hw/Booster/wiki): 8ch RF Power Amplifier   
-[SFP](SFP): recommended components
+[Booster](https://github.com/sinara-hw/Booster/wiki): 8ch RF Power Amplifier  
+[DiPho](https://github.com/sinara-hw/DiPho/wiki): Digital Photodiode
 
 ## Adapters and Breakout
 
@@ -66,6 +66,8 @@
 [EDGE-SUBD9](https://github.com/sinara-hw/Banker/wiki)  
 [EDGE-VHDCI](https://github.com/sinara-hw/Banker/wiki)  
 [EDGE-VHDCI-buf](https://github.com/sinara-hw/Banker/wiki)  
+
+[SFP](SFP): recommended components  
 
 ## Misc
 
