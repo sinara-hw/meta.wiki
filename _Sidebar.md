@@ -51,7 +51,7 @@
 ## Support Hardware
 
 [Booster](https://github.com/sinara-hw/Booster/wiki): 8ch RF Power Amplifier  
-[DiPho](https://github.com/sinara-hw/DiPho/wiki): Digital Photodiode
+[DiPho](https://github.com/sinara-hw/DiPho/wiki): Digital Photodiode  
 [Thermostat](https://github.com/sinara-hw/Thermostat/wiki): 2ch Temp Controller  
 
 ## Adapters and Breakout
