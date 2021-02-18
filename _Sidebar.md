@@ -30,7 +30,7 @@
 [Stabilizer](https://github.com/sinara-hw/Stabilizer/wiki): 2xADC+2xDAC Servo  
 [Pounder](https://github.com/sinara-hw/Pounder/wiki): Stabilizer PDH Lock  
 [Zapper](https://github.com/sinara-hw/Zapper/wiki): 8ch Piezo Driver  
-[HV_AMP_8CH](https://github.com/sinara-hw/HV_AMP_8CH/wiki): High Voltage Amp
+[HV_AMP_8CH](https://github.com/sinara-hw/HV_AMP_8CH/wiki): 8ch High Voltage Amp
 [AUX_PSU](https://github.com/sinara-hw/AUX_PSU/wiki): 3-ch PSU
 
 [EEM_PWR_MOD_AC](https://github.com/sinara-hw/EEM_PWR_MOD_AC/wiki): Mains PSU
