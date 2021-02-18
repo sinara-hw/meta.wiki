@@ -51,9 +51,6 @@ https://github.com/sinara-hw/meta/issues/37
 
 - Details [here](https://github.com/sinara-hw/meta/issues/50)
 
-# Aux Power Supply
-
-- Details [here](https://github.com/sinara-hw/meta/issues/48)
 
 # 3U PSU
 
