@@ -50,8 +50,3 @@ https://github.com/sinara-hw/meta/issues/37
 # Simple RF Amplifier
 
 - Details [here](https://github.com/sinara-hw/meta/issues/50)
-
-
-# 3U PSU
-
-- Details [here](https://github.com/sinara-hw/meta/issues/47)
