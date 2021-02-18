@@ -29,7 +29,7 @@
 [Banker](https://github.com/sinara-hw/Banker/wiki): Versatile 128x IO  
 [Stabilizer](https://github.com/sinara-hw/Stabilizer/wiki): 2xADC+2xDAC Servo  
 [Pounder](https://github.com/sinara-hw/Pounder/wiki): Stabilizer PDH Lock  
-[Zapper](https://github.com/sinara-hw/Zapper/wiki): Piezo Driver  
+[Zapper](https://github.com/sinara-hw/Zapper/wiki): 8ch Piezo Driver  
 [HV_AMP_8CH](https://github.com/sinara-hw/HV_AMP_8CH/wiki): High Voltage Amp
 [AUX_PSU](https://github.com/sinara-hw/AUX_PSU/wiki): 3-ch PSU
 
