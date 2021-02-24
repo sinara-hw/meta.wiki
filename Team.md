@@ -1,4 +1,4 @@
-## [M-Labs](/m-labs), [QUARTIQ](/quartiq)
+## [M-Labs](https://m-labs.hk), [QUARTIQ](/quartiq)
 
 - Robert Jordens, [jordens](/jordens)
 - Sebastien Bourdeauducq, [sbourdeauducq](/sbourdeauducq)
