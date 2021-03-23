@@ -1,9 +1,14 @@
-## [M-Labs](https://m-labs.hk), [QUARTIQ](/quartiq)
+## [M-Labs](https://m-labs.hk)
 
-- Robert Jordens, [jordens](/jordens)
 - Sebastien Bourdeauducq, [sbourdeauducq](/sbourdeauducq)
 
-  email addresses: {rj,sb} at {m-labs.hk,quartiq.de}
+  email addresses: {sb} at {m-labs.hk}
+
+## [QUARTIQ](/quartiq)
+
+- Robert Jordens, [jordens](/jordens)
+
+  email addresses: {rj} at {quartiq.de}
 
 ## [NIST Boulder](/nist-ionstorage)
 - Daniel Slichter, physicist, dhs ((at)) nist.gov, [dhslichter](/dhslichter)
