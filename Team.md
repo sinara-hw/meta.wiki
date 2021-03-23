@@ -6,9 +6,8 @@
 
 ## [QUARTIQ](/quartiq)
 
-- Robert Jordens, [jordens](/jordens)
-
-  email addresses: {rj} at {quartiq.de}
+- Robert Jordens, [jordens](/jordens), {rj} at {quartiq.de}
+- Norman Krackow, ,  {nk} at {quartiq.com}
 
 ## [NIST Boulder](/nist-ionstorage)
 - Daniel Slichter, physicist, dhs ((at)) nist.gov, [dhslichter](/dhslichter)
