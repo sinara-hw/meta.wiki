@@ -13,7 +13,6 @@
 - Joe Britton, physicist, britton@XX, [jbqubit](/jbqubit)
 - Alessandro Restelli, physicist, arestell@XX, [restelli](/restelli)
 - Drew Risinger, drisingr ((at)) terpmail.umd.edu [drewrisinger](/drewrisinger)
-- <s>Marty Lichtman, physicist (BaYb), lichtman@XX, [TheCakeIsAPi](/TheCakeIsAPi)</s> has left UMD
 
 XX = umd.edu
 
@@ -45,7 +44,7 @@ For packages from overseas to USA please also include the following in the waybi
 > - serial number: 392477_08
 > - manufacturer: Technosystems, Warsaw, Poland
 > - description: Printed circuit boards (PCB) for digital electronics. 
-> - purpose: The PCBs are designed to control laboratory equipment such as diode lasers. The package does not contain lasers. 
+> - purpose: The PCBs are designed to control laboratory equipment. 
 > - hazards: none
 
 
@@ -96,7 +95,6 @@ Poland
 ```
 
 ## [Oxford](/oxfordiontrapgroup)
-- Tom Harty, physicist, [hartytp](/hartytp)
 - Chris Ballance, physicist, [cjbe](/cjbe)
 - Weida Zhang, electrical engineer, weida.zhang ((at)) eng.ox.ac.uk, [WeiDaZhang](/WeiDaZhang)
 - David Nadlinger, physicist, [dnadlinger](/dnadlinger)
@@ -109,6 +107,9 @@ Oxford
 OX1 3PU
 UK
 ```
+
+## [Oxford Ionics](oxionics.com)
+- Tom Harty, physicist, [hartytp](/hartytp)
 
 ## Uni Hannover/PTB
 - Christian Ospelkaus, team leader, [chanlists](/chanlists)
