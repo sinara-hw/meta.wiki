@@ -36,8 +36,8 @@ For packages from overseas to USA please also include the following in the waybi
     - part number
     - serial number (if available)
     - manufacturer name, city, country
-    - description of part
-    - description of end us of part
+    - description of part -- do not mention lasers or quantum
+    - description of end us of part  -- do not mention lasers or quantum
     - comment on potential hazards of part 
 
 #### Sayma_AMC example
