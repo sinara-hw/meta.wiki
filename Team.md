@@ -1,3 +1,17 @@
+# Shipping
+
+When shipping electronics across international borders the following may result in fewer customs/shipping exceptions. Include a waybill even if components are of no commercial value or are being exchanged as part of a collaboration. 
+
+- For each item in box list the following. 
+    - part number
+    - serial number (if available)
+    - manufacturer name, city, country
+    - description of part -- do not mention lasers or quantum
+    - description of end us of part  -- do not mention lasers or quantum
+    - comment on potential hazards of part 
+
+# Team
+
 ## [M-Labs](https://m-labs.hk), [QUARTIQ](/quartiq)
 
 - Robert Jordens, [jordens](/jordens)
@@ -31,13 +45,6 @@ If billing the University include an envelope inside box with the following:
 
 For packages from overseas to USA please also include the following in the waybill:
 - Federal Tax Identification Number (TIN) for University of Maryland College Park: 52-6002033
-- For each item in box list the following. 
-    - part number
-    - serial number (if available)
-    - manufacturer name, city, country
-    - description of part -- do not mention lasers or quantum
-    - description of end us of part  -- do not mention lasers or quantum
-    - comment on potential hazards of part 
 
 #### Sayma_AMC example
 > - part number: Sayma_AMCv1.0
