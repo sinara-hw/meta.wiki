@@ -59,7 +59,7 @@
 
 [Booster](https://github.com/sinara-hw/Booster/wiki): 8ch RF Power Amplifier  
 [DiPho](https://github.com/sinara-hw/DiPho/wiki): Digital Photodiode  
-[Thermostat](https://github.com/sinara-hw/Thermostat/wiki): 2ch Temp Controller 
+[Thermostat](https://github.com/sinara-hw/Thermostat/wiki): 2ch Temp Controller  
 [Line Trigger](https://github.com/sinara-hw/Line_trigger)   
 
 ## Adapters and Breakout
