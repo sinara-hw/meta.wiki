@@ -22,7 +22,7 @@
 [Sampler](https://github.com/sinara-hw/Sampler/wiki): 8ch ADC  
 [Grabber](https://github.com/sinara-hw/Grabber/wiki): Camera Frame Grabber  
 [Mirny](https://github.com/sinara-hw/Mirny/wiki): Microwave Synthesiser  
- [Almazny](https://github.com/sinara-hw/Almazny/wiki): 12GHz Mirny mezzanine  
+ [Almazny](https://github.com/sinara-hw/Almazny/wiki): 12GHz Mirny Mezzanine  
 [Urukul](https://github.com/sinara-hw/Urukul/wiki): 4ch DDS  
 [Phaser](https://github.com/sinara-hw/Phaser/wiki): 2ch AWG  
 [Clocker](https://github.com/sinara-hw/Clocker/wiki): Clock Buffer   
