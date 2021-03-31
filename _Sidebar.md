@@ -52,7 +52,7 @@
 [Overview](FMC)
 
 [Shuttler](https://github.com/sinara-hw/Shuttler/wiki): 16ch fast DAC   
-[FMC_ADC100M_10B_TDC_16cha](https://github.com/elhep/FMC_ADC100M_10B_TDC_16cha/wiki): 16ch TDC
+[16ch TDC+ADC](https://github.com/elhep/FMC_ADC100M_10B_TDC_16cha/wiki)
 
 ## Support Hardware
 
