@@ -1,3 +1,5 @@
+NOTE (4/2021): This PCB was never fabricated and there are no plans to pursue it in the future. 
+
 # Baikal uTCA.4 RTM clock distribution module
 
 Baikal is a uTCA.4 clock distribution module for RTMs. It fills eRTM slot 15 (the
