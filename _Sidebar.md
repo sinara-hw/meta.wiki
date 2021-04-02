@@ -43,7 +43,6 @@
 [uTCA Chassis](uTCA_Chassis)  
 [Metlino](https://github.com/sinara-hw/Metlino/wiki): uTCA MCH  
 [Sayma](Sayma): 8-channel smart AWG  
-[Baikal](Baikal): clock distribution module  
 [Clock generation mezzanines](ClockMezzanines)  
 [Sayma analogue front ends](SaymaAFE)  
 [Misc uTCA hardware](uTCAMisc)
