@@ -8,6 +8,8 @@ Provisional name for a TDC EEM.
 
 Discussion [here](https://github.com/sinara-hw/meta/issues/9).
 
+WUT designed a [16ch TDC+DAC](https://github.com/elhep/FMC_ADC100M_10B_TDC_16cha/wiki) for a different project. ARTIQ support is planned.
+
 # Ingester
 - Fast uTCA ADC
 - >=100MSPS. 1GSPS?
@@ -30,9 +32,11 @@ Discussion [here](https://github.com/sinara-hw/meta/issues/9).
 - What accuracy/stability?
 - 4+ inputs
 
+Much overlap with [Thermostat_EEM](https://github.com/sinara-hw/Thermostat_EEM/wiki): 4ch Temp Controller
+
 # Laser diagnostics
 
-- Port Oxford WaND to Kasli. (Old version here https://github.com/ljstephenson/wand/)
+- Port Oxford WaND to Kasli. (Current version here https://github.com/OxfordIonTrapGroup/wand)
 - Multi channel laser diagnostics 
 - Multiple lasers connected via a multi-mode fiberised optical switch (switch controlled via ethernet by Kasli)
 - Digitises Optical Spectrum Analyser outputs (OSA)
@@ -44,7 +48,7 @@ Discussion [here](https://github.com/sinara-hw/meta/issues/9).
 
 # Driver: Laser diode current controller
 
-https://github.com/sinara-hw/meta/issues/37
+- Details [here](https://github.com/sinara-hw/Driver/issues/1)
 
 
 # Simple RF Amplifier
