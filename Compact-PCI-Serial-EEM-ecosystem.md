@@ -2,12 +2,12 @@ There were several discussions about possible backplane specification. Compact P
 There are however several constraints:
 - The CPCIS specification defines slots as 4HP only, this means that 8HP EEM modules would waste precious slots or would have to be modified to support [MCX connectors](https://github.com/sinara-hw/Sampler/issues/13).
 - Another is I2C support. The CPCIS standard defines common I2C/SMBus across the backplane, EEM assumes individual buses between modules and the carrier board.
-- CPCIS defines boards as 160mm long but existing EEM modules are also 160mm long, so all of them would have to support CPCIS connectors which makes them incompatible with the existing EEM ecosystem. Dual-connector boards are possible but can be implemented only on the new product releases.
+- CPCIS defines boards as 160mm long but existing EEM modules are also 160mm long, so all of them would have to support CPCIS connectors which makes them incompatible with the existing EEM ecosystem. Dual-connector boards are possible but can be implemented only on the new product releases. However both Schroff and CERN DI/OT offers 220mm version of CPCIS
 - we have 8 LVDS and 16 LVDS (dual EEM) modules. Both modes need to be supported.
 
 CERN plans to implement a slightly modified CPCIS chassis for their [Distributed IO Tier](http://accelconf.web.cern.ch/AccelConf/icalepcs2017/posters/thpha071_poster.pdf) system. The idea is to unify an essential part of the accelerator instrumentation. The only modification to existing CPCI backplane is the assembly of the backplane on 220mm depths. Such modified chassis can be ordered directly from [Schroff nVent](https://schroff.nvent.com/en/schroff/24579-416). The user can also modify it by using longer guide rails.
 The 24579-416 backplane has additional space that can be used for the installation of DIO modules or adapters using ribbon cables with IDC connectors.
-CERN also wants to develop custom CPCIS components that better match their need:
+CERN also developed custom CPCIS components that better match their need:
 - radiation hard 100W power supply, compatible with CPCIS specification
 - 84HP backplane compatible with CPCIS chassis, utilizing 8x 6HP or 8x 4HP CPCIS modules. Two standard 8HP PSUs are used.
 - Open source backplane and chassis were already developed: [CPCIS backplane and chassis](https://ohwr.org/project/diot-crate-hw/wikis/home)
@@ -22,7 +22,7 @@ Their goals seem to be nearly identical to ours. To overcome the constraints we 
 - DRTIO clock can be distributed using a dedicated backplane line foreseen for the PCI clock distribution. Every adapter can convert it to the single-ended mode and route it to the MMCX connector. The EEM modules that need that clock can source it either from the Clocker module or from the adapter depending on required noise performance. Some modules already have dedicated clock connector (Samtes hermaphroditic connector)
 - Existing 8HP modules can be used with CPCIS Adapter on the rightmost slot without wasting CPCIS slots. Any other position wastes one CPCIS slot. This can be mitigated within the Controller design.
 - Dual channel (16 LVDS) modules are supported in every slot, but not all slots have the full support of the controller. Existing Kasli controller would support only 4 dual channel slots. The [ZU7 System board](https://ohwr.org/project/diot-sb-zu/wikis/home) supports dual channel configuration for all slots.
-- The controller can be based on the existing Kasli v1.2 module with an attached dedicated adapter board that routes all 8 IDC connectors + backplane signals to the backplane connector. To support dual EEM in any slot, 32 LVDS lines routed originally to Kasli backplane can be distributed to 8 CPCI slots using LVDS bus switches. In this way, once the Controller detects the dual-channel module, it can assign a second communication channel. The new revision of Kasli controller will have 12 IDC connectors so the dedicated adapter would be needed. 
+- The controller can be based on the existing Kasli v2.x module with an attached dedicated adapter board that routes all 12 IDC connectors to the backplane connector. There are two Kasli adapters available, one which routes 12 EEM slots to 4 double + 4 single; second that routes all EEM slots to 6 double ones.
 - The ZynQ controller that is currently [being specified](https://github.com/sinara-hw/meta/issues/29) would follow the same IDC connector pinout to make use of identical CPCIS adapter as Kasli does.
 - The ZynQ controller developed by CERN can be used natively. It will provide the FMC connector and larger SoC.
 
