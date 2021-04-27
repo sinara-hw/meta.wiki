@@ -1,4 +1,4 @@
-## **This page is depreciated.  See current [wiki page](https://github.com/sinara-hw/Shuttler/wiki/) in [Shuttler repository](https://github.com/sinara-hw/Shuttler/).**
+## **This page is deprecated.  See current [wiki page](https://github.com/sinara-hw/Shuttler/wiki/) in [Shuttler repository](https://github.com/sinara-hw/Shuttler/).**
 
 Follow discussion in [Issue #13](https://github.com/sinara-hw/meta/issues/13). 
 
