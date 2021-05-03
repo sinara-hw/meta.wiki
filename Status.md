@@ -15,6 +15,27 @@ New Sinara hardware progresses through several development steps. Here's an outl
   4)  __production__ hardware is sufficiently bug-free to be produced in volume
   5) __discontinued__ 
 
+__WARNING__ Just because Sinara hardware status is Production does not imply that the firmware/software required for stable functionality is available. See Firmware/Software status. 
+
+## Firmware/Software Status
+The development of software and firmware to support the configuration and operation of Sinara hardware is tightly coupled to hardware development but is considered a logically distinct effort. This is because there may be several software drivers targeting any particular hardware design (eg [Booster](https://github.com/sinara-hw/Booster) has [open and restricted-source](https://github.com/sinara-hw/Booster/wiki) firmware. Therefore, software/firmware development is pursued in a git repositories secondary to the Sinara hardware repository.  Links to the corresponding software/firmware are provided in the hardware project wiki page (eg [Thermostat](https://github.com/sinara-hw/Thermostat/wiki) firmware is [here](https://git.m-labs.hk/m-labs/thermostat)). 
+
+### types of firmware/software support
+
+- Some Sinara hardware requires no firmware or software. 
+
+- Some Sinara hardware designs are stand-alone with respect to ARTIQ. They may require software and firmware for full functionality.   
+
+- Some Sinara hardware has software/firmware elements that enable tight integration with ARTIQ. For instance, as an ARTIQ core device the Kali design requires [Migen](https://github.com/m-labs/migen/tree/master/migen/build/platforms/sinara), [MiSOC](https://github.com/m-labs/misoc/blob/master/misoc/targets/kasli.py) and [ARTIQ](https://github.com/m-labs/artiq/tree/master/artiq/gateware/targets) integration. 
+
+### software/gateware status
+- __none required__ indicates that there is no software/firmware required nor any Migen, MiSOC or ARTIQ integration
+- __unknown__ indicates that @jbqubit doesn't know the status as of 5/2021
+- __development__ indicates that the software/firmware is under development 
+- __testing__ the software/firmware is available but not yet stable
+- __stable__ indicates that there is a stable release which is suitable for routine laboratory use; still, not every bug may be squashed so take a look at open Issues to better understand the status (eg [M-Labs Thermostat firmware Issues](https://git.m-labs.hk/M-Labs/thermostat/issues))
+
+
 |   | Board name    | Board description | HW Status |  Firmware/Software Status  |
 | - | ------------- | ------------      | --------------        | --------------   | 
 | 1 | [Booster](https://github.com/sinara-hw/Booster/wiki) | 8-channel stand-alone RF amplifier |  production | it's complicated |
