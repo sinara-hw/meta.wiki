@@ -18,7 +18,7 @@ To alleviate those problems, Sinara _aims_ to be:
 
 Sinara is currently developed by a [collaboration](team) including M-Labs, QUARTIQ, Warsaw University of Technology (WUT), US Army Research Laboratory (ARL), the University of Oxford, the University of Maryland, the University of Oregon, and NIST. The majority of the hardware was designed by WUT. The work was funded by ARL, Duke University, the University of Oxford, the University of Oregon, and the University of Freiburg.
 
-_Currently, much of this hardware is well tested, commercially available and deployed for routine use in many AMO labs._ Information about the status of the various hardware projects making up Sinara can be found [here](Status). Options for purchasing Sinara hardware can be found [here](Purchasing). 
+_Currently, much of this hardware is well tested, commercially available and deployed for routine use in many AMO labs._ Information about the hardware and firmware/software status of the various hardware projects making up Sinara can be found [here](Status). Options for purchasing Sinara hardware can be found [here](Purchasing). 
 
 # Overview
 
