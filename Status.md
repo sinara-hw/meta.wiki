@@ -1,12 +1,12 @@
 Following is a table of all hardware in the Sinara project along with development status. Development status is tracked for both the hardware and firmware/software. 
 
 ## Hardware Status
-New Sinara hardware progresses through several development steps. Here's an outline. 
-- Proponent of a new piece of hardware needs write access to the sinara-hw github domain; ask [here](https://github.com/sinara-hw/meta/wiki/Team#warsaw-technosystem)
+New Sinara hardware progresses through several development steps. Here's an outline.
 - Proponent of the new hardware initiates a request for comment (RFQ) at [Sinara meta Issues](https://github.com/sinara-hw/meta/issues)
   - advertise the RFQ at [M-Labs Forum](https://forum.m-labs.hk/), email, twitter, etc
   - after soliciting feedback from respondents to the RFQ, proponent chooses a hardware project name 
 - [Warsaw team](https://github.com/sinara-hw/meta/wiki/Team#warsaw-technosystem) leading hardware development creates a [new Sinara project repository](https://github.com/sinara-hw/) 
+- Proponent of a new piece of hardware needs write access to the sinara-hw GitHub organization; ask [the Warsaw team](https://github.com/sinara-hw/meta/wiki/Team#warsaw-technosystem)
 - proponent creates a new [high-level wiki page](https://github.com/sinara-hw/meta/wiki), insert a link into the sidebar and add an entry on the [Sinara Hardware Status](https://github.com/sinara-hw/meta/wiki/Status) page
 - hardware status 
   1) __RFQ__ request for comments
