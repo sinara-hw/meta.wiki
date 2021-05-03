@@ -1,5 +1,19 @@
 Following is a table of all hardware in the Sinara project along with development status. Development status is tracked for both the hardware and firmware/software. 
 
+## Hardware Status
+New Sinara hardware progresses through several development steps. Here's an outline. 
+- Proponent of a new piece of hardware needs write access to the sinara-hw github domain; ask [here](https://github.com/sinara-hw/meta/wiki/Team#warsaw-technosystem)
+- Proponent of the new hardware initiates a request for comment (RFQ) at [Sinara meta Issues](https://github.com/sinara-hw/meta/issues)
+  - advertise the RFQ at [M-Labs Forum](https://forum.m-labs.hk/), email, twitter, etc
+  - after soliciting feedback from respondents to the RFQ, proponent chooses a hardware project name 
+- [Warsaw team](https://github.com/sinara-hw/meta/wiki/Team#warsaw-technosystem) leading hardware development creates a [new Sinara project repository](https://github.com/sinara-hw/) 
+- proponent creates a new [high-level wiki page](https://github.com/sinara-hw/meta/wiki), insert a link into the sidebar and add an entry on the [Sinara Hardware Status](https://github.com/sinara-hw/meta/wiki/Status) page
+- hardware status 
+  1) __RFQ__ request for comments
+  2) __design review__ community is reviewing schematics and layout tagged as a Revision Candidate (eg [Thermostat releases](https://github.com/sinara-hw/Thermostat/tags)); discussion and bug reports take place in Issues at the hardware repository (e.g. [Thermostat Issues](https://github.com/sinara-hw/Thermostat/issues)) 
+  3) __prototype__ prototype has been produced and is being tested by proponent; if bugs are found the design is edited and status reverts to (ii)
+  4)  __production__ hardware is sufficiently bug-free to be produced in volume
+  5) __discontinued__ 
 
 |   | Board name    | Board description | HW Status |  Firmware/Software Status  |
 | - | ------------- | ------------      | --------------        | --------------   | 
