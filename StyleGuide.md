@@ -1,10 +1,13 @@
+# Creating new Sinara designs
+The steps associated with the introduction of a new Sinara hardware project are outlined in the preamble to [Hardware Status](https://github.com/sinara-hw/meta/wiki/Status#hardware-status). 
+
 # The Wiki
 
 The Wiki is the main source of documentation for the Sinara ecosystem, explaining what the hardware can do and how it was designed to be used. It is mainly maintained by the community, and needs help keeping it up to date.
 
 ## Board-level pages
 
-There is a page for each EEM/AMC+RTM located in that board's repository and linked to from the [main Sinara wiki](https://github.com/sinara-hw/meta/wiki) in the meta repository. 
+In the repository corresponding to each hardware design there is a wiki.  
 
 These pages should begin with an overview, containing:
 - Brief description of what the board does and how it is intended to be used
