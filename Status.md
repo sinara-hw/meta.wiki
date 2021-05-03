@@ -1,7 +1,7 @@
 Following is a table of all hardware in the Sinara project along with development status. Development status is tracked for both the hardware and firmware/software. 
 
 ## Hardware Status
-New Sinara hardware progresses through several development steps. Here's an outline.
+New Sinara hardware progresses through several development steps. Here's an outline; refer to the [Sinara Style Guide](https://github.com/sinara-hw/meta/wiki/StyleGuide) for details. 
 - Proponent of the new hardware initiates a request for comment (RFQ) at [Sinara meta Issues](https://github.com/sinara-hw/meta/issues)
   - advertise the RFQ at [M-Labs Forum](https://forum.m-labs.hk/), email, twitter, etc
   - after soliciting feedback from respondents to the RFQ, proponent chooses a hardware project name 
