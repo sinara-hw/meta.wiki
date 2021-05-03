@@ -7,4 +7,4 @@ If you want a turnkey system and more than community support, you should contact
 
 The primary commercial supplier of bare Sinara boards is [technosystem.pl](http://technosystem.pl/en/), who accepts PayPal or purchase orders. Email Wojciech Niedźwiedź (wniedzwiedz at technosystem.com.pl), copying in Grzegorz Kasprowicz (kasprowg  at  gmail.com) to get a quote. Lead time depends on board type, some are kept on stock, some are produced in batches on request.
 
-The secondary commercial supplier of bare Sinara boards is [Creotech Instruments SA](http://creotech.pl/en/home/). The lead time is usually 8 weeks. Email Anna Kamińska (anna.kaminska at creotech.pl) copying in Grzegorz Kasprowicz (kasprowg  at  gmail.com) to get a quote. (Update May 2021: Creotech has a stock of most Sinara boards)
+The secondary commercial supplier of bare Sinara boards is [Creotech Instruments SA](http://creotech.pl/en/home/). The lead time is usually a few days. Email Anna Kamińska (anna.kaminska at creotech.pl) copying in Grzegorz Kasprowicz (kasprowg  at  gmail.com) to get a quote. (Update May 2021: Creotech has a stock of most Sinara boards)
