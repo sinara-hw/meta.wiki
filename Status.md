@@ -1,31 +1,32 @@
-Following is a table of all hardware in the Sinara project along with development status. Development status is tracked for both the hardware and firmware/software. 
+Following is a table of hardware in the Sinara project along with development status. Development status is tracked for both the hardware and hardware-enabling firmware/software. 
 
 ## Hardware Status
-New Sinara hardware progresses through several development steps. Here's an outline; refer to the [Sinara Style Guide](https://github.com/sinara-hw/meta/wiki/StyleGuide) for details. 
-- Proponent of the new hardware initiates a request for comment (RFQ) at [Sinara meta Issues](https://github.com/sinara-hw/meta/issues)
-  - advertise the RFQ at [M-Labs Forum](https://forum.m-labs.hk/), email, twitter, etc
-  - after soliciting feedback from respondents to the RFQ, proponent chooses a hardware project name 
-- [Warsaw team](https://github.com/sinara-hw/meta/wiki/Team#warsaw-technosystem) leading hardware development creates a [new Sinara project repository](https://github.com/sinara-hw/) 
-- Proponent of a new piece of hardware needs write access to the sinara-hw GitHub organization; ask [the Warsaw team](https://github.com/sinara-hw/meta/wiki/Team#warsaw-technosystem)
-- proponent creates a new [high-level wiki page](https://github.com/sinara-hw/meta/wiki), insert a link into the sidebar and add an entry on the [Sinara Hardware Status](https://github.com/sinara-hw/meta/wiki/Status) page
-- hardware status 
+Background on the Sinara development process is helpful to understand the hardware status flags. New Sinara hardware progresses through several development steps. Refer to the [Sinara Style Guide](https://github.com/sinara-hw/meta/wiki/StyleGuide) for additional details. 
+- The proponent of the new hardware initiates a request for comment (RFQ) at [Sinara meta Issues](https://github.com/sinara-hw/meta/issues).  
+  - Advertise the RFQ at [M-Labs Forum](https://forum.m-labs.hk/), email, twitter, etc.
+  - In consult with respondents to the RFQ the proponent chooses a hardware project name. 
+- The [Warsaw team](https://github.com/sinara-hw/meta/wiki/Team#warsaw-technosystem) typically leads the PCB layout and modeling work. The Warsaw team also creates [new Sinara project repositories](https://github.com/sinara-hw/) upon request and can grant write access to the [sinara-hw](https://github.com/sinara-hw/) GitHub organization.
+- The proponent creates a new [high-level wiki page](https://github.com/sinara-hw/meta/wiki), inserts a link into the sidebar and add an entry on the [Sinara Hardware Status](https://github.com/sinara-hw/meta/wiki/Status) page
+- The hardware status is
   1) __RFQ__ request for comments
   2) __design review__ community is reviewing schematics and layout tagged as a Revision Candidate (eg [Thermostat releases](https://github.com/sinara-hw/Thermostat/tags)); discussion and bug reports take place in Issues at the hardware repository (e.g. [Thermostat Issues](https://github.com/sinara-hw/Thermostat/issues)) 
   3) __prototype__ prototype has been produced and is being tested by proponent; if bugs are found the design is edited and status reverts to (ii)
   4)  __production__ hardware is sufficiently bug-free to be produced in volume
   5) __discontinued__ 
 
-__WARNING__ Just because Sinara hardware status is Production does not imply that the firmware/software required for stable functionality is available. See Firmware/Software status. 
+__WARNING__ Just because Sinara hardware status is Production does not imply that the firmware/software is stable and recommended for routine use. See Firmware/Software status column. 
 
 ## Firmware/Software Status
 
-The development of software and firmware to support the configuration and operation of Sinara hardware is tightly coupled to hardware development but is considered a logically distinct effort. This is because there may be several software drivers targeting any particular hardware design (eg [Booster](https://github.com/sinara-hw/Booster) has [open and restricted-source](https://github.com/sinara-hw/Booster/wiki) firmware. Software/firmware development is pursued in a git repositories and not in the Sinara hardware repositories.  Links to the corresponding software/firmware are provided in the hardware project wiki page (eg [Thermostat](https://github.com/sinara-hw/Thermostat/wiki) firmware is [here](https://git.m-labs.hk/m-labs/thermostat)). 
+The development of software and firmware to support the configuration and operation of Sinara hardware is tightly coupled to hardware development, but it is considered a logically distinct effort as there may be several software drivers targeting a hardware design. For example,  [Booster](https://github.com/sinara-hw/Booster) has [open and restricted-source](https://github.com/sinara-hw/Booster/wiki) firmware. As such the software and firmware development is pursued in separate git repositories, not in the Sinara hardware repositories.  Links to the corresponding software/firmware are provided in the hardware project wiki page for each project (eg [Thermostat](https://github.com/sinara-hw/Thermostat/wiki) firmware is [here](https://git.m-labs.hk/m-labs/thermostat)). 
 
 ### Types of firmware/software support
 
 - Some Sinara hardware requires no firmware or software. 
+
 - Some Sinara hardware designs are stand-alone with respect to ARTIQ. They may require software and firmware for full functionality.   
-- Some Sinara hardware has software/firmware elements that enable tight integration with ARTIQ. For instance, as an ARTIQ core device the Kali design requires [Migen](https://github.com/m-labs/migen/tree/master/migen/build/platforms/sinara), [MiSOC](https://github.com/m-labs/misoc/blob/master/misoc/targets/kasli.py) and [ARTIQ](https://github.com/m-labs/artiq/tree/master/artiq/gateware/targets) integration. 
+
+- Some Sinara hardware is supported by software/firmware elements that enable tight integration with ARTIQ. For instance, Kali operation with ARTIQ depends on [Migen](https://github.com/m-labs/migen/tree/master/migen/build/platforms/sinara), [MiSOC](https://github.com/m-labs/misoc/blob/master/misoc/targets/kasli.py) and [ARTIQ](https://github.com/m-labs/artiq/tree/master/artiq/gateware/targets) integrations. 
 
 #### Status labels
 
