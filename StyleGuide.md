@@ -3,7 +3,7 @@ The steps associated with the introduction of a new Sinara hardware project are 
 
 # The Wiki
 
-The Wiki is the main source of documentation for the Sinara ecosystem, explaining what the hardware can do and how it was designed to be used. It is mainly maintained by the community, and needs help keeping it up to date.
+The Wiki is the main source of documentation for the Sinara ecosystem, explaining what the hardware can do and how it was designed to be used. It is mainly maintained by the community, and needs help keeping it up to date. If you add information to the wiki, you are expected to ensure and maintain its correctness. Incorrect or out-of-date information should be removed.
 
 ## Board-level pages
 
