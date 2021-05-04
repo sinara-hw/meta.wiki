@@ -18,19 +18,18 @@ New Sinara hardware progresses through several development steps. Here's an outl
 __WARNING__ Just because Sinara hardware status is Production does not imply that the firmware/software required for stable functionality is available. See Firmware/Software status. 
 
 ## Firmware/Software Status
-The development of software and firmware to support the configuration and operation of Sinara hardware is tightly coupled to hardware development but is considered a logically distinct effort. This is because there may be several software drivers targeting any particular hardware design (eg [Booster](https://github.com/sinara-hw/Booster) has [open and restricted-source](https://github.com/sinara-hw/Booster/wiki) firmware. Therefore, software/firmware development is pursued in a git repositories secondary to the Sinara hardware repository.  Links to the corresponding software/firmware are provided in the hardware project wiki page (eg [Thermostat](https://github.com/sinara-hw/Thermostat/wiki) firmware is [here](https://git.m-labs.hk/m-labs/thermostat)). 
 
-### types of firmware/software support
+The development of software and firmware to support the configuration and operation of Sinara hardware is tightly coupled to hardware development but is considered a logically distinct effort. This is because there may be several software drivers targeting any particular hardware design (eg [Booster](https://github.com/sinara-hw/Booster) has [open and restricted-source](https://github.com/sinara-hw/Booster/wiki) firmware. Software/firmware development is pursued in a git repositories and not in the Sinara hardware repositories.  Links to the corresponding software/firmware are provided in the hardware project wiki page (eg [Thermostat](https://github.com/sinara-hw/Thermostat/wiki) firmware is [here](https://git.m-labs.hk/m-labs/thermostat)). 
+
+### Types of firmware/software support
 
 - Some Sinara hardware requires no firmware or software. 
-
 - Some Sinara hardware designs are stand-alone with respect to ARTIQ. They may require software and firmware for full functionality.   
-
 - Some Sinara hardware has software/firmware elements that enable tight integration with ARTIQ. For instance, as an ARTIQ core device the Kali design requires [Migen](https://github.com/m-labs/migen/tree/master/migen/build/platforms/sinara), [MiSOC](https://github.com/m-labs/misoc/blob/master/misoc/targets/kasli.py) and [ARTIQ](https://github.com/m-labs/artiq/tree/master/artiq/gateware/targets) integration. 
 
-### software/gateware status
+#### Status labels
+
 - __none required__ indicates that there is no software/firmware required nor any Migen, MiSOC or ARTIQ integration
-- __unknown__ indicates that @jbqubit doesn't know the status as of 5/2021
 - __development__ indicates that the software/firmware is under development 
 - __testing__ the software/firmware is available but not yet stable
 - __stable__ indicates that there is a stable release which is suitable for routine laboratory use; still, not every bug may be squashed so take a look at open Issues to better understand the status (eg [M-Labs Thermostat firmware Issues](https://git.m-labs.hk/M-Labs/thermostat/issues))
@@ -38,7 +37,7 @@ The development of software and firmware to support the configuration and operat
 
 |   | Board name    | Board description | HW Status |  Firmware/Software Status  |
 | - | ------------- | ------------      | --------------        | --------------   | 
-| 1 | [Booster](https://github.com/sinara-hw/Booster/wiki) | 8-channel stand-alone RF amplifier |  production | it's complicated |
+| 1 | [Booster](https://github.com/sinara-hw/Booster/wiki) | 8-channel stand-alone RF amplifier |  production | stable |
 | 2 | [Sayma AMC](https://github.com/sinara-hw/Sayma_AMC/wiki) | AMC module with Kintex US FPGA, FMC, RTM and 2 SFPs | production | testing |
 | 3 | [Sayma RTM](https://github.com/sinara-hw/Sayma_RTM/wiki) | RTM module with 8x DAC, 8x ADC, 4 AFE + clock mezzanines| production | testing | 
 | 4 | [Metlino](https://github.com/sinara-hw/Metlino/wiki) | MCH Tongue 3&4 module with 3 SFPs, 2 VHDCI and Kintex US FPGA|  production  |  testing |
@@ -51,14 +50,14 @@ The development of software and firmware to support the configuration and operat
 | 11 | [VHDCI Carrier](https://github.com/sinara-hw/VHDCI_Carrier/wiki) | VHDCI carrier for 8 3U modules | production | stable |
 | 12 | [Sampler (Novo)](https://github.com/sinara-hw/Sampler/wiki) |  3U module with multichannel ADC | production | stable |
 | 13 | [Urukul](https://github.com/sinara-hw/Urukul/wiki) | 3U module with 4x  1 GS/s DDS |   production | stable |
-| 14 |  [Kasli-SOC](https://github.com/sinara-hw/Kasli-SOC/wiki) | ZynQ 7 version of Kasli controller | proto production | Apr 2021 | tests |
+| 14 | [Kasli-SOC](https://github.com/sinara-hw/Kasli-SOC/wiki) | ZynQ 7 version of Kasli controller | proto production | development |
 | 15 | PCB_AMC_SATA | adapter between Sayma AMC and several SATA ports | tested | none required |
-| 16 | PCB_eRTM15_ Baikal | Clock distribution module for uRFB | schematics and layout done, discontinued | -- |
+| 16 | PCB_eRTM15_ Baikal | Clock distribution module for uRFB | schematics and layout done, discontinued |  |
 | 17 | PCB_MCH_ mordovia | simple adapter-spacer that connects Metlino with Tongue 1 MCH | proto, 12/2018 | none required |
 | 18 | [BaseMod](https://github.com/sinara-hw/BaseMod/wiki) | AFE for Sayma RTM |  production | stable |
 | 19 | PCB_mezzanine_ analog_template | AFE template/test board for Sayma RTM | proto delivered | none required |
 | 20 | [MixMod](https://github.com/sinara-hw/MixMod/wiki) | upconversion AFE for Sayma RTM | testing [#169](https://github.com/m-labs/sinara/issues/169), on hold 2/2020 | [planning](https://github.com/sinara-hw/meta/wiki/SaymaAFE#mixmod) |
-| 21 | PCB_mezzanine_ clock | clock module for Sayma RTM | prototype | -- |
+| 21 | PCB_mezzanine_ clock | clock module for Sayma RTM | prototype |  |
 | 22 | PCB_mezzanine_ clock_template | clock module template/test board for Sayma RTM | prototype | none required |
 | 23 | PCB_RTM_ loopback | test module for Sayma AMC GTX characterisation | tested | none required |
 | 24 | [CompactPCISerial _EEM_Adapter ](https://github.com/sinara-hw/CompactPCISerial_EEM_Adapter/wiki) | Compact PCI Serial to EEM adapter. Enables utilisation of existing EEM ecosystem in standard CPCIS chassis | v1.1 proto, May 2021 | none required |
@@ -67,9 +66,9 @@ The development of software and firmware to support the configuration and operat
 | 27 | [SATA-SFP](https://github.com/sinara-hw/SATA_SFP/wiki) | media converter | production | stable |
 | 28 | [Shuttler](https://github.com/sinara-hw/Shuttler/wiki)| FMC card with 16x 125 MSPS 14-bit DAC | prototype, 4/2021 | testing |
 | 29 | [Thermostat](https://github.com/sinara-hw/Thermostat/wiki) | two channel precise TEC temperature controller |  thermal tests 4/2021 | usable but not yet stable  |
-| 30 | [Banker](https://github.com/sinara-hw/Banker/wiki) | 3U module with 128 channel 3.3V/5V digital IO with versatile IO extenders |  proto tested 2/2021 | testing |
-| 31 | [Stabilizer](https://github.com/sinara-hw/Stabilizer/wiki) | 3U  module, 2-channel microcontroller servo with EEM and Ethernet based on STM32 CPU | production | testing  |
-| 32 | [Fastino](https://github.com/sinara-hw/Fastino/wiki) | 3U module with 32-channel, 16bit, 3MS/s per channel DAC card | production | testing |
+| 30 | [Banker](https://github.com/sinara-hw/Banker/wiki) | 3U module with 128 channel 3.3V/5V digital IO with versatile IO extenders |  proto tested 7/2019 | stable |
+| 31 | [Stabilizer](https://github.com/sinara-hw/Stabilizer/wiki) | 3U  module, 2-channel microcontroller servo with EEM and Ethernet based on STM32 CPU | production | stable |
+| 32 | [Fastino](https://github.com/sinara-hw/Fastino/wiki) | 3U module with 32-channel, 16bit, 3MS/s per channel DAC card | production | stable |
 | 33 | [Mirny](https://github.com/sinara-hw/mirny/wiki) | 3U module: 4-channel microwave synthesizer | production | testing |
 | 34 | [Humpback](https://github.com/sinara-hw/Humpback/wiki) | 3U module: General purpose STM32/ESP32/OrangePi/Beaglebone baseboard with FPGA |  proto | development |
 | 35 | [IDC_HD68_Adapter](https://github.com/sinara-hw/IDC_HD68_Adapter/wiki) | IDC to HD68 adaper for Zotino |  production | none required |
@@ -77,12 +76,12 @@ The development of software and firmware to support the configuration and operat
 | 37 | [Clocker](https://github.com/sinara-hw/Clocker/wiki) | Low noise clock distribution module | production | none required |
 | 38 | Kasli CPCIS adapter | Compact PCI Serial 220mm adapter for Kasli | PCB review, 2/2021 | none required |
 | 39 | [Pounder](https://github.com/sinara-hw/Pounder/wiki) |  PDH lock signal generator - Stabilizer mezzanine | production, 4/2021 | testing |
-| 40 | [Zapper](https://github.com/sinara-hw/Zapper/wiki) |  high-voltage PZT driver | v1.0 produced and tested, 5/2021 | testing v1.1 |
+| 40 | [Zapper](https://github.com/sinara-hw/Zapper/wiki) |  high-voltage PZT driver | v1.0 produced and tested, 5/2021 | testing |
 | 41 | [SMA_IDC_Adapter](https://github.com/sinara-hw/SMA_IDC_Adapter/wiki) |  4HP SMA adapter for Zotino & Banker | production | none required  |
 | 42 | [BNC_IDC](https://github.com/sinara-hw/BNC_IDC/wiki) | 8HP Adapter for routing analog potentials / digital signals from Zotino/Banker IDC headers to BNC | production | none required |
 | 43 | [DIO_MCX_16](https://github.com/sinara-hw/DIO_MCX/wiki) | 16 channel 4HP fast DIO | v1.1 production | none required |
-| 44 | [Stabilizer Piezo Driver](https://github.com/sinara-hw/Stabilizer_Piezo_Driver/wiki) | 2 channel HV piezo driver | RnD, 5/2021, schematic review   | unknown |
-| 45 | [Phaser](https://github.com/sinara-hw/Phaser/wiki) | 2 channel 1GSPS AWG/DDS + 2 channel 5MSPS ADC  | v1.1 production, 4/2020 | usable, not yet stable |
+| 44 | [Stabilizer Piezo Driver](https://github.com/sinara-hw/Stabilizer_Piezo_Driver/wiki) | 2 channel HV piezo driver | RnD, 5/2021, schematic review   |  |
+| 45 | [Phaser](https://github.com/sinara-hw/Phaser/wiki) | 2 channel 1GSPS AWG/DDS + 2 channel 5MSPS ADC  | v1.1 production, 4/2020 | stable |
 | 46 | [Fast servo](https://github.com/sinara-hw/Fast_Servo/wiki) | Low latency + FPGA ADC/DAC servo | PCB review, 4/2021 | development |
 | 47 | [Banker_EDGE _2_DSUB](https://github.com/sinara-hw/Banker_EDGE_2_DSUB) | Banker DSUB extension for DIN rail | tested, ready for production  | none required |
 | 48 | [Banker_EDGE _2_BNC](https://github.com/sinara-hw/Banker_EDGE_2_BNC) | Banker 8xBNC extension for DIN rail | tested, ready for production  | none required |
@@ -93,7 +92,7 @@ The development of software and firmware to support the configuration and operat
 | 51 | [Line trigger](https://github.com/sinara-hw/Line_trigger/wiki) | Low jitter line trigger box | proto delivered, 1/2021, testing underway | none required |
 | 52 | [Almazny](https://github.com/sinara-hw/Almazny/wiki) | 12GHz mezzanine for Mirny | proto production, 4/2021, testing underway | development |
 | 53 | [Photodiode Amplifier](https://github.com/sinara-hw/Photodiode_amplifier/wiki) | general purpose photodiode amplifier for AI-ARTIQ | RnD, 3/2021, design review underway | none required |
-| 54 | [HV AMP 8CH](https://github.com/sinara-hw/HV_AMP_8CH/wiki) | +/-200V 1MHz 8 channel amplifier | testing v1.1, 4/2021 | RnD |
+| 54 | [HV AMP 8CH](https://github.com/sinara-hw/HV_AMP_8CH/wiki) | +/-200V 1MHz 8 channel amplifier | testing v1.1, 4/2021 |  |
 | 55 | [DIO MCX 16 Isolated](https://github.com/sinara-hw/DIO_MCX_Isolated) | 16 channel fast DIO with individually isolated MCX IOs | ready for production, 4/2021  | none required |
 | 56 | [AUX PSU ](https://github.com/sinara-hw/AUX_PSU/wiki) | 3-channel programmable low noise supply | ready for production 4/2021 | none required |
 | 57 | [Shuttler Remote AFE](https://github.com/sinara-hw/Shuttler/issues/14) | 16-channel low noise AFE for shuttler | ready for production, 4/2021 | development |
