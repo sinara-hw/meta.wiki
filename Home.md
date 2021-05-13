@@ -117,3 +117,5 @@ Two main CAD tool used for PCB design within Sinara is _Altium Designer_. Altium
 [![Sinara EEM fleet](images/ARTIQ_Sinara_hardware_tiny.jpg)](images/ARTIQ_Sinara_hardware_small.jpg)
 
 [![Sinara EEM crate](images/ARTIQ_Sinara_hardware_crate_tiny.jpg)](images/ARTIQ_Sinara_hardware_crate_small.jpg)
+
+[![Newer Sinara EEM crate](images/ARTIQ_Sinara_hardware_crate2_tiny.jpg)](images/ARTIQ_Sinara_hardware_crate2_small.jpg)
