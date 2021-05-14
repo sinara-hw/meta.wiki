@@ -9,7 +9,7 @@ Shipping information has been moved [below.](Team#Shipping)
 
   email addresses: {rj,sb} at {m-labs.hk,quartiq.de}
 
-## [NIST Boulder](/nist-ionstorage)
+## [NIST Boulder](https://www.nist.gov/pml/time-and-frequency-division/ion-storage)
 - Daniel Slichter, physicist, daniel.slichter ((at)) nist.gov, [dhslichter](/dhslichter)
 
 ## UMD
