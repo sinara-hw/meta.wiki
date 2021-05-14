@@ -1,7 +1,7 @@
 [Home](Home)  
 [Team](Team)  
-[Project status](Status)  
-[Purchasing hardware](Purchasing)  
+[Project Status](Status)  
+[Purchasing Hardware](Purchasing)  
 [Style Guide](StyleGuide)
 
 ## Eurocard Extension Modules (EEMs)
