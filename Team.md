@@ -1,14 +1,4 @@
-# Shipping
-
-When shipping electronics across international borders the following may result in fewer customs/shipping exceptions. Include a waybill even if components are of no commercial value or are being exchanged as part of a collaboration. 
-
-- For each item in box list the following. 
-    - part number
-    - serial number (if available)
-    - manufacturer name, city, country
-    - description of part -- do not mention lasers or quantum
-    - description of end us of part  -- do not mention lasers or quantum
-    - comment on potential hazards of part 
+Shipping information has been moved [below.](Team#Shipping)
 
 # Team
 
@@ -20,7 +10,7 @@ When shipping electronics across international borders the following may result 
   email addresses: {rj,sb} at {m-labs.hk,quartiq.de}
 
 ## [NIST Boulder](/nist-ionstorage)
-- Daniel Slichter, physicist, dhs ((at)) nist.gov, [dhslichter](/dhslichter)
+- Daniel Slichter, physicist, daniel.slichter ((at)) nist.gov, [dhslichter](/dhslichter)
 
 ## UMD
 
@@ -29,6 +19,68 @@ When shipping electronics across international borders the following may result 
 - Drew Risinger, drisingr ((at)) terpmail.umd.edu [drewrisinger](/drewrisinger)
 
 XX = umd.edu
+
+## Warsaw WUT
+- Grzegorz Kasprowicz, team lead, kasprowg ((at)) gmail.com,  [gkasprow](/gkasprow)
+- Samer BouHabib, analog/RF lead, samerbouhabib ((at)) gmail.com, [sbouhabib](/sbouhabib) 
+- Michał Gąska, project graduate student, michalgaska2 ((at)) gmail.com, [michallgaska](/michallgaska) 
+- Jakub Jarosinski, embedded programming
+- Tomasz Przywózki, schematics & PCB design
+- Paweł Kulik, [marmeladapk](/marmeladapk) 
+- Mikołaj Sowiński, engineer [kaolpr](/kaolpr) 
+- Piotr Zdunek, engineer  [zdun8](/zdun8) 
+- <s>Wojciech Zabolotny, FPGA lead, wzab01 ((at)) gmail.com, wzab </s>
+
+## Warsaw Creotech
+- Marek Gumiński, FPGA specialist, Marek.Guminski@XX, [mguminski](/mguminski)
+- Mariusz Mróz, Procurement leader, Mariusz.Mroz@XX, [mmroz88](/mmroz88)
+- Krzysztof Macias, Testbench & MTCA specialist, Krzysztof.Macias@XX, [km-cti](/km-cti)
+- ~~Mikołaj Sowiński, engineer~~
+- Paweł Kulik, pawel.kulik@XX, [marmeladapk](/marmeladapk) 
+- Anna Kaminska, anna.kaminska@XX, [akaminska](/akaminska)
+
+XX = creotech.pl
+
+## Warsaw Technosystem
+
+- Wojciech Niedźwiedź, CEO, wniedzwiedz ((at)) technosystem.com.pl
+- Paweł Kozakiewicz, sales manager, [pkozakiewicz](/pkozakiewicz), pkozakiewicz ((at)) technosystem.com.pl
+- Marcin Kiepiela, engineer [mkiepiela](/mkiepiela), mkiepiela ((at)) technosystem.com.pl
+- Maciej Przybysz, engineer [maciejprzybysz](/maciejprzybysz), mprzybysz ((at)) technosystem.com.pl
+- Mikołaj Sowiński, engineer [kaolpr](/kaolpr) msowinski ((at)) technosystem.com.pl
+
+## [Oxford](/oxfordiontrapgroup)
+- Chris Ballance, physicist, [cjbe](/cjbe)
+- Weida Zhang, electrical engineer, weida.zhang ((at)) eng.ox.ac.uk, [WeiDaZhang](/WeiDaZhang)
+- David Nadlinger, physicist, [dnadlinger](/dnadlinger)
+
+## [Oxford Ionics](oxionics.com)
+- Tom Harty, physicist, [hartytp](/hartytp)
+
+## Uni Hannover/PTB
+- Christian Ospelkaus, team leader, [chanlists](/chanlists)
+
+## Duke
+- Ken Brown, PI, ken.brown ((at)) duke.edu
+
+## [Oregon](/OregonIons)
+- David Allcock, PI, dallcock ((at)) uoregon.edu, [dtcallcock](/dtcallcock)
+
+## ColdQuanta, UK
+- Tim Ballance, physicist, timothy.ballance ((at)) coldquanta.co.uk, [tballance](/tballance)
+
+# Shipping
+
+When shipping electronics across international borders the following may result in fewer customs/shipping exceptions. Include a waybill even if components are of no commercial value or are being exchanged as part of a collaboration.  Detailed shipping addresses for some relevant teams are given below.  
+
+- For each item in box list the following. 
+    - part number
+    - serial number (if available)
+    - manufacturer name, city, country
+    - description of part -- do not mention lasers or quantum
+    - description of end us of part  -- do not mention lasers or quantum
+    - comment on potential hazards of part 
+
 
 ### Shipping to UMD
 Ship via UPS or FedEx (do not use DHL, the United States Postal Service or other carriers) to
@@ -54,26 +106,6 @@ For packages from overseas to USA please also include the following in the waybi
 > - purpose: The PCBs are designed to control laboratory equipment. 
 > - hazards: none
 
-
-## Warsaw WUT
-- Grzegorz Kasprowicz, team lead, kasprowg ((at)) gmail.com,  [gkasprow](/gkasprow)
-- Samer BouHabib, analog/RF lead, samerbouhabib ((at)) gmail.com, [sbouhabib](/sbouhabib) 
-- Michał Gąska, project graduate student, michalgaska2 ((at)) gmail.com, [michallgaska](/michallgaska) 
-- Jakub Jarosinski, embedded programming
-- Tomasz Przywózki, schematics & PCB design
-- Paweł Kulik, [marmeladapk](/marmeladapk) 
-- Mikołaj Sowiński, engineer [kaolpr](/kaolpr) 
-- Piotr Zdunek, engineer  [zdun8](/zdun8) 
-- <s>Wojciech Zabolotny, FPGA lead, wzab01 ((at)) gmail.com, wzab </s>
-
-## Warsaw Creotech
-- Marek Gumiński, FPGA specialist, Marek.Guminski@XX, [mguminski](/mguminski)
-- Mariusz Mróz, Procurement leader, Mariusz.Mroz@XX, [mmroz88](/mmroz88)
-- Krzysztof Macias, Testbench & MTCA specialist, Krzysztof.Macias@XX, [km-cti](/km-cti)
-- ~~Mikołaj Sowiński, engineer~~
-- Paweł Kulik, pawel.kulik@XX, [marmeladapk](/marmeladapk) 
-- Anna Kaminska, anna.kaminska@XX, [akaminska](/akaminska)
-
 ### Shipping to Creotech
 ```
 CREOTECH Instruments S.A. Gen. L. 
@@ -81,16 +113,6 @@ Okulickiego 7/9
 05-500 Piaseczno
 Poland
 ```
-
-XX = creotech.pl
-
-## Warsaw Technosystem
-
-- Wojciech Niedźwiedź, CEO, wniedzwiedz ((at)) technosystem.com.pl
-- Paweł Kozakiewicz, sales manager, [pkozakiewicz](/pkozakiewicz), pkozakiewicz ((at)) technosystem.com.pl
-- Marcin Kiepiela, engineer [mkiepiela](/mkiepiela), mkiepiela ((at)) technosystem.com.pl
-- Maciej Przybysz, engineer [maciejprzybysz](/maciejprzybysz), mprzybysz ((at)) technosystem.com.pl
-- Mikołaj Sowiński, engineer [kaolpr](/kaolpr) msowinski ((at)) technosystem.com.pl
 
 ### Shipping to Technosystem
 Use DHL, TNT, Fedex with tracking number, to:
@@ -101,11 +123,6 @@ Słoneczna 125
 Poland
 ```
 
-## [Oxford](/oxfordiontrapgroup)
-- Chris Ballance, physicist, [cjbe](/cjbe)
-- Weida Zhang, electrical engineer, weida.zhang ((at)) eng.ox.ac.uk, [WeiDaZhang](/WeiDaZhang)
-- David Nadlinger, physicist, [dnadlinger](/dnadlinger)
-
 ### Shipping to Oxford
 ```
 Clarendon Laboratory, Stores (rear)
@@ -114,18 +131,3 @@ Oxford
 OX1 3PU
 UK
 ```
-
-## [Oxford Ionics](oxionics.com)
-- Tom Harty, physicist, [hartytp](/hartytp)
-
-## Uni Hannover/PTB
-- Christian Ospelkaus, team leader, [chanlists](/chanlists)
-
-## Duke
-- Ken Brown, PI, ken.brown ((at)) duke.edu
-
-## [Oregon](/OregonIons)
-- David Allcock, PI, dallcock ((at)) uoregon.edu, [dtcallcock](/dtcallcock)
-
-## ColdQuanta, UK
-- Tim Ballance, physicist, timothy.ballance ((at)) coldquanta.co.uk, [tballance](/tballance)
