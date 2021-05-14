@@ -2,11 +2,12 @@ Anyone is free to build their own copies of Sinara hardware based on schematics 
 
 # Production boards 
 
-Buying the bare boards requires procurement, assembly, and testing of hardware (including enclosure and accessories) and willingness to understand, configure, and build ARTIQ (compile FPGA bitstreams and firmware specific to your configuration, flash the boards, maintain configurations, etc.).
+The commercial suppliers of Sinara boards and accessories are:
+
+- [m-labs.hk](http://m-labs.hk). Buying the bare boards requires procurement, assembly, and testing of hardware (including enclosure and accessories) and willingness to understand, configure and build ARTIQ (compile FPGA bitstreams and firmware specific to your configuration, flash the boards, maintain configurations, etc.).
 If you want a turnkey system and more than community support, you should contact sales at [m-labs.hk](http://m-labs.hk) (primarily outside Europe) or sales at [quartiq.de](https://quartiq.de) (primarily within Europe) to get a quote. This will include a completely assembled and tested chassis containing your boards of choice, accessories, programmable components (e.g. Kasli FPGA) pre-flashed and ready to go, and one year of binary gateware/firmware upgrades. Payment by bank transfer, credit card, or bitcoin.
 
-The commercial suppliers of Sinara boards and accessories are:
 
 - [technosystem.pl](http://technosystem.pl/en/), who accepts PayPal or purchase orders. Email Wojciech Niedźwiedź (wniedzwiedz at technosystem.com.pl), copying in Grzegorz Kasprowicz (kasprowg  at  gmail.com) to get a quote. Lead time depends on board type, some are kept on stock, some are produced in batches on request.
 
-- [Creotech Instruments SA](http://creotech.pl/en/home/). The lead time is usually a few days. **Creotech offers also turn-key solutions**. Email Anna Kamińska (anna.kaminska at creotech.pl) copying in Grzegorz Kasprowicz (kasprowg  at  gmail.com) to get a quote. (Update May 2021: Creotech has a stock of most Sinara boards)
+- [Creotech Instruments SA](http://creotech.pl/en/home/). Creotech is a space company. All Sinare HW is produced in the same premises as satellites. Creotech keeps a stock of most Sinara boards The lead time is usually a few days. **Creotech offers also turn-key solutions**. Email Anna Kamińska (anna.kaminska at creotech.pl) copying in Grzegorz Kasprowicz (kasprowg  at  gmail.com) to get a quote.  
