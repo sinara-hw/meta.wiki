@@ -54,7 +54,7 @@ XX = creotech.pl
 - Weida Zhang, electrical engineer, weida.zhang ((at)) eng.ox.ac.uk, [WeiDaZhang](/WeiDaZhang)
 - David Nadlinger, physicist, [dnadlinger](/dnadlinger)
 
-## [Oxford Ionics](oxionics.com)
+## [Oxford Ionics](https://www.oxionics.com)
 - Tom Harty, physicist, [hartytp](/hartytp)
 
 ## Uni Hannover/PTB
