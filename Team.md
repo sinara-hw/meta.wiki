@@ -49,13 +49,14 @@ XX = creotech.pl
 - Maciej Przybysz, engineer [maciejprzybysz](/maciejprzybysz), mprzybysz ((at)) technosystem.com.pl
 - Mikołaj Sowiński, engineer [kaolpr](/kaolpr) msowinski ((at)) technosystem.com.pl
 
-## [Oxford](/oxfordiontrapgroup)
-- Chris Ballance, physicist, [cjbe](/cjbe)
-- Weida Zhang, electrical engineer, weida.zhang ((at)) eng.ox.ac.uk, [WeiDaZhang](/WeiDaZhang)
+## [University of Oxford](/oxfordiontrapgroup)
+- Chris Ballance, PI, [cjbe](/cjbe)
+- Weida Zhang, electrical engineer, weida.zhang ((at)) physics.ox.ac.uk, [WeiDaZhang](/WeiDaZhang)
 - David Nadlinger, physicist, [dnadlinger](/dnadlinger)
 
 ## [Oxford Ionics](https://www.oxionics.com)
 - Tom Harty, physicist, [hartytp](/hartytp)
+- Chris Ballance, physicist, [cjbe](/cjbe)
 
 ## Uni Hannover/PTB
 - Christian Ospelkaus, team leader, [chanlists](/chanlists)
