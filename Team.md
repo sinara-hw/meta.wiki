@@ -81,6 +81,13 @@ When shipping electronics across international borders the following may result 
     - description of end us of part  -- do not mention lasers or quantum
     - comment on potential hazards of part 
 
+#### Sayma_AMC example
+> - part number: Sayma_AMCv1.0
+> - serial number: 392477_08
+> - manufacturer: Technosystems, Warsaw, Poland
+> - description: Printed circuit boards (PCB) for digital electronics. 
+> - purpose: The PCBs are designed to control laboratory equipment. 
+> - hazards: none
 
 ### Shipping to UMD
 Ship via UPS or FedEx (do not use DHL, the United States Postal Service or other carriers) to
@@ -97,14 +104,6 @@ If billing the University include an envelope inside box with the following:
 
 For packages from overseas to USA please also include the following in the waybill:
 - Federal Tax Identification Number (TIN) for University of Maryland College Park: 52-6002033
-
-#### Sayma_AMC example
-> - part number: Sayma_AMCv1.0
-> - serial number: 392477_08
-> - manufacturer: Technosystems, Warsaw, Poland
-> - description: Printed circuit boards (PCB) for digital electronics. 
-> - purpose: The PCBs are designed to control laboratory equipment. 
-> - hazards: none
 
 ### Shipping to Creotech
 ```
