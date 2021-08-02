@@ -4,7 +4,7 @@ Anyone is free to build their own copies of Sinara hardware based on schematics 
 
 The commercial suppliers of Sinara boards and accessories are:
 
-- [m-labs.hk](http://m-labs.hk). If you want a turnkey system and more than community support, you should contact sales at [m-labs.hk](http://m-labs.hk) (primarily outside Europe) or sales at [quartiq.de](https://quartiq.de) (primarily within Europe) to get a quote. This will include a completely assembled and tested chassis containing your boards of choice, accessories, programmable components (e.g. Kasli FPGA) pre-flashed and ready to go, and one year of binary gateware/firmware upgrades. Payment by bank transfer, credit card, or bitcoin.
+- [m-labs.hk](http://m-labs.hk) and [QUARTIQ](mailto:sales@quartiq.de). If you want a turnkey system and more than community support, you should contact sales at [m-labs.hk](http://m-labs.hk) (primarily outside Europe) or sales at [quartiq.de](https://quartiq.de) (primarily within Europe) to get a quote. This will include a completely assembled and tested chassis containing your boards of choice, accessories, programmable components (e.g. Kasli FPGA) pre-flashed and ready to go, and one year of binary gateware/firmware upgrades. Payment by bank transfer, credit card, or bitcoin.
 Buying the bare boards requires procurement, assembly, and testing of hardware (including enclosure and accessories) and willingness to understand, configure and build ARTIQ (compile FPGA bitstreams and firmware specific to your configuration, flash the boards, maintain configurations, etc.).
 
 
