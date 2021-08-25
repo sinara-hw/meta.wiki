@@ -101,5 +101,5 @@ The development of software and firmware to support the configuration and operat
 | 59 | [Digital Photodiode](https://github.com/sinara-hw/DiPho/wiki) | Digital versatile photodiode | RnD, 11/2021 | development |
 | 60 | [SiLPA ](https://github.com/sinara-hw/SiLPA/wiki) | Simple RF ampifier | RnD, 11/2021 | development |
 | 61 | [SiLPA HL](https://github.com/sinara-hw/SiLPA/wiki) | Simple RF ampifier | RnD, 12/2021 | development |
-| 62 | [EEM FMC Carrier](low cost EEM FMC HPC carrier) | PCB RnD, 12/2021 | development |
+| 62 | [EEM FMC Carrier](https://github.com/sinara-hw/EEM_FMC_Carrier/wiki) | low cost EEM FMC HPC carrier | PCB RnD, 12/2021 | development |
 | 63 | [Stamper](https://github.com/elhep/FMC_ADC100M_10B_TDC_16cha/wiki) | 16-channel TDC with ADC | v1.0 delivered, v1.1 in production | testing |
