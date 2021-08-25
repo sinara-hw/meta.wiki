@@ -61,27 +61,27 @@ The development of software and firmware to support the configuration and operat
 | 21 | PCB_mezzanine_ clock | clock module for Sayma RTM | prototype |  |
 | 22 | PCB_mezzanine_ clock_template | clock module template/test board for Sayma RTM | prototype | none required |
 | 23 | PCB_RTM_ loopback | test module for Sayma AMC GTX characterisation | tested | none required |
-| 24 | [CompactPCISerial _EEM_Adapter ](https://github.com/sinara-hw/CompactPCISerial_EEM_Adapter/wiki) | Compact PCI Serial to EEM adapter. Enables utilisation of existing EEM ecosystem in standard CPCIS chassis | v1.1 proto, May 2021 | none required |
+| 24 | [CompactPCISerial _EEM_Adapter ](https://github.com/sinara-hw/CompactPCISerial_EEM_Adapter/wiki) | Compact PCI Serial to EEM adapter. Enables utilisation of existing EEM ecosystem in standard CPCIS chassis | v1.1 proto, 11/2021 | none required |
 | 25 | PCB_RTM_SATA | SATA breakout module for Sayma AMC | proto | none required  |
 | 26 | [Grabber](https://github.com/sinara-hw/Grabber/wiki)| 3U module with Camera Link | production | stable |
 | 27 | [SATA-SFP](https://github.com/sinara-hw/SATA_SFP/wiki) | media converter | production | stable |
-| 28 | [Shuttler](https://github.com/sinara-hw/Shuttler/wiki)| FMC card with 16x 125 MSPS 14-bit DAC | prototype, 4/2021 | testing |
-| 29 | [Thermostat](https://github.com/sinara-hw/Thermostat/wiki) | two channel precise TEC temperature controller |  thermal tests 4/2021 | usable but not yet stable  |
+| 28 | [Shuttler](https://github.com/sinara-hw/Shuttler/wiki)| FMC card with 16x 125 MSPS 14-bit DAC | prototype, 10/2021 | testing |
+| 29 | [Thermostat](https://github.com/sinara-hw/Thermostat/wiki) | two channel precise TEC temperature controller |  production | usable but not yet stable  |
 | 30 | [Banker](https://github.com/sinara-hw/Banker/wiki) | 3U module with 128 channel 3.3V/5V digital IO with versatile IO extenders |  proto tested 7/2019 | stable |
 | 31 | [Stabilizer](https://github.com/sinara-hw/Stabilizer/wiki) | 3U  module, 2-channel microcontroller servo with EEM and Ethernet based on STM32 CPU | production | stable |
 | 32 | [Fastino](https://github.com/sinara-hw/Fastino/wiki) | 3U module with 32-channel, 16bit, 3MS/s per channel DAC card | production | stable |
 | 33 | [Mirny](https://github.com/sinara-hw/mirny/wiki) | 3U module: 4-channel microwave synthesizer | production | testing |
 | 34 | [Humpback](https://github.com/sinara-hw/Humpback/wiki) | 3U module: General purpose STM32/ESP32/OrangePi/Beaglebone baseboard with FPGA |  proto | development |
 | 35 | [IDC_HD68_Adapter](https://github.com/sinara-hw/IDC_HD68_Adapter/wiki) | IDC to HD68 adaper for Zotino |  production | none required |
-| 36 | [RSOC-AMC](https://github.com/sinara-hw/RFSOC-AMC/wiki) | AMC module with octal 4GS/s ADC + 6GS/s DAC | R&D 2/2021, schematic review | development |
+| 36 | [RSOC-AMC](https://github.com/sinara-hw/RFSOC-AMC/wiki) | AMC module with octal 4GS/s ADC + 6GS/s DAC | R&D 10/2021, PCB review | development |
 | 37 | [Clocker](https://github.com/sinara-hw/Clocker/wiki) | Low noise clock distribution module | production | none required |
 | 38 | Kasli CPCIS adapter | Compact PCI Serial 220mm adapter for Kasli | PCB review, 2/2021 | none required |
-| 39 | [Pounder](https://github.com/sinara-hw/Pounder/wiki) |  PDH lock signal generator - Stabilizer mezzanine | production, 4/2021 | testing |
-| 40 | [Zapper](https://github.com/sinara-hw/Zapper/wiki) |  high-voltage PZT driver | v1.0 produced and tested, 5/2021 | testing |
+| 39 | [Pounder](https://github.com/sinara-hw/Pounder/wiki) |  PDH lock signal generator - Stabilizer mezzanine | production | testing |
+| 40 | [Zapper](https://github.com/sinara-hw/Zapper/wiki) |  high-voltage PZT driver | v1.0 produced and tested | testing |
 | 41 | [SMA_IDC_Adapter](https://github.com/sinara-hw/SMA_IDC_Adapter/wiki) |  4HP SMA adapter for Zotino & Banker | production | none required  |
 | 42 | [BNC_IDC](https://github.com/sinara-hw/BNC_IDC/wiki) | 8HP Adapter for routing analog potentials / digital signals from Zotino/Banker IDC headers to BNC | production | none required |
 | 43 | [DIO_MCX_16](https://github.com/sinara-hw/DIO_MCX/wiki) | 16 channel 4HP fast DIO | v1.1 production | none required |
-| 44 | [Stabilizer Piezo Driver](https://github.com/sinara-hw/Stabilizer_Piezo_Driver/wiki) | 2 channel HV piezo driver | RnD, 5/2021, schematic review   |  |
+| 44 | [Stabilizer Piezo Driver](https://github.com/sinara-hw/Stabilizer_Piezo_Driver/wiki) | 2 channel HV piezo driver | Prototype 9/2021   | none required |
 | 45 | [Phaser](https://github.com/sinara-hw/Phaser/wiki) | 2 channel 1GSPS AWG/DDS + 2 channel 5MSPS ADC  | v1.1 production, 4/2020 | stable |
 | 46 | [Fast servo](https://github.com/sinara-hw/Fast_Servo/wiki) | Low latency + FPGA ADC/DAC servo | PCB review, 4/2021 | development |
 | 47 | [Banker_EDGE _2_DSUB](https://github.com/sinara-hw/Banker_EDGE_2_DSUB) | Banker DSUB extension for DIN rail | tested, ready for production  | none required |
@@ -90,12 +90,16 @@ The development of software and firmware to support the configuration and operat
 | 48 | [Banker _VHDCI_2_EDGE](https://github.com/sinara-hw/Banker_VHDCI_2_EDGE) | Banker VHDCI to DIN extension baseboard | tested, ready for production  | none required |
 | 49 | [Banker _VHDCI_2_EDGE_Buffered](https://github.com/sinara-hw/Banker_VHDCI_2_EDGE_Buffered) | Banker VHDCI to DIN buffered extension baseboard | tested, ready for production  | none required |
 | 50 | [Driver](https://github.com/sinara-hw/Driver/wiki) | Low noise current source for laser diodes | RnD, 2/2022 | development |
-| 51 | [Line trigger](https://github.com/sinara-hw/Line_trigger/wiki) | Low jitter line trigger box | proto delivered, 1/2021, testing underway | none required |
-| 52 | [Almazny](https://github.com/sinara-hw/Almazny/wiki) | 12GHz mezzanine for Mirny | proto production, 4/2021, testing underway | development |
-| 53 | [Photodiode Amplifier](https://github.com/sinara-hw/Photodiode_amplifier/wiki) | general purpose photodiode amplifier for AI-ARTIQ | RnD, 3/2021, design review underway | none required |
-| 54 | [HV AMP 8CH](https://github.com/sinara-hw/HV_AMP_8CH/wiki) | +/-200V 1MHz 8 channel amplifier | testing v1.1, 4/2021 |  |
+| 51 | [Line trigger](https://github.com/sinara-hw/Line_trigger/wiki) | Low jitter line trigger box | proto delivered, testing underway | none required |
+| 52 | [Almazny](https://github.com/sinara-hw/Almazny/wiki) | 12GHz mezzanine for Mirny | proto produced, testing underway | development |
+| 53 | [Photodiode Amplifier](https://github.com/sinara-hw/Photodiode_amplifier/wiki) | general purpose photodiode amplifier for AI-ARTIQ | RnD, 3/2022, design review underway | none required |
+| 54 | [HV AMP 8CH](https://github.com/sinara-hw/HV_AMP_8CH/wiki) | +/-200V 1MHz 8 channel amplifier | testing v1.1 |  testing |
 | 55 | [DIO MCX 16 Isolated](https://github.com/sinara-hw/DIO_MCX_Isolated) | 16 channel fast DIO with individually isolated MCX IOs | ready for production, 4/2021  | none required |
 | 56 | [AUX PSU ](https://github.com/sinara-hw/AUX_PSU/wiki) | 3-channel programmable low noise supply | ready for production 4/2021 | none required |
 | 57 | [Shuttler Remote AFE](https://github.com/sinara-hw/Shuttler/issues/14) | 16-channel low noise AFE for shuttler | ready for production, 4/2021 | development |
 | 58 | [AC power module](https://github.com/sinara-hw/EEM_PWR_MOD_AC/wiki) | 400W EEM power module | prototype testing, 4/2021 | none required |
-| 59 | [Digital Photodiode](https://github.com/sinara-hw/DiPho/wiki) | Digital versatile photodiode | RnD, 4/2021 | development |
+| 59 | [Digital Photodiode](https://github.com/sinara-hw/DiPho/wiki) | Digital versatile photodiode | RnD, 11/2021 | development |
+| 60 | [SiLPA ](https://github.com/sinara-hw/SiLPA/wiki) | Simple RF ampifier | RnD, 11/2021 | development |
+| 61 | [SiLPA HL](https://github.com/sinara-hw/SiLPA/wiki) | Simple RF ampifier | RnD, 12/2021 | development |
+| 62 | [EEM FMC Carrier](low cost EEM FMC HPC carrier) | PCB RnD, 12/2021 | development |
+| 63 | [Stamper](https://github.com/elhep/FMC_ADC100M_10B_TDC_16cha/wiki) | 16-channel TDC with ADC | v1.0 delivered, v1.1 in production | testing |
