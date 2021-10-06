@@ -54,7 +54,7 @@ The development of software and firmware to support the configuration and operat
 | 14 | [Kasli-SOC](https://github.com/sinara-hw/Kasli-SOC/wiki) | ZynQ 7 version of Kasli controller | proto production | development |
 | 15 | PCB_AMC_SATA | adapter between Sayma AMC and several SATA ports | tested | none required |
 | 16 | PCB_eRTM15_ Baikal | Clock distribution module for uRFB | schematics and layout done, discontinued |  |
-| 17 | PCB_MCH_ mordovia | simple adapter-spacer that connects Metlino with Tongue 1 MCH | proto, 12/2018 | none required |
+| 17 | [Mordovia_MCH_CLK](https://github.com/sinara-hw/Mordovia_MCH_CLK/wiki) | Triple clock fanout that provides access to M-LVDS and TELCOM clocks | v1.1 development | none required |
 | 18 | [BaseMod](https://github.com/sinara-hw/BaseMod/wiki) | AFE for Sayma RTM |  production | stable |
 | 19 | PCB_mezzanine_ analog_template | AFE template/test board for Sayma RTM | proto delivered | none required |
 | 20 | [MixMod](https://github.com/sinara-hw/MixMod/wiki) | upconversion AFE for Sayma RTM | testing [#169](https://github.com/m-labs/sinara/issues/169), on hold 2/2020 | [planning](https://github.com/sinara-hw/meta/wiki/SaymaAFE#mixmod) |
@@ -103,3 +103,4 @@ The development of software and firmware to support the configuration and operat
 | 61 | [SiLPA HL](https://github.com/sinara-hw/SiLPA/wiki) | Simple RF ampifier | RnD, 12/2021 | development |
 | 62 | [EEM FMC Carrier](https://github.com/sinara-hw/EEM_FMC_Carrier/wiki) | low cost EEM FMC HPC carrier | PCB RnD, 12/2021 | development |
 | 63 | [Stamper](https://github.com/elhep/FMC_ADC100M_10B_TDC_16cha/wiki) | 16-channel TDC with ADC | v1.0 delivered, v1.1 in production | testing |
+| 64 | [Metlino_Fabric&Timing](https://github.com/sinara-hw/FMC_Metlino_Fabric-Timing) | FMC adapter giving Metlino access to Fabric E and Telecom clocks | RnD | none required |
