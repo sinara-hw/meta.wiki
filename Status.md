@@ -104,3 +104,4 @@ The development of software and firmware to support the configuration and operat
 | 62 | [EEM FMC Carrier](https://github.com/sinara-hw/EEM_FMC_Carrier/wiki) | low cost EEM FMC HPC carrier | PCB RnD, 12/2021 | development |
 | 63 | [Stamper](https://github.com/elhep/FMC_ADC100M_10B_TDC_16cha/wiki) | 16-channel TDC with ADC | v1.0 delivered, v1.1 in production | testing |
 | 64 | [Metlino_Fabric&Timing](https://github.com/sinara-hw/FMC_Metlino_Fabric-Timing) | FMC adapter giving Metlino access to Fabric E and Telecom clocks | RnD | none required |
+| 65 | [HV AMP 32](https://github.com/sinara-hw/HVAMP_32/wiki) | 8-channel booster amplifier for Zotino & Fastino | schematics review | none required |
