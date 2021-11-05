@@ -22,20 +22,27 @@ XX = umd.edu
 
 ## Warsaw WUT
 - Grzegorz Kasprowicz, team lead, kasprowg ((at)) gmail.com,  [gkasprow](/gkasprow)
-- Samer BouHabib, analog/RF lead, samerbouhabib ((at)) gmail.com, [sbouhabib](/sbouhabib) 
 - Michał Gąska, project graduate student, michalgaska2 ((at)) gmail.com, [michallgaska](/michallgaska) 
 - Jakub Jarosinski, embedded programming
 - Tomasz Przywózki, schematics & PCB design
 - Paweł Kulik, [marmeladapk](/marmeladapk) 
 - Mikołaj Sowiński, engineer [kaolpr](/kaolpr) 
-- Piotr Zdunek, engineer  [zdun8](/zdun8) 
-- <s>Wojciech Zabolotny, FPGA lead, wzab01 ((at)) gmail.com, wzab </s>
+- Krzysztof Belewicz, schematics & PCB design, HDL
+- Filip Świtakowski, schematics & PCB design, [filipswit](/filipswit) 
+- Michał Kukleski, HDL, MiGen
+- Stanisław Hanasz, RF expert
+- Jakub Gajewski, mechanics
+- Jakub Matyas, HDL, MiGen
+- Andrzej Wojeński, HDL expert
+- Andrzej Wojciechowski, HDL, MiGen, ASIC design
+- Dorota Nowicka, ARTIQ, physicist
+
+
 
 ## Warsaw Creotech
 - Marek Gumiński, FPGA specialist, Marek.Guminski@XX, [mguminski](/mguminski)
 - Mariusz Mróz, Procurement leader, Mariusz.Mroz@XX, [mmroz88](/mmroz88)
 - Krzysztof Macias, Testbench & MTCA specialist, Krzysztof.Macias@XX, [km-cti](/km-cti)
-- ~~Mikołaj Sowiński, engineer~~
 - Paweł Kulik, pawel.kulik@XX, [marmeladapk](/marmeladapk) 
 - Anna Kaminska, anna.kaminska@XX, [akaminska](/akaminska)
 
