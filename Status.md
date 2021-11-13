@@ -108,3 +108,4 @@ The development of software and firmware to support the configuration and operat
 | 66 | [ Waver FMC ](https://github.com/sinara-hw/Waver_FMC/wiki) | 4-channel DC-coupled 10Vpp 1.5GS/s Arbitrary Waveform Generator | schematics RnD | RnD |
 | 67 | [ ZHL simple RF Amplifier ](https://github.com/sinara-hw/ZHL_RF_AMP_3U/wiki) | simple, 3U size MiniCircuit ZHL amplifier | prototype production | none required |
 | 68 | [ IDC MCX adapter ](https://github.com/sinara-hw/IDC_MCX_Adapter/wiki) | 32-channel IDC to MCX adapter / Zotino/Fastino mezzanine | RnD | none required |
+| 69 | [ FMC-DIO-32LVDS ](https://ohwr.org/project/fmc-dio-32chlvdsa/wikis/home) | Universal 32-channel bi-directional LVDS card | production | stable |
