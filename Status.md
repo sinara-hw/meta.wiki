@@ -73,7 +73,7 @@ The development of software and firmware to support the configuration and operat
 | 33 | [Mirny](https://github.com/sinara-hw/mirny/wiki) | 3U module: 4-channel microwave synthesizer | production | testing |
 | 34 | [Humpback](https://github.com/sinara-hw/Humpback/wiki) | 3U module: General purpose STM32/ESP32/OrangePi/Beaglebone baseboard with FPGA |  proto | development |
 | 35 | [IDC_HD68_Adapter](https://github.com/sinara-hw/IDC_HD68_Adapter/wiki) | IDC to HD68 adaper for Zotino |  production | none required |
-| 36 | [RSOC-AMC](https://github.com/sinara-hw/RFSOC-AMC/wiki) | AMC module with octal 4GS/s ADC + 6GS/s DAC | R&D 10/2021, PCB review | development |
+| 36 | [RSOC-AMC](https://github.com/sinara-hw/RFSOC-AMC/wiki) | AMC module with octal 4GS/s ADC + 6GS/s DAC |  PCB review | development |
 | 37 | [Clocker](https://github.com/sinara-hw/Clocker/wiki) | Low noise clock distribution module | production | none required |
 | 38 | Kasli CPCIS adapter | Compact PCI Serial 220mm adapter for Kasli | PCB review, 2/2021 | none required |
 | 39 | [Pounder](https://github.com/sinara-hw/Pounder/wiki) |  PDH lock signal generator - Stabilizer mezzanine | production | testing |
@@ -96,7 +96,7 @@ The development of software and firmware to support the configuration and operat
 | 54 | [HV AMP 8CH](https://github.com/sinara-hw/HV_AMP_8CH/wiki) | +/-200V 1MHz 8 channel amplifier | testing v1.1 |  testing |
 | 55 | [DIO MCX 16 Isolated](https://github.com/sinara-hw/DIO_MCX_Isolated) | 16 channel fast DIO with individually isolated MCX IOs | ready for production, 4/2022  | none required |
 | 56 | [AUX PSU ](https://github.com/sinara-hw/AUX_PSU/wiki) | 3-channel programmable low noise supply | prototype tests | none required |
-| 57 | [Shuttler Remote AFE](https://github.com/sinara-hw/Shuttler/issues/14) | 16-channel low noise AFE for shuttler | production | development |
+| 57 | [Shuttler Remote AFE](https://github.com/sinara-hw/Shuttler/issues/14) | 16-channel low noise AFE for shuttler | proto production | development |
 | 58 | [AC power module](https://github.com/sinara-hw/EEM_PWR_MOD_AC/wiki) | 400W EEM power module | prototype testing | none required |
 | 59 | [Digital Photodiode](https://github.com/sinara-hw/DiPho/wiki) | Digital versatile photodiode | review | development |
 | 60 | [SiLPA ](https://github.com/sinara-hw/SiLPA/wiki) | Simple RF ampifier | RnD, 3/2022 | development |
