@@ -51,7 +51,7 @@ The development of software and firmware to support the configuration and operat
 | 11 | [VHDCI Carrier](https://github.com/sinara-hw/VHDCI_Carrier/wiki) | VHDCI carrier for 8 3U modules | production | stable |
 | 12 | [Sampler (Novo)](https://github.com/sinara-hw/Sampler/wiki) |  3U module with multichannel ADC | production | stable |
 | 13 | [Urukul](https://github.com/sinara-hw/Urukul/wiki) | 3U module with 4x  1 GS/s DDS |   production | stable |
-| 14 | [Kasli-SOC](https://github.com/sinara-hw/Kasli-SOC/wiki) | ZynQ 7 version of Kasli controller | proto production | development |
+| 14 | [Kasli-SOC](https://github.com/sinara-hw/Kasli-SOC/wiki) | ZynQ 7 version of Kasli controller | production | testing |
 | 15 | PCB_AMC_SATA | adapter between Sayma AMC and several SATA ports | tested | none required |
 | 16 | PCB_eRTM15_ Baikal | Clock distribution module for uRFB | schematics and layout done, discontinued |  |
 | 17 | [Mordovia_MCH_CLK](https://github.com/sinara-hw/Mordovia_MCH_CLK/wiki) | Triple clock fanout that provides access to M-LVDS and TELCOM clocks | v1.1 development | none required |
