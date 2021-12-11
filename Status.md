@@ -110,3 +110,4 @@ The development of software and firmware to support the configuration and operat
 | 68 | [ IDC MCX adapter ](https://github.com/sinara-hw/IDC_MCX_Adapter/wiki) | 32-channel IDC to MCX adapter / Zotino/Fastino mezzanine | RnD | none required |
 | 69 | [ FMC-DIO-32LVDS ](https://ohwr.org/project/fmc-dio-32chlvdsa/wikis/home) | Universal 32-channel bi-directional LVDS card | production | stable |
 | 70 | [Booster_HL](https://github.com/sinara-hw/Booster/wiki) | High linearity 8-channel stand-alone RF amplifier |  production | stable |
+| 71 | [RFSOC-SAWG](https://github.com/sinara-hw/RFSOC_SAWG/discussions) | High speed 10GS/s AWG in EEM/DIOT form factor | RFQ | RFQ |
