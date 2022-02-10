@@ -111,3 +111,5 @@ The development of software and firmware to support the configuration and operat
 | 69 | [ FMC-DIO-32LVDS ](https://ohwr.org/project/fmc-dio-32chlvdsa/wikis/home) | Universal 32-channel bi-directional LVDS card | production | stable |
 | 70 | [Booster_HL](https://github.com/sinara-hw/Booster/wiki) | High linearity 8-channel stand-alone RF amplifier |  production | stable |
 | 71 | [RFSOC-SAWG](https://github.com/sinara-hw/RFSOC_SAWG/discussions) | High speed 10GS/s AWG in EEM/DIOT form factor | RFQ | RFQ |
+| 72 | [Floating HV PSU](https://github.com/sinara-hw/PSU_HV_ISOL/wiki) | FLoating (10kV) double HV PSU | RnD | RnD |
+| 73 | [STM System Board](https://github.com/sinara-hw/STM_Sys_Board/wiki) | Low cost STM32 DIOT system board | RnD | RnD |
