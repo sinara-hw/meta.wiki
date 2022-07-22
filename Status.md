@@ -75,7 +75,7 @@ The development of software and firmware to support the configuration and operat
 | 35 | [IDC_HD68_Adapter](https://github.com/sinara-hw/IDC_HD68_Adapter/wiki) | IDC to HD68 adaper for Zotino |  production | none required |
 | 36 | [RSOC-AMC](https://github.com/sinara-hw/RFSOC-AMC/wiki) | AMC module with octal 4GS/s ADC + 6GS/s DAC |  PCB production | development |
 | 37 | [Clocker](https://github.com/sinara-hw/Clocker/wiki) | Low noise clock distribution module | production | none required |
-| 38 | Kasli CPCIS adapter | Compact PCI Serial 220mm adapter for Kasli | PCB review, 9/2022 | none required |
+| 38 | [Kasli CPCIS adapter](https://github.com/sinara-hw/CompactPCISerial_Kasli_Adapter) | Compact PCI Serial 220mm adapter for Kasli | PCB review, 9/2022 | none required |
 | 39 | [Pounder](https://github.com/sinara-hw/Pounder/wiki) |  PDH lock signal generator - Stabilizer mezzanine | production | testing |
 | 40 | [Zapper](https://github.com/sinara-hw/Zapper/wiki) |  high-voltage PZT driver | v1.0 produced and tested | testing |
 | 41 | [SMA_IDC_Adapter](https://github.com/sinara-hw/SMA_IDC_Adapter/wiki) |  4HP SMA adapter for Zotino & Banker | production | none required  |
