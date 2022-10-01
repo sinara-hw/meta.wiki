@@ -96,17 +96,17 @@ The development of software and firmware to support the configuration and operat
 | 54 | [HV AMP 8CH](https://github.com/sinara-hw/HV_AMP_8CH/wiki) | +/-200V 1MHz 8 channel amplifier | production |  testing |
 | 55 | [DIO MCX 16 Isolated](https://github.com/sinara-hw/DIO_MCX_Isolated) | 16 channel fast DIO with individually isolated MCX IOs | ready for production, 9/2022  | none required |
 | 56 | [AUX PSU ](https://github.com/sinara-hw/AUX_PSU/wiki) | 3-channel programmable low noise supply | prototype tests | none required |
-| 57 | [Shuttler Remote AFE](https://github.com/sinara-hw/Shuttler/issues/14) | 16-channel low noise AFE for shuttler | proto debugging| development |
+| 57 | [Shuttler Remote AFE](https://github.com/sinara-hw/Shuttler/wiki) | 16-channel low noise AFE for shuttler | proto debugging| development |
 | 58 | [AC power module](https://github.com/sinara-hw/EEM_PWR_MOD_AC/wiki) | 400W EEM power module | prototype testing | none required |
 | 59 | [Digital Photodiode](https://github.com/sinara-hw/DiPho/wiki) | Digital versatile photodiode | prototype debugging | development |
-| 60 | [SiLPA ](https://github.com/sinara-hw/SiLPA/wiki) | Simple RF ampifier | RnD, 9/2022 | development |
-| 61 | [SiLPA HL](https://github.com/sinara-hw/SiLPA/wiki) | Simple RF ampifier | RnD, 9/2022 | development |
+| 60 | [SiLPA HE](https://github.com/sinara-hw/SiLPA_HE/wiki) | Simple high-efficiency wideband RF ampifier | RnD, 1/2023 | development |
+| 61 | [SiLPA HL](https://github.com/sinara-hw/SiLPA_HL/wiki) | Simple high-liearity wideband RF ampifier | RnD, 9/2022 | proto production |
 | 62 | [EEM FMC Carrier](https://github.com/sinara-hw/EEM_FMC_Carrier/wiki) | low cost EEM FMC HPC carrier | PCB verification | development |
 | 63 | [Stamper](https://github.com/elhep/FMC_ADC100M_10B_TDC_16cha/wiki) | 16-channel TDC with ADC | v1.0 delivered, v1.1 in production | testing |
 | 64 | [Metlino_Fabric&Timing](https://github.com/sinara-hw/FMC_Metlino_Fabric-Timing) | FMC adapter giving Metlino access to Fabric E and Telecom clocks | RnD | none required |
 | 65 | [HV AMP 32](https://github.com/sinara-hw/HVAMP_32/wiki) | 8-channel booster amplifier for Zotino & Fastino | PCB proto production | none required |
 | 66 | [ Waver FMC ](https://github.com/sinara-hw/Waver_FMC/wiki) | 4-channel DC-coupled 10Vpp 1.5GS/s Arbitrary Waveform Generator | PCB review | RnD |
-| 67 | [ ZHL simple RF Amplifier ](https://github.com/sinara-hw/ZHL_RF_AMP_3U/wiki) | simple, 3U size MiniCircuit ZHL amplifier | prototype testing | none required |
+| 67 | [ ZHL simple RF Amplifier ](https://github.com/sinara-hw/ZHL_RF_AMP_3U/wiki) | simple, 3U size MiniCircuit ZHL amplifier | v1.1 production | none required |
 | 68 | [ IDC MCX adapter ](https://github.com/sinara-hw/IDC_MCX_Adapter/wiki) | 32-channel IDC to MCX adapter / Zotino/Fastino mezzanine | PCB finished | none required |
 | 69 | [ FMC-DIO-32LVDS ](https://ohwr.org/project/fmc-dio-32chlvdsa/wikis/home) | Universal 32-channel bi-directional LVDS card | production | stable |
 | 70 | [Booster_HL](https://github.com/sinara-hw/Booster/wiki) | High linearity 8-channel stand-alone RF amplifier |  production | stable |
