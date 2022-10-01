@@ -114,3 +114,4 @@ The development of software and firmware to support the configuration and operat
 | 72 | [Floating HV PSU](https://github.com/sinara-hw/PSU_HV_ISOL/wiki) | FLoating (10kV) double HV PSU | PCB proto production| RnD |
 | 73 | [STM System Board](https://github.com/sinara-hw/STM_Sys_Board/wiki) | Low cost STM32 DIOT system board | PCB proto production | RnD |
 | 74 | [RF modulator](https://github.com/sinara-hw/modulator/wiki) | Versatile DC to 1GHz double modulator | RnD | none required |
+| 75 | [Thermostat EEM](https://github.com/sinara-hw/Thermostat_EEM/wiki) | Thermostat with 4 TEC and 8 sensor channels in EEM form factor | proto testing | RnD |
