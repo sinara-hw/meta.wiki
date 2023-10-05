@@ -44,9 +44,9 @@ uTCA hardware interfaces with the extension modules either directly, using a [VH
 * [IEEE International Conference on Quantum Computing and Engineering (QCE20) Poster](https://github.com/sinara-hw/meta/files/5368750/ARTIQ_Sinara_final_small.pdf)
 * [ A paper about Urukul](http://ijet.pl/index.php/ijet/article/download/10.24425-ijet.2022.139859/937)
 * [ A paper about SAWG ](https://ieeexplore.ieee.org/abstract/document/9605342)
-* [ ECTI 2023 poster about DIOT [(https://github.com/sinara-hw/meta/files/12801670/ECTI_DIOT_RC8.pdf)
+* [ ECTI 2023 poster about DIOT ](https://github.com/sinara-hw/meta/files/12801670/ECTI_DIOT_RC8.pdf)
 * [ Control system for ion Penning traps at the AEgIS experiment at CERN - A paper about ARTIQ&Sinara in anti-matter trap at CERN](https://iopscience.iop.org/article/10.1088/1742-6596/2374/1/012038/meta)
-* []
+
 
 ## MicroTCA hardware
 
