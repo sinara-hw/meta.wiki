@@ -58,16 +58,15 @@ An overview of uTCA in Sinara can be found [here](uTCA), for more detailed infor
 * [Sayma analogue front-end mezzanines](SaymaAFE)
 * [uTCA misc](uTCAMisc): mainly adapters and test harnesses
 
-## Kasli and extensions
+## Kasli and EEM crates
 
 * Information about the Eurocard Extension Module (EEM) standard can be found [here](EEM). Note that EEM was devised by the Sinara project. 
-
 * To provision Sinara hardware (flash) use [kasli-i2c](https://github.com/quartiq/kasli-i2c). 
 * To test systems built from Sinara hardware use [kasli_tester.py](https://github.com/m-labs/artiq/blob/master/artiq/examples/kasli/repository/kasli_tester.py).
 
-### Carriers
-
+### Kasli crate controllers
 * [Kasli](https://github.com/sinara-hw/Kasli/wiki)
+* [Kasli-soc](https://github.com/sinara-hw/Kasli-SOC/wiki)
 * [VHDCI carrier](https://github.com/sinara-hw/VHDCI_Carrier/wiki)
 
 ### Extension modules
