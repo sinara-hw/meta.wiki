@@ -68,6 +68,8 @@ Note that not all PCBs in this section are fully debugged and supported by ARTIQ
 * [Banker](https://github.com/sinara-hw/Banker/wiki): FPGA-based 128x GPIO with adapters
 * [Fastino](https://github.com/sinara-hw/Fastino/wiki): Fast  32-channel DAC
 
+[![Sinara EEM fleet](images/ARTIQ_Sinara_hardware_tiny.jpg)](images/ARTIQ_Sinara_hardware_small.jpg)
+
 ## Sinara support hardware
 
 Other supporting hardware, not requiring real-time control from the ARTIQ master:
@@ -89,8 +91,6 @@ Other supporting hardware, not requiring real-time control from the ARTIQ master
 * Screw terminal to EDGE
 * [CPCIS to EEM adapter](https://github.com/sinara-hw/CompactPCISerial_EEM_Adapter/wiki)
 * [Kasli Backplane to EEM adapter](https://github.com/sinara-hw/Kasli-backplane-adapter/wiki)
-
-[![Sinara EEM fleet](images/ARTIQ_Sinara_hardware_tiny.jpg)](images/ARTIQ_Sinara_hardware_small.jpg)
 
 # Project structure and development
 
