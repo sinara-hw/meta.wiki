@@ -60,10 +60,10 @@ An overview of uTCA in Sinara can be found [here](uTCA), for more detailed infor
 
 ## Kasli and extensions
 
-* Information about the Eurocard Extension Module (EEM) standard can be found [here](EEM). 
-* Not all PCBs in this section are fully debugged and supported by ARTIQ. See [this](https://github.com/sinara-hw/meta/wiki/Status) page for status. 
-* Code for provisioning of Kasli hardware is [here](https://github.com/quartiq/kasli-i2c). 
-* Code for testing of Kasli-based crates is [here](https://github.com/m-labs/artiq/blob/master/artiq/examples/kasli/repository/kasli_tester.py).
+* Information about the Eurocard Extension Module (EEM) standard can be found [here](EEM). Note that EEM was devised by the Sinara project. 
+
+* To provision Sinara hardware (flash) use [kasli-i2c](https://github.com/quartiq/kasli-i2c). 
+* To test systems built from Sinara hardware use [kasli_tester.py](https://github.com/m-labs/artiq/blob/master/artiq/examples/kasli/repository/kasli_tester.py).
 
 ### Carriers
 
@@ -71,7 +71,7 @@ An overview of uTCA in Sinara can be found [here](uTCA), for more detailed infor
 * [VHDCI carrier](https://github.com/sinara-hw/VHDCI_Carrier/wiki)
 
 ### Extension modules
-
+Note that not all PCBs in this section are fully debugged and supported by ARTIQ. See [this](https://github.com/sinara-hw/meta/wiki/Status) page for status. 
 * [DIO_BNC](https://github.com/sinara-hw/DIO_BNC/wiki): Digital IO on BNCs  
 * [DIO_SMA](https://github.com/sinara-hw/DIO_SMA/wiki): Digital IO on SMAs  
 * [DIO_RJ45](https://github.com/sinara-hw/DIO_RJ45/wiki): LVDS IO on RJ45s  
