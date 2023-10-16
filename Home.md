@@ -1,7 +1,7 @@
 Sinara is an open-source (CERN OHL v1.2) hardware ecosystem designed by physicists for use in quantum science laboratories largely focused on work with trapped atomic ion qubits. Sinara is designed to work closely with the [ARTIQ](https://m-labs.hk/artiq/) control software. While Sinara and ARTIQ were founded by a particular niche in the experimental physics community, users and contributors from all disciplines are invited to use and contribute to the project. 
 
 
-***
+[![Newer Sinara EEM crate](images/ARTIQ_Sinara_hardware_crate2_tiny.jpg)](images/ARTIQ_Sinara_hardware_crate2_small.jpg)
 
 
 Control electronics used in many atomic physics laboratories suffers from a number of problems. Control solutions developed in-house by physicists often optimize for lab-specific needs and the publish-or-perish reality of many PIs circumstances. The result is solutions that compromise on architectural design, reproducibility, testing and documentation which translates into systems that are fragile, difficulty to reproduce in other labs and hard to maintain. It also duplicates similar infrastructural work undertaken in other laboratories. Further, the performance and feature set of commercial off the shelf hardware-software solutions is poorly matched to many labs needs (e.g. RF pulse shaping, branching latency). 
@@ -44,6 +44,8 @@ An overview of uTCA in Sinara can be found [here](uTCA), for more detailed infor
 * Information about the Eurocard Extension Module (EEM) standard can be found [here](EEM). Note that EEM was devised by the Sinara project. 
 * To provision Sinara hardware (flash) use [kasli-i2c](https://github.com/quartiq/kasli-i2c). 
 * To test systems built from Sinara hardware use [kasli_tester.py](https://github.com/m-labs/artiq/blob/master/artiq/examples/kasli/repository/kasli_tester.py).
+
+[![Sinara EEM crate](images/ARTIQ_Sinara_hardware_crate_tiny.jpg)](images/ARTIQ_Sinara_hardware_crate_small.jpg)
 
 ### Kasli family of EEM core devices
 * [Kasli](https://github.com/sinara-hw/Kasli/wiki)
@@ -88,6 +90,7 @@ Other supporting hardware, not requiring real-time control from the ARTIQ master
 * [CPCIS to EEM adapter](https://github.com/sinara-hw/CompactPCISerial_EEM_Adapter/wiki)
 * [Kasli Backplane to EEM adapter](https://github.com/sinara-hw/Kasli-backplane-adapter/wiki)
 
+[![Sinara EEM fleet](images/ARTIQ_Sinara_hardware_tiny.jpg)](images/ARTIQ_Sinara_hardware_small.jpg)
 
 # Project structure and development
 
@@ -97,11 +100,6 @@ Two main CAD tool used for PCB design within Sinara is _Altium Designer_. Altium
 
 A list of future hardware ideas can be found [here](PlannedHardware). 
 
-[![Sinara EEM fleet](images/ARTIQ_Sinara_hardware_tiny.jpg)](images/ARTIQ_Sinara_hardware_small.jpg)
-
-[![Sinara EEM crate](images/ARTIQ_Sinara_hardware_crate_tiny.jpg)](images/ARTIQ_Sinara_hardware_crate_small.jpg)
-
-[![Newer Sinara EEM crate](images/ARTIQ_Sinara_hardware_crate2_tiny.jpg)](images/ARTIQ_Sinara_hardware_crate2_small.jpg)
 
 # Talks and Posters
 
