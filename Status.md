@@ -106,13 +106,17 @@ The development of software and firmware to support the configuration and operat
 | 64 | [Metlino_Fabric&Timing](https://github.com/sinara-hw/FMC_Metlino_Fabric-Timing) | FMC adapter giving Metlino access to Fabric E and Telecom clocks | RnD | none required |
 | 65 | [HV AMP 32](https://github.com/sinara-hw/HVAMP_32/wiki) | 8-channel booster amplifier for Zotino & Fastino | PCB proto production | none required |
 | 66 | [ Waver FMC ](https://github.com/sinara-hw/Waver_FMC/wiki) | 4-channel DC-coupled 10Vpp 1.5GS/s Arbitrary Waveform Generator | PCB review | RnD |
-| 67 | [ ZHL simple RF Amplifier ](https://github.com/sinara-hw/ZHL_RF_AMP_3U/wiki) | simple, 3U size MiniCircuit ZHL amplifier | v1.1 production | none required |
-| 68 | [ IDC MCX adapter ](https://github.com/sinara-hw/IDC_MCX_Adapter/wiki) | 32-channel IDC to MCX adapter / Zotino/Fastino mezzanine | PCB finished | none required |
+| 67 | [ ZHL simple RF Amplifier ](https://github.com/sinara-hw/ZHL_RF_AMP_3U/wiki) | simple, 3U size MiniCircuit ZHL amplifier |  production | none required |
+| 68 | [ IDC MCX adapter ](https://github.com/sinara-hw/IDC_MCX_Adapter/wiki) | 32-channel IDC to MCX adapter / Zotino/Fastino mezzanine | proto production | none required |
 | 69 | [ FMC-DIO-32LVDS ](https://ohwr.org/project/fmc-dio-32chlvdsa/wikis/home) | Universal 32-channel bi-directional LVDS card | production | stable |
 | 70 | [Booster_HL](https://github.com/sinara-hw/Booster/wiki) | High linearity 8-channel stand-alone RF amplifier |  production | stable |
-| 71 | [RFSOC-SAWG](https://github.com/sinara-hw/RFSOC_SAWG/discussions) | High speed 10GS/s AWG in EEM/DIOT form factor | RFQ | RFQ |
-| 72 | [Floating HV PSU](https://github.com/sinara-hw/PSU_HV_ISOL/wiki) | FLoating (10kV) double HV PSU | PCB proto production| RnD |
-| 73 | [STM System Board](https://github.com/sinara-hw/STM_Sys_Board/wiki) | Low cost STM32 DIOT system board | PCB proto production | RnD |
+| 71 | [RFSOC-SAWG](https://github.com/sinara-hw/RFSOC_SAWG/discussions) | High speed 10GS/s AWG in EEM/DIOT form factor | RnD | RFQ |
+| 72 | [Floating HV PSU](https://github.com/sinara-hw/PSU_HV_ISOL/wiki) | FLoating (10kV) double HV PSU | prototype| RnD |
+| 73 | [STM System Board](https://github.com/sinara-hw/STM_Sys_Board/wiki) | Low cost STM32 DIOT system board | prototype | RnD |
 | 74 | [RF modulator](https://github.com/sinara-hw/modulator/wiki) | Versatile DC to 1GHz double modulator | RnD | none required |
 | 75 | [Thermostat EEM](https://github.com/sinara-hw/Thermostat_EEM/wiki) | Thermostat with 4 TEC and 8 sensor channels in EEM form factor | proto testing | RnD |
 | 76 | [DIO-LVTTL-IDC-Tester](https://github.com/sinara-hw/DIO_TTL_IDC-tester/wiki) | Simple DIO & Controller/Tester module | production | none required |
+| 77 | [Fastino MUX 32:2](https://github.com/sinara-hw/Fastino_mux_32-2) | 32 channel DIOT/EEM/Stand alone mux for Fastino/Zotino  | prototype | development |
+| 78 | [DIOT extender card](https://github.com/sinara-hw/DIOT_SYS_extender_card) | DIOT system/peripheral board extender debug card | RnD | none required |
+| 79 | [SPE router](https://github.com/sinara-hw/SPE_router) | Single Pair Ethernet router for DiPho | RnD | development |
+| 80 | [HD68 to BNC breakout](https://github.com/sinara-hw/HD68_BNC_Breakout) | HD68 to BNC/MCX stand-alone/3U adapter | prototype | none required |
