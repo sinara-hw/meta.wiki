@@ -123,4 +123,7 @@ The development of software and firmware to support the configuration and operat
 | 81 | Fastino DC amplifier | DC high current amplifier for Fastino | RnD | RnD | 
 | 82 | VHF amplifier | 10W RF amplifier with modulator input | RnD | RnD |
 | 83 | HV DAC | 1ppm stable HV DAC | RnD | RnD |
-| 84 | 12G AWG | 12GS/s quad channel FMC AWG | RnD | RnD |
+| 84 | HV DAC REF | 0.5ppm reference card with compensation | RnD | RnD |
+| 85 | 12G AWG | 12GS/s quad channel FMC AWG | RnD | RnD |
+| 86 | Fast PID controller | 60MHz, <10ns delay PID controller | RnD | RnD |
+
