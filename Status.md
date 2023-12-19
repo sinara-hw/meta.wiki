@@ -126,4 +126,5 @@ The development of software and firmware to support the configuration and operat
 | 84 | HV DAC REF | 0.5ppm reference card with compensation | RnD | RnD |
 | 85 | 12G AWG | 12GS/s quad channel FMC AWG | RnD | RnD |
 | 86 | Fast PID controller | 60MHz, <10ns delay PID controller | RnD | RnD |
+| 87 | Wenzel Clock | Low noise frequency reference | RnD | none required |
 
