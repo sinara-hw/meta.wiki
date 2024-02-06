@@ -99,8 +99,8 @@ The development of software and firmware to support the configuration and operat
 | 57 | [Shuttler Remote AFE](https://github.com/sinara-hw/Shuttler/wiki) | 16-channel low noise AFE for shuttler | proto debugging| development |
 | 58 | [AC power module](https://github.com/sinara-hw/EEM_PWR_MOD_AC/wiki) | 400W EEM power module | prototype testing | none required |
 | 59 | [Digital Photodiode](https://github.com/sinara-hw/DiPho/wiki) | Digital versatile photodiode | prototype debugging | development |
-| 60 | [SiLPA HE](https://github.com/sinara-hw/SiLPA_HE/wiki) | Simple high-efficiency wideband RF ampifier | RnD, 1/2023 | development |
-| 61 | [SiLPA HL](https://github.com/sinara-hw/SiLPA_HL/wiki) | Simple high-liearity wideband RF ampifier | RnD, 9/2022 | proto production |
+| 60 | [SiLPA HE](https://github.com/sinara-hw/SiLPA_HE/wiki) | Simple high-efficiency wideband RF amplifier | RnD, 1/2023 | development |
+| 61 | [SiLPA HL](https://github.com/sinara-hw/SiLPA_HL/wiki) | Simple high-linearity wideband RF amplifier | RnD, 9/2022 | proto production |
 | 62 | [EEM FMC Carrier](https://github.com/sinara-hw/EEM_FMC_Carrier/wiki) | low cost EEM FMC HPC carrier | PCB verification | development |
 | 63 | [Stamper](https://github.com/elhep/FMC_ADC100M_10B_TDC_16cha/wiki) | 16-channel TDC with ADC | v1.0 delivered, v1.1 in production | testing |
 | 64 | [Metlino_Fabric&Timing](https://github.com/sinara-hw/FMC_Metlino_Fabric-Timing) | FMC adapter giving Metlino access to Fabric E and Telecom clocks | RnD | none required |
@@ -114,7 +114,7 @@ The development of software and firmware to support the configuration and operat
 | 72 | [Floating HV PSU](https://github.com/sinara-hw/PSU_HV_ISOL/wiki) | FLoating (10kV) double HV PSU | prototype| RnD |
 | 73 | [STM System Board](https://github.com/sinara-hw/STM_Sys_Board/wiki) | Low cost STM32 DIOT system board | prototype | RnD |
 | 74 | [RF modulator](https://github.com/sinara-hw/modulator/wiki) | Versatile DC to 1GHz double modulator | RnD | none required |
-| 75 | [Thermostat EEM](https://github.com/sinara-hw/Thermostat_EEM/wiki) | Thermostat with 4 TEC and 8 sensor channels in EEM form factor | proto testing | RnD |
+| 75 | [Thermostat EEM](https://github.com/sinara-hw/Thermostat_EEM/wiki) | Thermostat with 4 TECs and eight sensor channels in EEM form factor | proto testing | RnD |
 | 76 | [DIO-LVTTL-IDC-Tester](https://github.com/sinara-hw/DIO_TTL_IDC-tester/wiki) | Simple DIO & Controller/Tester module | production | none required |
 | 77 | [Fastino MUX 32:2](https://github.com/sinara-hw/Fastino_mux_32-2) | 32 channel DIOT/EEM/Stand alone mux for Fastino/Zotino  | prototype | development |
 | 78 | [DIOT extender card](https://github.com/sinara-hw/DIOT_SYS_extender_card) | DIOT system/peripheral board extender debug card | RnD | none required |
@@ -124,7 +124,7 @@ The development of software and firmware to support the configuration and operat
 | 82 | [VHF amplifier](https://github.com/sinara-hw/VHF_Amp/wiki) | 10W RF amplifier with modulator input | RnD | none required |
 | 83 | [HV DAC](https://github.com/sinara-hw/HV_DAC/wiki) | 1ppm stable HV DAC | RnD | RnD |
 | 84 | [HV DAC REF](https://github.com/sinara-hw/VREF/wiki) | 0.5ppm reference card with compensation | RnD | none required  |
-| 85 | [12G AWG](https://github.com/sinara-hw/12G_AWG/wiki) | 12GS/s quad channel FMC AWG | RnD | RnD |
+| 85 | [12G AWG](https://github.com/sinara-hw/12G_AWG/wiki) | 12GS/s quad channel FMC AWG | prototype assembly  | RnD |
 | 86 | [Fast PID controller](https://github.com/sinara-hw/UF_Servo/wiki) | 60MHz, <10ns delay PID controller | RnD | RnD |
-| 87 | [Wenzel Clock](https://github.com/sinara-hw/Wenzel_ref/wiki) | Low noise frequency reference | RnD | none required |
+| 87 | [Wenzel Clock](https://github.com/sinara-hw/Wenzel_ref/wiki) | Low noise frequency reference | prototype assembly | none required |
 
