@@ -120,11 +120,11 @@ The development of software and firmware to support the configuration and operat
 | 78 | [DIOT extender card](https://github.com/sinara-hw/DIOT_SYS_extender_card) | DIOT system/peripheral board extender debug card | ready for prototyping | none required | Yes |
 | 79 | [SPE router](https://github.com/sinara-hw/SPE_router) | Single Pair Ethernet router for DiPho | RnD | development | NA |
 | 80 | [HD68 to BNC breakout](https://github.com/sinara-hw/HD68_BNC_Breakout) | HD68 to BNC/MCX stand-alone/3U adapter | production | none required | NA |
-| 81 | [Magneto](https://github.com/sinara-hw/Magneto/wiki) | DC power current source for electromagnets | SCH review | RnD  | Yes |
+| 81 | [Magneto](https://github.com/sinara-hw/Magneto/wiki) | DC power current source for electromagnets | PCB assembly | RnD  | Yes |
 | 82 | [VHF amplifier](https://github.com/sinara-hw/VHF_Amp/wiki) | 10W RF amplifier with modulator input | PCB review | none required | Yes |
 | 83 | [HV DAC](https://github.com/sinara-hw/HV_DAC/wiki) | 1ppm stable HV DAC | SCH review | RnD | NA |
 | 84 | [HV DAC REF](https://github.com/sinara-hw/VREF/wiki) | 0.5ppm reference card with compensation | RnD | none required  | Yes |
-| 85 | [12G AWG](https://github.com/sinara-hw/12G_AWG/wiki) | 12GS/s quad channel FMC AWG | prototype assembly  | RnD | Yes |
+| 85 | [12G AWG](https://github.com/sinara-hw/12G_AWG/wiki) | 12GS/s quad channel FMC AWG | RnD  | RnD | Yes |
 | 86 | [Fast PID controller](https://github.com/sinara-hw/UF_Servo/wiki) | 60MHz, <10ns delay PID controller | RnD | RnD | NA |
-| 87 | [Wenzel Clock](https://github.com/sinara-hw/Wenzel_ref/wiki) | Low noise frequency reference | prototype assembly | none required | Yes |
+| 87 | [Wenzel Clock](https://github.com/sinara-hw/Wenzel_ref/wiki) | Low noise frequency reference | prototype testing | none required | Yes |
 
