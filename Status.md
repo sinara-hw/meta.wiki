@@ -34,7 +34,7 @@ The development of software and firmware to support the configuration and operat
 - __development__ indicates that the software/firmware is under development 
 - __testing__ the software/firmware is available but not yet stable
 - __stable__ indicates that there is a stable release which is suitable for routine laboratory use; still, not every bug may be squashed so take a look at open Issues to better understand the status (eg [M-Labs Thermostat firmware Issues](https://git.m-labs.hk/M-Labs/thermostat/issues))
-
+- NA indicates not applicable
 
 |   | Board name    | Board description | HW Status |  Firmware/Software Status  | DI/OT |
 | - | ------------- | ------------      | --------------        | --------------   | ------- |
