@@ -36,7 +36,10 @@ The development of software and firmware to support the configuration and operat
 - __stable__ indicates that there is a stable release which is suitable for routine laboratory use; still, not every bug may be squashed so take a look at open Issues to better understand the status (eg [M-Labs Thermostat firmware Issues](https://git.m-labs.hk/M-Labs/thermostat/issues))
 - NA indicates not applicable
 
-|   | Board name    | Board description | HW Status |  Firmware/Software Status  | DI/OT |
+## DIOT Status
+DIOT is a new form factor for Sinara 3U hardware that includes standardized geometry and backplane. The backplane is thought to be an improvement over the ribbon cables that implement EEM. You can read more about this in an [ECTI 2023 poster](https://github.com/sinara-hw/meta/files/12801670/ECTI_DIOT_RC8.pdf) and [here](https://github.com/sinara-hw/meta/issues/84). As of 7/2024 only a limited number of boards are available that support DIOT. 
+
+|   | Board name    | Board description | HW Status |  Firmware/Software Status  | DIOT |
 | - | ------------- | ------------      | --------------        | --------------   | ------- |
 | 1 | [Booster](https://github.com/sinara-hw/Booster/wiki) | 8-channel stand-alone RF amplifier |  production | stable | NA |
 | 2 | [Sayma AMC](https://github.com/sinara-hw/Sayma_AMC/wiki) | AMC module with Kintex US FPGA, FMC, RTM and 2 SFPs | production | testing | NA |
