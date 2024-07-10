@@ -33,6 +33,7 @@
 [Zapper](https://github.com/sinara-hw/Zapper/wiki): 8ch Piezo Driver  
 [HV_AMP_8CH](https://github.com/sinara-hw/HV_AMP_8CH/wiki): 8ch High Voltage Amp
 [AUX_PSU](https://github.com/sinara-hw/AUX_PSU/wiki): 3-ch PSU
+[Kirdy](Kirdy): laser current driver
 
 [EEM_PWR_MOD_AC](https://github.com/sinara-hw/EEM_PWR_MOD_AC/wiki): Mains PSU
 
