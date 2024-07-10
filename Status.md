@@ -130,4 +130,5 @@ DIOT is a new form factor for Sinara 3U hardware that includes standardized geom
 | 85 | [12G AWG](https://github.com/sinara-hw/12G_AWG/wiki) | 12GS/s quad channel FMC AWG | RnD  | RnD | Yes |
 | 86 | [Fast PID controller](https://github.com/sinara-hw/UF_Servo/wiki) | 60MHz, <10ns delay PID controller | RnD | RnD | NA |
 | 87 | [Wenzel Clock](https://github.com/sinara-hw/Wenzel_ref/wiki) | Low noise frequency reference | prototype testing | none required | Yes |
+| 88 | [Kirdy](https://git.m-labs.hk/sinara-hw/kirdy) | laser current driver | prototype | testing | ? |
 
