@@ -37,6 +37,7 @@ Finally, post links to relevant issues, measurement data/figures, advice, etc.
 * **v2.0**: second (sometimes major) iteration of the design, potentially denoting only a prototype run.
 * **v2.1**, **v2.2** etc would be production runs including minor tweaks that require software changes.
 * **v2.2.1**, **v2.2.2** etc would be production runs including minor tweaks that do not require software changes
+* Pre-release status means that the release is not ready for production
 
 The git commit corresponding to each release should be tagged with a name like *Kasli/v1.0rc1*, allowing the source files for that release to be easily located.
 
