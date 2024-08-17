@@ -134,4 +134,4 @@ DIOT is a new form factor for Sinara 3U hardware that includes standardized geom
 | 89 | [8x8 switch](https://github.com/elhep/8x8-crosspoint-switch) | low jitter 8x8 crosspoint switch | RnD | RnD | Yes |
 | 90 | [Stepper motor controller](https://github.com/elhep/Motor_controller_DIOT) | Ultra los noise 8 channel motor controller | RnD | RnD | Yes |
 | 91 | [16 channel temperature logger](https://github.com/elhep/DIOT_temperature_logger) | PT100/PT1000 16 channel thermometer | RnD | RnD | Yes |
-
+| 91 | [CPCIS-AC-PSU](https://github.com/elhep/CPCIS-AC-PSU) | Low cost 180W DIOT PSU | prototype testing | none required | Yes |
