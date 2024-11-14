@@ -44,10 +44,10 @@ DIOT is a new form factor for Sinara 3U hardware that includes standardized geom
 
 |   | Board name    | Board description | HW Status |  Firmware/Software Status  | DIOT |
 | - | ------------- | ------------      | --------------        | --------------   | ------- |
-| 1 | [Kasli](https://github.com/sinara-hw/Kasli/wiki) | 3U  Artix FPGA and up to 8 extension modules|  production | stable | Proto |
+| 1 | [Kasli](https://github.com/sinara-hw/Kasli/wiki) | 3U  Artix FPGA and up to 8 extension modules|  production | stable | Kasli-DIOT |
 | 2 | [Kasli-SOC](https://github.com/sinara-hw/Kasli-SOC/wiki) | ZynQ 7 version of Kasli controller | production | testing | planned |
 | 3 | [Kasli CPCIS adapter](https://github.com/sinara-hw/CompactPCISerial_Kasli_Adapter) | DIOT 220mm adapter for Kasli | proto working, replaced by KASLI-DIOT | none required | NA |
-| 4 | [Kasli-DIOT](https://github.com/sinara-hw/Kasli-DIOT/wiki) | ZynQ 7 version of Kasli controller | production | testing | Proto |
+| 4 | [Kasli-DIOT](https://github.com/sinara-hw/Kasli-DIOT/wiki) | ZynQ 7 version of Kasli controller | Proto | testing | Yes |
 | 5 | [STM System Board](https://github.com/sinara-hw/STM_Sys_Board/wiki) | Low cost STM32 DIOT system board | proto tests | RnD | Yes |
 | 6 | [VHDCI Carrier](https://github.com/sinara-hw/VHDCI_Carrier/wiki) | VHDCI carrier for 8 3U modules | production | stable | NA |
 | 7 | [DIO-RJ45](https://github.com/sinara-hw/DIO_RJ45/wiki) |3U module - 4x RJ45 connectors each with 4 LVDS bidir ports |  production | stable | Proto |
