@@ -119,8 +119,8 @@ DIOT is a new form factor for Sinara 3U hardware that includes standardized geom
 
 |   | Board name    | Board description | HW Status |  Firmware/Software Status  | DIOT |
 | - | ------------- | ------------      | --------------        | --------------   | ------- |
-| 28 | [Driver](https://github.com/sinara-hw/Driver/wiki) | Low noise current source for laser diodes | replaced by Kirdy | development | obsolete |
-| 30 | [Photodiode Amplifier](https://github.com/sinara-hw/Photodiode_amplifier/wiki) | general purpose photodiode amplifier for AI-ARTIQ | discontinued | none required | NA |
+| 1 | [Driver](https://github.com/sinara-hw/Driver/wiki) | Low noise current source for laser diodes | replaced by Kirdy | development | obsolete |
+| 2 | [Photodiode Amplifier](https://github.com/sinara-hw/Photodiode_amplifier/wiki) | general purpose photodiode amplifier for AI-ARTIQ | discontinued | none required | NA |
 
 [DIOT_Backplane](https://github.com/sinara-hw/DIOT_Backplane)
 [DIO-SMA16-DIOT](https://github.com/sinara-hw/DIO-SMA16-DIOT)
