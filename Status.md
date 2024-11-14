@@ -45,65 +45,77 @@ DIOT is a new form factor for Sinara 3U hardware that includes standardized geom
 
 |   | Board name    | Board description | HW Status |  Firmware/Software Status  | DIOT |
 | - | ------------- | ------------      | --------------        | --------------   | ------- |
+|   | CONTROLLERS |       |        |    | |
 | 1 | [Kasli](https://github.com/sinara-hw/Kasli/wiki) | 3U  Artix FPGA and up to 8 extension modules|  production | stable | Kasli-DIOT |
 | 2 | [Kasli-SOC](https://github.com/sinara-hw/Kasli-SOC/wiki) | ZynQ 7 version of Kasli controller | production | testing | planned |
 | 3 | [Kasli CPCIS adapter](https://github.com/sinara-hw/CompactPCISerial_Kasli_Adapter) | DIOT 220mm adapter for Kasli | proto working, replaced by KASLI-DIOT | none required | NA |
 | 4 | [Kasli-DIOT](https://github.com/sinara-hw/Kasli-DIOT/wiki) | ZynQ 7 version of Kasli controller | Proto | testing | Yes |
-| 5 | [STM System Board](https://github.com/sinara-hw/STM_Sys_Board/wiki) | Low cost STM32 DIOT system board | proto tests | RnD | Yes |
-| 6 | [VHDCI Carrier](https://github.com/sinara-hw/VHDCI_Carrier/wiki) | VHDCI carrier for 8 3U modules | production | stable | NA |
-| 7 | [DIO-RJ45](https://github.com/sinara-hw/DIO_RJ45/wiki) |3U module - 4x RJ45 connectors each with 4 LVDS bidir ports |  production | stable | Proto |
-| 8 | [DIO_SMA](https://github.com/sinara-hw/DIO_SMA/wiki) | 3U module with 8 SMA and LVTTL@50Ohm |  production | stable | Proto, 16-CH |
-| 9 | [DIO_MCX_16](https://github.com/sinara-hw/DIO_MCX/wiki) | 16 channel 4HP fast DIO | production | none required | RnD |
-| 10 | [DIO-BNC](https://github.com/sinara-hw/DIO_BNC/wiki) | 3U module with 8 BNC and LVTTL@50Ohm |  production | stable | use 16-CH SMA |
-| 11 | [Urukul](https://github.com/sinara-hw/Urukul/wiki) | 3U module with 4x  1 GS/s DDS |   production | stable | Proto |
-| 12 | [CompactPCISerial _EEM_Adapter ](https://github.com/sinara-hw/CompactPCISerial_EEM_Adapter/wiki) | Compact PCI Serial to EEM adapter. Enables utilisation of existing EEM ecosystem in standard CPCIS chassis | proto tests | none required | NA |
-| 13 | [Grabber](https://github.com/sinara-hw/Grabber/wiki)| 3U module with Camera Link | production | stable | Proto |
-| 14 | [Shuttler](https://github.com/sinara-hw/Shuttler/wiki)| FMC card with 16x 125 MSPS 14-bit DAC | prototype debugging | development | Yes |
-| 15 | [Thermostat](https://github.com/sinara-hw/Thermostat/wiki) | two channel precise TEC temperature controller |  production | usable but not yet stable  | NA |
-| 16 | [Banker](https://github.com/sinara-hw/Banker/wiki) | 3U module with 128 channel 3.3V/5V digital IO with versatile IO extenders |  production | stable | planned |
-| 17 | [Stabilizer](https://github.com/sinara-hw/Stabilizer/wiki) | 3U  module, 2-channel microcontroller servo with EEM and Ethernet based on STM32 CPU | production | stable | planned |
-| 18 | [Fastino](https://github.com/sinara-hw/Fastino/wiki) | 3U module with 32-channel, 16bit, 3MS/s per channel DAC card | production | stable | Yes |
-| 19 | [Mirny](https://github.com/sinara-hw/mirny/wiki) | 3U module: 4-channel microwave synthesizer | production | stable | RnD |
-| 20 | [Humpback](https://github.com/sinara-hw/Humpback/wiki) | 3U module: General purpose STM32/ESP32/OrangePi/Beaglebone baseboard with FPGA |  working, discontinued |  | planned |
-| 21 | [Clocker](https://github.com/sinara-hw/Clocker/wiki) | Low noise clock distribution module | production | none required | NA |
-| 22 | [Pounder](https://github.com/sinara-hw/Pounder/wiki) |  PDH lock signal generator - Stabilizer mezzanine | production | testing | planned |
-| 23 | [Zapper](https://github.com/sinara-hw/Zapper/wiki) |  high-voltage PZT driver | v1.0 produced and tested | testing | planned |
-| 25 | [Stabilizer Piezo Driver](https://github.com/sinara-hw/Stabilizer_Piezo_Driver/wiki) | 2 channel HV piezo driver | proto working   | none required | NA |
-| 26 | [Phaser](https://github.com/sinara-hw/Phaser/wiki) | 2 channel 1GSPS AWG/DDS + 2 channel 5MSPS ADC  | production | stable | planned |
-| 27 | [Fast servo](https://github.com/sinara-hw/Fast_Servo/wiki) | Low latency + FPGA ADC/DAC servo | proto working | development | planned |
-| 28 | [Sampler (Novo)](https://github.com/sinara-hw/Sampler/wiki) |  3U module with multichannel ADC | production | stable | Proto |
-| 29 | [Almazny](https://github.com/sinara-hw/Almazny/wiki) | 12GHz mezzanine for Mirny | production | development | planned |
-| 30 | [Kirdy](https://git.m-labs.hk/sinara-hw/kirdy) | laser current driver | prototype | testing | ? |
-| 31 | [HV AMP 8CH](https://github.com/sinara-hw/HV_AMP_8CH/wiki) | +/-200V 1MHz 8 channel amplifier | production |  stable | HV DAC 8 |
-| 32 | [DIO MCX 16 Isolated](https://github.com/sinara-hw/DIO_MCX_Isolated) | 16 channel fast DIO with individually isolated MCX IOs | ready for production | none required | Yes |
-| 33 | [AUX PSU ](https://github.com/sinara-hw/AUX_PSU/wiki) | 3-channel programmable low noise supply | v1.1 production | none required | planned |
-| 34 | [Shuttler Remote AFE](https://github.com/sinara-hw/Shuttler/wiki) | 16-channel low noise AFE for shuttler | production | development | NA |
-| 35 | [AC power module](https://github.com/sinara-hw/EEM_PWR_MOD_AC/wiki) | 400W EEM power module | production | none required | NA |
-| 36 | [SiLPA HE](https://github.com/sinara-hw/SiLPA_HE/wiki) | Simple high-efficiency wideband RF amplifier | RnD  | development | planned |
-| 37 | [SiLPA HL](https://github.com/sinara-hw/SiLPA_HL/wiki) | Simple high-linearity wideband RF amplifier | proto tests | development  | Proto |
-| 38 | [ ZHL simple RF Amplifier ](https://github.com/sinara-hw/ZHL_RF_AMP_3U/wiki) | simple, 3U size MiniCircuit ZHL amplifier |  production | none required | not planned |
-| 39 | [EEM FMC Carrier](https://github.com/sinara-hw/EEM_FMC_Carrier/wiki) | low cost EEM FMC HPC carrier | production | development | Yes |
-| 40 | [Stepper motor controller](https://github.com/elhep/Motor_controller_DIOT) | Ultra los noise 8 channel motor controller | RnD | RnD | Yes |
-| 41 | [HV AMP 32](https://github.com/sinara-hw/HVAMP_32/wiki) | 8-channel booster amplifier for Zotino & Fastino | production | none required | Proto |
-| 42 | [8x8 switch](https://github.com/elhep/8x8-crosspoint-switch) | low jitter 8x8 crosspoint switch | RnD | RnD | Yes |
-| 43 | [16 channel temperature logger](https://github.com/elhep/DIOT_temperature_logger) | PT100/PT1000 16 channel thermometer | RnD | RnD | Yes |
-| 44 | [RFSOC-SAWG](https://github.com/sinara-hw/RFSOC_SAWG/discussions) | High speed 10GS/s AWG in EEM/DIOT form factor | ready for prototyping | RFQ | Yes |
-| 45 | [Floating HV PSU](https://github.com/sinara-hw/PSU_HV_ISOL/wiki) | FLoating (10kV) double HV PSU | proto tests | RnD | Yes |
-| 46 | [Zotino](https://github.com/sinara-hw/Zotino/wiki)| 3U module - 32 channel +/- 12V DAC |  production | stable | Proto |
-| 47 | [RF modulator](https://github.com/sinara-hw/modulator/wiki) | Versatile DC to 1GHz double modulator | proto production | none required | planned |
-| 48 | [Thermostat EEM](https://github.com/sinara-hw/Thermostat_EEM/wiki) | Thermostat with 4 TECs and eight sensor channels in EEM form factor | production | useful but not stable | planned |
-| 49 | [DIO-LVTTL-IDC-Tester](https://github.com/sinara-hw/DIO_TTL_IDC-tester/wiki) | Simple DIO & Controller/Tester module | production | none required | NA |
-| 50 | [Fastino MUX 32:2](https://github.com/sinara-hw/Fastino_mux_32-2) | 32 channel DIOT/EEM/Stand alone mux for Fastino/Zotino  | proto tests | development | Yes |
-| 51 | [DIOT extender card](https://github.com/sinara-hw/DIOT_SYS_extender_card) | DIOT system/peripheral board extender debug card | ready for prototyping | none required | Yes |
-| 52 | [Magneto](https://github.com/sinara-hw/Magneto/wiki) | DC power current source for electromagnets | PCB assembly | RnD  | Yes |
-| 53 | [VHF amplifier](https://github.com/sinara-hw/VHF_Amp/wiki) | 10W RF amplifier with modulator input | PCB review | none required | Yes |
-| 54 | [HV DAC](https://github.com/sinara-hw/HV_DAC/wiki) | 1ppm stable HV DAC | SCH review | RnD | Yes |
-| 55 | [HV DAC REF](https://github.com/sinara-hw/VREF/wiki) | 0.5ppm reference card with compensation | RnD | none required  | Yes |
-| 56 | [CPCIS-AC-PSU](https://github.com/elhep/CPCIS-AC-PSU) | Low cost 180W DIOT PSU | prototype testing | none required | Yes |
-| 57 | [Fast PID controller](https://github.com/sinara-hw/UF_Servo/wiki) | 60MHz, <10ns delay PID controller | RnD | RnD | NA |
-| 58 | [Wenzel Clock](https://github.com/sinara-hw/Wenzel_ref/wiki) | Low noise frequency reference | prototype testing | none required | Yes |
-| 59 | [x86 Kasli controller](https://github.com/sinara-hw/Kasli-DIOT_x86_board) | x86 SMARC mezzanine for Kasli-DIOT | prototype testing | RnD | Yes |
-| 60 | [HV DAC 8](https://github.com/sinara-hw/HV_DAC-8) | +/-200V HV DAC | RnD | RnD | Yes |
+| 5 | [x86 Kasli controller](https://github.com/sinara-hw/Kasli-DIOT_x86_board) | x86 SMARC mezzanine for Kasli-DIOT | prototype testing | RnD | Yes |
+| 6 | [STM System Board](https://github.com/sinara-hw/STM_Sys_Board/wiki) | Low cost STM32 DIOT system board | proto tests | RnD | Yes |
+| 7 | [VHDCI Carrier](https://github.com/sinara-hw/VHDCI_Carrier/wiki) | VHDCI carrier for 8 3U modules | production | stable | NA |
+|   | DIOs |       |        |    | |
+| 8 | [DIO-RJ45](https://github.com/sinara-hw/DIO_RJ45/wiki) |3U module - 4x RJ45 connectors each with 4 LVDS bidir ports |  production | stable | Proto |
+| 9 | [DIO_SMA](https://github.com/sinara-hw/DIO_SMA/wiki) | 3U module with 8 SMA and LVTTL@50Ohm |  production | stable | Proto, 16-CH |
+| 10 | [DIO_MCX_16](https://github.com/sinara-hw/DIO_MCX/wiki) | 16 channel 4HP fast DIO | production | none required | RnD |
+| 11 | [DIO-BNC](https://github.com/sinara-hw/DIO_BNC/wiki) | 3U module with 8 BNC and LVTTL@50Ohm |  production | stable | DIO-SMA16-DIOT |
+| 12 | [DIO-SMA16-DIOT](https://github.com/sinara-hw/DIO-SMA16-DIOT) | 16 channel fast DIO  | ready for production | none required | Yes |
+| 13 | [DIO MCX 16 Isolated](https://github.com/sinara-hw/DIO_MCX_Isolated) | 16 channel fast DIO with individually isolated MCX IOs | ready for production | none required | Yes |
+| 14 | [DIO-LVTTL-IDC-Tester](https://github.com/sinara-hw/DIO_TTL_IDC-tester/wiki) | Simple DIO & Controller/Tester module | production | none required | NA |
+| 15 | [Banker](https://github.com/sinara-hw/Banker/wiki) | 3U module with 128 channel 3.3V/5V digital IO with versatile IO extenders |  production | stable | planned |
+|   | DACs |       |        |    | |
+| 16 | [Shuttler](https://github.com/sinara-hw/Shuttler/wiki)| FMC card with 16x 125 MSPS 14-bit DAC | prototype debugging | development | Yes |
+| 17 | [Fastino](https://github.com/sinara-hw/Fastino/wiki) | 3U module with 32-channel, 16bit, 3MS/s per channel DAC card | production | stable | Yes |
+| 18 | [HV DAC 8](https://github.com/sinara-hw/HV_DAC-8) | +/-200V HV DAC | RnD | RnD | Yes |
+| 19 | [Zotino](https://github.com/sinara-hw/Zotino/wiki)| 3U module - 32 channel +/- 12V DAC |  production | stable | Proto |
+| 20 | [Zapper](https://github.com/sinara-hw/Zapper/wiki) |  high-voltage PZT driver | v1.0 produced and tested | testing | planned |
+| 21 | [Shuttler Remote AFE](https://github.com/sinara-hw/Shuttler/wiki) | 16-channel low noise AFE for shuttler | production | development | NA |
+| 22 | [HV DAC 2](https://github.com/sinara-hw/HV_DAC/wiki) | 1ppm stable HV DAC | SCH review | RnD | Yes |
+| 23 | [Magneto](https://github.com/sinara-hw/Magneto/wiki) | DC power current source for electromagnets | PCB assembly | RnD  | Yes |
+|    | Generators |       |        |    | |
+| 24 | [Mirny](https://github.com/sinara-hw/mirny/wiki) | 3U module: 4-channel microwave synthesizer | production | stable | RnD |
+| 25 | [Urukul](https://github.com/sinara-hw/Urukul/wiki) | 3U module with 4x  1 GS/s DDS |   production | stable | Proto |
+| 26 | [Almazny](https://github.com/sinara-hw/Almazny/wiki) | 12GHz mezzanine for Mirny | production | development | planned |
+| 27 | [Phaser](https://github.com/sinara-hw/Phaser/wiki) | 2 channel 1GSPS AWG/DDS + 2 channel 5MSPS ADC  | production | stable | planned |
+| 28 | [RFSOC-SAWG](https://github.com/sinara-hw/RFSOC_SAWG/discussions) | High speed 10GS/s AWG in EEM/DIOT form factor | ready for prototyping | RFQ | Yes |
+|   | Clocking & switching |       |        |    | |
+| 29 | [Clocker](https://github.com/sinara-hw/Clocker/wiki) | Low noise clock distribution module | production | none required | NA |
+| 30 | [Wenzel Clock](https://github.com/sinara-hw/Wenzel_ref/wiki) | Low noise frequency reference | prototype testing | none required | Yes |
+| 31 | [8x8 switch](https://github.com/elhep/8x8-crosspoint-switch) | low jitter 8x8 crosspoint switch | RnD | RnD | Yes |
+| 32 | [Fastino MUX 32:2](https://github.com/sinara-hw/Fastino_mux_32-2) | 32 channel DIOT/EEM/Stand alone mux for Fastino/Zotino  | proto tests | development | Yes |
+|   | Regulators |       |        |    | |
+| 33 | [Stabilizer](https://github.com/sinara-hw/Stabilizer/wiki) | 3U  module, 2-channel microcontroller servo with EEM and Ethernet based on STM32 CPU | production | stable | planned |
+| 34 | [Stabilizer Piezo Driver](https://github.com/sinara-hw/Stabilizer_Piezo_Driver/wiki) | 2 channel HV piezo driver | proto working   | none required | NA |
+| 35 | [Fast servo](https://github.com/sinara-hw/Fast_Servo/wiki) | Low latency + FPGA ADC/DAC servo | proto working | development | planned |
+| 36 | [Pounder](https://github.com/sinara-hw/Pounder/wiki) |  PDH lock signal generator - Stabilizer mezzanine | production | testing | planned |
+| 37 | [Fast PID controller](https://github.com/sinara-hw/UF_Servo/wiki) | 60MHz, <10ns delay PID controller | RnD | RnD | NA |
+|    | Temperature control |       |        |    | |
+| 38  | [Thermostat](https://github.com/sinara-hw/Thermostat/wiki) | two channel precise TEC temperature controller |  production | usable but not yet stable  | NA |
+| 39 | [Thermostat EEM](https://github.com/sinara-hw/Thermostat_EEM/wiki) | Thermostat with 4 TECs and eight sensor channels in EEM form factor | production | useful but not stable | planned |
+| 40 | [16 channel temperature logger](https://github.com/elhep/DIOT_temperature_logger) | PT100/PT1000 16 channel thermometer | RnD | RnD | Yes |
+|   | Amplifiers |       |        |    | |
+| 41 | [HV AMP 8CH](https://github.com/sinara-hw/HV_AMP_8CH/wiki) | +/-200V 1MHz 8 channel amplifier | production |  stable | HV DAC 8 |
+| 42 | [SiLPA HE](https://github.com/sinara-hw/SiLPA_HE/wiki) | Simple high-efficiency wideband RF amplifier | RnD  | development | planned |
+| 43 | [SiLPA HL](https://github.com/sinara-hw/SiLPA_HL/wiki) | Simple high-linearity wideband RF amplifier | proto tests | development  | Proto |
+| 44 | [ ZHL simple RF Amplifier ](https://github.com/sinara-hw/ZHL_RF_AMP_3U/wiki) | simple, 3U size MiniCircuit ZHL amplifier |  production | none required | not planned |
+| 45 | [HV AMP 32](https://github.com/sinara-hw/HVAMP_32/wiki) | 8-channel booster amplifier for Zotino & Fastino | production | none required | Proto |
+| 46 | [VHF amplifier](https://github.com/sinara-hw/VHF_Amp/wiki) | 10W RF amplifier with modulator input | PCB review | none required | Yes |
+|    | not classified |       |        |    | |
+| 47 | [Sampler (Novo)](https://github.com/sinara-hw/Sampler/wiki) |  3U module with multichannel ADC | production | stable | Proto |
+| 48 | [Grabber](https://github.com/sinara-hw/Grabber/wiki)| 3U module with Camera Link | production | stable | Proto |
+| 49 | [Kirdy](https://git.m-labs.hk/sinara-hw/kirdy) | laser current driver | prototype | testing | ? |
+| 50 | [CompactPCISerial _EEM_Adapter ](https://github.com/sinara-hw/CompactPCISerial_EEM_Adapter/wiki) | Compact PCI Serial to EEM adapter. Enables utilisation of existing EEM ecosystem in standard CPCIS chassis | proto tests | none required | NA |
+| 51 | [EEM FMC Carrier](https://github.com/sinara-hw/EEM_FMC_Carrier/wiki) | low cost EEM FMC HPC carrier | production | development | Yes |
+| 52 | [Stepper motor controller](https://github.com/elhep/Motor_controller_DIOT) | Ultra los noise 8 channel motor controller | RnD | RnD | Yes |
+| 53 | [Humpback](https://github.com/sinara-hw/Humpback/wiki) | 3U module: General purpose STM32/ESP32/OrangePi/Beaglebone baseboard with FPGA |  working, discontinued |  | planned |
+| 54 | [RF modulator](https://github.com/sinara-hw/modulator/wiki) | Versatile DC to 1GHz double modulator | proto production | none required | planned |
+| 55 | [DIOT extender card](https://github.com/sinara-hw/DIOT_SYS_extender_card) | DIOT system/peripheral board extender debug card | ready for prototyping | none required | Yes |
+| 56 | [HV DAC REF](https://github.com/sinara-hw/VREF/wiki) | 0.5ppm reference card with compensation | RnD | none required  | Yes |
+| 57 | [DIOT_Backplane](https://github.com/sinara-hw/DIOT_Backplane) | Sinara optimised DIOT backplane | RnD | RnD | Yes |
+|    | POWER |       |        |    | |
+| 58 | [CPCIS-AC-PSU](https://github.com/elhep/CPCIS-AC-PSU) | Low cost 180W DIOT PSU | prototype testing | none required | Yes |
+| 60 | [AUX PSU ](https://github.com/sinara-hw/AUX_PSU/wiki) | 3-channel programmable low noise supply | v1.1 production | none required | planned |
+| 61 | [AC power module](https://github.com/sinara-hw/EEM_PWR_MOD_AC/wiki) | 400W EEM power module | production | none required | NA |
+| 62 | [Floating HV PSU](https://github.com/sinara-hw/PSU_HV_ISOL/wiki) | FLoating (10kV) double HV PSU | proto tests | RnD | Yes |
 
 
 ## FMC boards
@@ -122,8 +134,7 @@ DIOT is a new form factor for Sinara 3U hardware that includes standardized geom
 | 1 | [Driver](https://github.com/sinara-hw/Driver/wiki) | Low noise current source for laser diodes | replaced by Kirdy | development | obsolete |
 | 2 | [Photodiode Amplifier](https://github.com/sinara-hw/Photodiode_amplifier/wiki) | general purpose photodiode amplifier for AI-ARTIQ | discontinued | none required | NA |
 
-[DIOT_Backplane](https://github.com/sinara-hw/DIOT_Backplane)
-[DIO-SMA16-DIOT](https://github.com/sinara-hw/DIO-SMA16-DIOT)
+
 
 ## MTCA boards
 
