@@ -73,7 +73,7 @@ DIOT is a new form factor for Sinara 3U hardware that includes standardized geom
 | 28 | [Sampler (Novo)](https://github.com/sinara-hw/Sampler/wiki) |  3U module with multichannel ADC | production | stable | Proto |
 | 29 | [Almazny](https://github.com/sinara-hw/Almazny/wiki) | 12GHz mezzanine for Mirny | production | development | planned |
 | 30 | [Kirdy](https://git.m-labs.hk/sinara-hw/kirdy) | laser current driver | prototype | testing | ? |
-| 31 | [HV AMP 8CH](https://github.com/sinara-hw/HV_AMP_8CH/wiki) | +/-200V 1MHz 8 channel amplifier | production |  testing | NA |
+| 31 | [HV AMP 8CH](https://github.com/sinara-hw/HV_AMP_8CH/wiki) | +/-200V 1MHz 8 channel amplifier | production |  stable | HV DAC 8 |
 | 32 | [DIO MCX 16 Isolated](https://github.com/sinara-hw/DIO_MCX_Isolated) | 16 channel fast DIO with individually isolated MCX IOs | ready for production | none required | Yes |
 | 33 | [AUX PSU ](https://github.com/sinara-hw/AUX_PSU/wiki) | 3-channel programmable low noise supply | v1.1 production | none required | planned |
 | 34 | [Shuttler Remote AFE](https://github.com/sinara-hw/Shuttler/wiki) | 16-channel low noise AFE for shuttler | production | development | NA |
@@ -101,7 +101,8 @@ DIOT is a new form factor for Sinara 3U hardware that includes standardized geom
 | 56 | [CPCIS-AC-PSU](https://github.com/elhep/CPCIS-AC-PSU) | Low cost 180W DIOT PSU | prototype testing | none required | Yes |
 | 57 | [Fast PID controller](https://github.com/sinara-hw/UF_Servo/wiki) | 60MHz, <10ns delay PID controller | RnD | RnD | NA |
 | 58 | [Wenzel Clock](https://github.com/sinara-hw/Wenzel_ref/wiki) | Low noise frequency reference | prototype testing | none required | Yes |
-
+| 59 | [x86 Kasli controller](https://github.com/sinara-hw/Kasli-DIOT_x86_board) | x86 SMARC mezzanine for Kasli-DIOT | prototype testing | RnD | Yes |
+| 60 | [HV DAC 8](https://github.com/sinara-hw/HV_DAC-8) | +/-200V HV DAC | RnD | RnD | Yes |
 
 
 ## FMC boards
@@ -119,6 +120,9 @@ DIOT is a new form factor for Sinara 3U hardware that includes standardized geom
 | - | ------------- | ------------      | --------------        | --------------   | ------- |
 | 28 | [Driver](https://github.com/sinara-hw/Driver/wiki) | Low noise current source for laser diodes | replaced by Kirdy | development | obsolete |
 | 30 | [Photodiode Amplifier](https://github.com/sinara-hw/Photodiode_amplifier/wiki) | general purpose photodiode amplifier for AI-ARTIQ | discontinued | none required | NA |
+
+[DIOT_Backplane](https://github.com/sinara-hw/DIOT_Backplane)
+[DIO-SMA16-DIOT](https://github.com/sinara-hw/DIO-SMA16-DIOT)
 
 ## MTCA boards
 
@@ -150,6 +154,9 @@ DIOT is a new form factor for Sinara 3U hardware that includes standardized geom
 | 3 | [Digital Photodiode](https://github.com/sinara-hw/DiPho/wiki) | Digital versatile photodiode | prototype debugging | development | NA |
 | 4 | [Line trigger](https://github.com/sinara-hw/Line_trigger/wiki) | Low jitter line trigger box | production | none required | NA |
 | 5 | [SPE router](https://github.com/sinara-hw/SPE_router) | Single Pair Ethernet router for DiPho | RnD | development | NA |
+| 6 | [RF_detector](https://github.com/sinara-hw/rf_detector) | Temperature compensated RF detector | RnD | RnD| NA |
+| 7 | [AFE_DAC_External](https://github.com/sinara-hw/AFE_DAC_External) | External DAC AFE to be used with Shuttler, Fastino and Zotino. | production | RnD | NA |
+
 
 ## Adapters
 
@@ -167,3 +174,6 @@ DIOT is a new form factor for Sinara 3U hardware that includes standardized geom
 | 10 | [ IDC MCX adapter ](https://github.com/sinara-hw/IDC_MCX_Adapter/wiki) | 32-channel IDC to MCX adapter / Zotino/Fastino mezzanine | production | none required | NA |
 | 11 | [SMA_IDC_Adapter](https://github.com/sinara-hw/SMA_IDC_Adapter/wiki) |  4HP SMA adapter for Zotino & Banker | production | none required  | NA |
 | 12 | [BNC_IDC](https://github.com/sinara-hw/BNC_IDC/wiki) | 8HP Adapter for routing analog potentials / digital signals from Zotino/Banker IDC headers to BNC | production | none required | NA |
+| 13 | [mSAS-IDC-adapter](https://github.com/sinara-hw/mSAS-IDC-adapter) | Fastino/Zotino/Shuttler to HVAMP8 (IDC) adapter | RnD finished | none required | NA |
+| 14 | [Adapter_SAS_UFL](https://github.com/sinara-hw/Adapter_SAS_UFL) | Fastino/Zotino/Shuttler to u.FL adapter | RnD finished | none required | NA |
+| 15 | [VREF](https://github.com/sinara-hw/VREF) | 1ppm voltage reference | RnD | none required | Yes |
