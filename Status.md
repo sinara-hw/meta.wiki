@@ -37,7 +37,8 @@ The development of software and firmware to support the configuration and operat
 - NA indicates not applicable
 
 ## DIOT Status
-DIOT is a new form factor for Sinara 3U hardware that includes standardized geometry and backplane. The backplane is thought to be an improvement over the ribbon cables that implement EEM. You can read more about this in an [ECTI 2023 poster](https://github.com/sinara-hw/meta/files/12801670/ECTI_DIOT_RC8.pdf) and [here](https://github.com/sinara-hw/meta/issues/84). As of 7/2024 only a limited number of boards are available that support DIOT. 
+DIOT is a new form factor for Sinara 3U hardware that includes standardized geometry and backplane. The backplane is thought to be an improvement over the ribbon cables that implement EEM. You can read more about this in an [ECTI 2023 poster](https://github.com/sinara-hw/meta/files/12801670/ECTI_DIOT_RC8.pdf) and [here](https://github.com/sinara-hw/meta/issues/84). We are working hard to convert most of the EEM modules to DIOT, and this process will be completed in Q1 2025.
+
 
 
 ## EEM/DIOT boards
