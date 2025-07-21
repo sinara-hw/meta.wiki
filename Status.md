@@ -2,7 +2,7 @@ Following is a table of hardware in the Sinara project along with development st
 
 ## Hardware Status
 Background on the Sinara development process is helpful to understand the hardware status flags. New Sinara hardware progresses through several development steps. Refer to the [Sinara Style Guide](https://github.com/sinara-hw/meta/wiki/StyleGuide) for additional details. 
-- The proponent of the new hardware initiates a request for comment (RFQ) at [Sinara meta Issues](https://github.com/sinara-hw/meta/issues).  
+- The proponent of the new hardware initiates a request for comment (RFC) at [Sinara meta Issues](https://github.com/sinara-hw/meta/issues).  
   - Advertise the RFQ at [M-Labs Forum](https://forum.m-labs.hk/), email, twitter, etc.
   - In consult with respondents to the RFQ the proponent chooses a hardware project name. 
 - The [Warsaw team](https://github.com/sinara-hw/meta/wiki/Team#warsaw-technosystem) typically leads the PCB layout and modeling work. The Warsaw team also creates [new Sinara project repositories](https://github.com/sinara-hw/) upon request and can grant write access to the [sinara-hw](https://github.com/sinara-hw/) GitHub organization.
