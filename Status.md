@@ -189,3 +189,4 @@ DIOT is a new form factor for Sinara 3U hardware that includes standardized geom
 | 13 | [mSAS-IDC-adapter](https://github.com/sinara-hw/mSAS-IDC-adapter) | Fastino/Zotino/Shuttler to HVAMP8 (IDC) adapter | RnD finished | none required | NA |
 | 14 | [Adapter_SAS_UFL](https://github.com/sinara-hw/Adapter_SAS_UFL) | Fastino/Zotino/Shuttler to u.FL adapter | RnD finished | none required | NA |
 | 15 | [VREF](https://github.com/sinara-hw/VREF) | 1ppm voltage reference | RnD | none required | Yes |
+| 16 | [CXP-SFP adapter](https://github.com/sinara-hw/CoaxPress_SFP)| CoaXPress (CXP) digital cameras | prototype | ARTIQ 9 | N/A |
