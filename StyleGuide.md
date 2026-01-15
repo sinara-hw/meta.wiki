@@ -51,6 +51,18 @@ Each board repository has its own issue tracker.  Meta issues such as those rela
 
 Note that the Sayma [issue tracker](https://github.com/sinara-hw/sinara/issues) and [project milestones](https://github.com/sinara-hw/sinara/milestones) are still located in the now mostly depreciated [Sinara repository](https://github.com/sinara-hw/sinara).
 
+# Mechanics
+
+For both EEM and DIOT variants of Sinara modules TechnoSystem created a set of guidelines. It includes:
+- General design guidelines
+- Standard PCB outline for 3U modules
+- Rules for ESD strip placement, DIOT module enclosures, keepouts, and DIOT connector placement
+- Guidelines for designing mezzanine modules compatible with DIOT
+- Placement recommendations for commonly used connectors and components: SMA right-angle edge-mounted, MCX right-angle, DC jack, SMD and THT LEDs, Default Firmware button, Micro-USB, Micro-USB + Ethernet combo, microSD card header , Mini-SAS, BNC, and SFP cages
+
+[PDF guidelines](https://support.technosystem.pl/duhu3/QADuJUMI57.pdf/download)
+
+[DXF reference](https://support.technosystem.pl/duhu3/vaTOseDu19.dxf/download)
 
 # EEM Front Panels
 
